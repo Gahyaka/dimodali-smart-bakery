@@ -1,0 +1,37 @@
+# Konfigurasi lokal dan kredensial
+.env
+.env.*
+!.env.example
+!.env.*.example
+**/.streamlit/secrets.toml
+*.pem
+*.key
+*.p12
+*.pfx
+
+# Frontend dan backend
+node_modules/
+dist/
+coverage/
+.vite/
+.vercel/
+.railway/
+backend/generated/prisma/
+
+# AI dan Data Science
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ipynb_checkpoints/
+chroma_db/
+*.sqlite
+*.sqlite3
+
+# Hasil lokal
+*.log
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
