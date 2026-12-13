@@ -6,6 +6,31 @@ Toko Roti DimoDali menerima pesanan melalui toko dan WhatsApp. Aplikasi membantu
 
 [Website](https://dimodali.vercel.app/) · [Portal pemilik](https://dimodali.vercel.app/dashboardanalitik) · [Dokumentasi API AI](https://dimodali-ai-services.onrender.com/docs) · [Catatan pengujian](docs/PENGUJIAN.md)
 
+## Struktur repositori
+
+```text
+dimodali-smart-bakery/
+├── .github/
+│   └── pull_request_template.md
+├── frontend/                  # FS — antarmuka React dan Vite
+│   └── INTEGRASI.md
+├── backend/                   # FS — API Express dan Prisma
+│   └── INTEGRASI.md
+├── ai/                        # AE — FastAPI, model, RAG dan notebook
+│   └── INTEGRASI.md
+├── ds/
+│   ├── data/                  # DS — katalog, data simulasi dan analisis
+│   │   └── INTEGRASI.md
+│   └── dashboard/             # DS — dasbor Streamlit
+│       └── INTEGRASI.md
+├── docs/
+│   └── PENGUJIAN.md           # Hasil uji dan skenario lintas role
+├── .gitignore
+└── README.md
+```
+
+Buka `INTEGRASI.md` di folder tujuan untuk melihat berkas yang perlu disalin, cara menjalankan komponen, dan bukti uji yang perlu disertakan. Setelah penggabungan, jalur masuk utama adalah `frontend/package.json`, `backend/package.json`, `ai/app/main.py`, dan `ds/dashboard/app.py`. Katalog serta data simulasi ditempatkan langsung di `ds/data/`.
+
 ## Status integrasi
 
 Repositori ini disiapkan untuk pengumpulan kode tim. Folder awal berisi panduan integrasi. Setiap role memasukkan versi yang sudah diuji melalui pull request (PR). Selama konsolidasi, demo menggunakan deployment yang sudah terhubung, termasuk Streamlit dari repo Elvina.
@@ -33,12 +58,18 @@ cd dimodali-smart-bakery
 git switch -c integrasi/fs
 ```
 
-Setelah menyalin dan menguji bagian FS, lakukan langkah berikut. Untuk role lain, sesuaikan folder dan pesan commit.
+Setelah menyalin dan menguji bagian FS, periksa daftar berkas dan isi perubahan yang akan masuk ke commit. Untuk role lain, sesuaikan folder dan pesan commit.
 
 ```sh
 git add -- frontend backend
 git diff --cached --stat
 git diff --cached --check
+git diff --cached
+```
+
+**Sebelum commit**, pastikan contoh konfigurasi hanya berisi nilai contoh. Periksa juga keluaran notebook, tangkapan layar, dan berkas data. Simpan kredensial, cadangan database, dan ekspor pesanan pelanggan di luar repositori. Untuk membatalkan penambahan satu berkas tanpa menghapus salinan lokal, jalankan `git restore --staged -- nama-berkas`.
+
+```sh
 git commit -m "Integrasikan katalog web dan API pemesanan"
 git push -u origin HEAD
 ```
