@@ -1,0 +1,81 @@
+// This is your Prisma schema file,
+// learn more about it in the docs: https://pris.ly/d/prisma-schema
+
+// Looking for ways to speed up your queries, or scale easily with your serverless or edge functions?
+// Try Prisma Accelerate: https://pris.ly/cli/accelerate-init
+
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider  = "postgresql"
+  url       = env("DATABASE_URL")
+  directUrl = env("DIRECT_URL")
+}
+
+model Order {
+  id           String      @id @default(cuid())
+  order_code   String      @unique
+  order_type   String      // "SINGLE" | "SNACKBOX" | "MIXED"
+  total_amount Int
+  dp_amount    Int         @default(0)
+  pickup_date  DateTime
+  notes        String?
+  created_at   DateTime    @default(now())
+
+  items        OrderItem[]
+
+  @@map("orders")
+}
+
+model OrderItem {
+  id               String  @id @default(cuid())
+  order_id         String
+  item_group_id    String? // Pengelompok isi per paket snack box (untuk analisis kombinasi DS)
+  product_id       String
+  product_name     String
+  category         String
+  is_snackbox_item Boolean @default(false)
+  box_count        Int?
+  quantity         Int
+  unit_price       Int
+  subtotal         Int
+
+  order Order @relation(fields: [order_id], references: [id], onDelete: Cascade)
+
+  @@index([order_id])
+  @@index([category])
+  @@map("order_items")
+}
+
+model ChatLog {
+  id              String   @id @default(cuid())
+  session_id      String
+  user_message    String
+  bot_reply       String
+  detected_intent String   @default("unknown")
+  confidence      Float    @default(0)
+  is_fallback     Boolean  @default(false)
+  created_at      DateTime @default(now())
+
+  @@index([session_id])
+  @@index([detected_intent])
+  @@map("chat_logs")
+}
+
+model StoreReview {
+  id                      String   @id @default(cuid())
+  customer_name           String   @default("Pelanggan DimoDali")
+  review_text             String
+  sentiment_label         String?  // "positif" | "negatif" | null (saat 503 / AE belum aktif)
+  sentiment_confidence    Float?
+  sentiment_probabilities Json?
+  source                  String   @default("WEB") // "WEB" | "SEED_DATASET"
+  is_visible              Boolean  @default(true)
+  created_at              DateTime @default(now())
+
+  @@index([is_visible, sentiment_label])
+  @@index([created_at(sort: Desc)])
+  @@map("store_reviews")
+}
