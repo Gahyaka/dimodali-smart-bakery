@@ -1,6 +1,6 @@
 # DS — data, kamus dan analisis
 
-Salin katalog, dataset intent dan CSV simulasi dari [repo analitik](https://github.com/Gahyaka/dimodali-data-analytics/tree/081b81d). Tambahkan notebook pengolahan dan analisis, cara menjalankan, serta kamus data. Gunakan data yang dapat dibagikan dan jelaskan sumber, periode serta keterbatasannya.
+Salin katalog, dataset intent dan CSV simulasi dari [repo analitik](https://github.com/Gahyaka/dimodali-data-analytics/tree/081b81d). Sertakan `README.md` dari `dimodali-data-analytics` sebagai `ds/data/README.md`, tambahkan notebook pengolahan dan analisis, cara menjalankan, serta kamus data, lalu tinjau ringkasan bagian **Data Science & Dasbor Analitik** di `README.md` utama saat membuka PR. Gunakan data yang dapat dibagikan dan jelaskan sumber, periode serta keterbatasannya.
 
 | Berkas | Fungsi | Pemeriksaan sebelum penggabungan |
 | --- | --- | --- |

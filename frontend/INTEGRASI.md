@@ -1,6 +1,6 @@
 # FS — antarmuka pelanggan dan pemilik
 
-Salin isi [frontend](https://github.com/Gahyaka/dimodali-web/tree/b0bdb6c/frontend) ke sini. Sertakan `src/`, aset publik, konfigurasi Vite dan Vercel, `package.json`, `package-lock.json` dan `.env.example` dengan nilai contoh.
+Salin isi [frontend](https://github.com/Gahyaka/dimodali-web/tree/b0bdb6c/frontend) ke sini. Sertakan `src/`, aset publik, konfigurasi Vite dan Vercel, `package.json`, `package-lock.json`, `frontend/README.md`, dan `.env.example` dengan nilai contoh, lalu tinjau ringkasan bagian **Full-Stack Web & REST API** di `README.md` utama saat membuka PR.
 
 ## Menjalankan setelah kode masuk
 

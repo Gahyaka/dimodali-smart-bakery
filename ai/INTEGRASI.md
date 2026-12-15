@@ -1,6 +1,8 @@
 # AE — layanan AI dan evaluasi model
 
-Salin isi [repo AI](https://github.com/Gahyaka/dimodali-ai-services/tree/4b4e654) ke folder ini. Sertakan `app/` beserta artefak model, `data/`, `scripts/`, `requirements.txt`, `.python-version`, `.env.example`, konfigurasi Render dan README sumber. Pertahankan jalur relatif di dalam `ai/`.
+> **Status:** Terintegrasi dari `Gahyaka/dimodali-ai-services` commit `a2b9ca1` pada 15 Desember 2026. Dokumentasi lengkap endpoint, sumber dataset/lisensi (`PRDECT-ID` CC BY 4.0), uji 10 OOD, dan evaluasi model tersedia di [`ai/README.md`](README.md).
+
+Salin isi [repo AI](https://github.com/Gahyaka/dimodali-ai-services/tree/a2b9ca1) ke folder ini. Sertakan `app/` beserta artefak model, `data/`, `scripts/`, `requirements.txt`, `.python-version`, `.env.example`, konfigurasi Render dan README sumber. Pertahankan jalur relatif di dalam `ai/`.
 
 ## Menjalankan setelah kode masuk
 
