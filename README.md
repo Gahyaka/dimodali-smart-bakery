@@ -261,7 +261,7 @@ Dievaluasi pada 700 ulasan seimbang (`560` dev / `140` hold-out test):
 - **Hasil Pengujian Terverifikasi ([`docs/PENGUJIAN.md`](docs/PENGUJIAN.md)):** `49/50` skenario komponen FastAPI lulus (termasuk `18/18` validasi input HTTP 422/401/200), `4/4` skenario Simulator 3 Mode Snack Box & validasi PO/budget lulus, `2/2` skenario Checkout Order-to-WhatsApp (`MIXED` DP 50% & `SINGLE` H+1) lulus, *graceful degradation* saat layanan AI mati lulus di `/chat-ai` & `/#testimoni`, responsivitas `390×844` & `1280×800` pada 5 halaman lulus (`0` overflow), login-logout portal pemilik `/dashboardanalitik` lulus, dan KPI dasbor Streamlit cocok **100%** dengan query SQL Supabase (`3.716` pesanan).
 - **Keterbatasan Sistem:**
   1. Pelatihan model AI dan analitik dasbor didominasi data sintetis/simulasi sehingga penghematan waktu layanan dan dampak bisnis nyata baru dapat diukur setelah sesi demonstrasi serta pemakaian bersama Ibu Prasti.
-  2. Pada antarmuka chat web, dokumen sumber aturan toko masih perlu difilter agar tidak ikut tampil sebagai kartu produk `Rp0`.
+  2. Filter `doc_type == "product"` sudah diterapkan pada `ai/app/services/rag_service.py` sehingga dokumen `INFO-STORE` dan `RULE-*` tidak lagi memancarkan kartu sumber `Rp0` dari microservice AI (efek pada layanan produksi berlaku penuh setelah redeploy Render dan sinkronisasi fungsi `enrichSources()` di backend web).
   3. Instance *free tier* Render mengalami *cold start* setelah 15 menit tidak aktif (dimitigasi *timeout* Axios 30 detik, *keep-alive ping* `/api/v1/health`, dan *graceful degradation* ke tombol WhatsApp).
 
 ---
@@ -314,6 +314,11 @@ python forecasting_dimodali.py
 # Menjalankan dasbor analitik Streamlit (pilih Unggah File CSV atau salin secrets.toml.example)
 cd ../dashboard
 python -m pip install -r requirements.txt
+# Untuk mode Database Live Supabase (read-only), siapkan .streamlit/secrets.toml:
+#   [connections.supabase]
+#   url = "postgresql://..."
+# atau set environment variable SUPABASE_DB_URL sebelum menjalankan Streamlit.
+# (Mode "Unggah File CSV" tetap dapat dijalankan secara lokal tanpa kredensial Supabase.)
 python -m streamlit run app.py
 ```
 
