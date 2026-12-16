@@ -1,6 +1,6 @@
 # DS — dasbor pemilik
 
-Salin isi [repo Streamlit](https://github.com/elvinaa12/dimodali-sales-dashboard/tree/3f7bc9d), termasuk `app.py`, `requirements.txt`, `logo.jpg`, `.streamlit/config.toml`, dan `ds/dashboard/README.md` singkat cara menjalankan serta sumber datanya, lalu tinjau bagian **Data Science & Dasbor Analitik** di `README.md` utama saat membuka PR. Selama persiapan demo, portal web tetap menggunakan [deployment Elvina](https://dimodali-sales-dashboard.streamlit.app/). Catat commit sumber saat menyalin kode.
+Salin isi [repo Streamlit](https://github.com/elvinaa12/dimodali-sales-dashboard/tree/d02de68), termasuk `app.py`, `requirements.txt`, `logo.jpg`, `.streamlit/config.toml`, `.streamlit/secrets.toml.example` (tanpa kredensial asli), dan `ds/dashboard/README.md` dalam bahasa Indonesia yang menjelaskan cara menjalankan, 6 tab analitik + forecasting, serta sumber datanya, lalu tinjau bagian **Data Science & Dasbor Analitik** di `README.md` utama saat membuka PR. Selama persiapan demo, portal web tetap menggunakan [deployment Elvina](https://dimodali-sales-dashboard.streamlit.app/). Catat commit sumber saat menyalin kode (`d02de68`).
 
 ## Menjalankan setelah kode masuk
 
