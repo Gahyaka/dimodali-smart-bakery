@@ -60,7 +60,7 @@ Repositori aset data, kamus menu, skrip *Exploratory Data Analysis* (EDA), dan d
 
 ### Cara Menjalankan EDA & Forecasting Secara Lokal
 ```bash
-pip install pandas numpy matplotlib seaborn scikit-learn
+python -m pip install -r requirements.txt
 python eda_dimodali.py
 python forecasting_dimodali.py
 ```

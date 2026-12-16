@@ -119,7 +119,7 @@ dimodali-smart-bakery/
 │   ├── requirements.txt
 │   └── README.md                 # Dokumentasi teknis mendalam AI Microservice
 ├── ds/
-│   ├── data/                     # DS — menu_catalog.json, intent_dataset.csv, dummy_transactions*.csv, eda_dimodali.ipynb/.py, forecasting_dimodali.ipynb/.py
+│   ├── data/                     # DS — menu_catalog.json, intent_dataset.csv, dummy_transactions*.csv, eda_dimodali.ipynb/.py, forecasting_dimodali.ipynb/.py, requirements.txt
 │   └── dashboard/                # DS — Dasbor Streamlit 6 Tab (app.py, requirements.txt, logo.jpg, .streamlit/config.toml, README.md)
 ├── docs/
 │   └── PENGUJIAN.md              # Ringkasan pengujian komponen dan skenario lintas role
@@ -308,6 +308,7 @@ npm run dev
 ```bash
 # Menjalankan ulang ringkasan EDA & evaluasi model forecasting lokal
 cd ds/data
+python -m pip install -r requirements.txt
 python eda_dimodali.py
 python forecasting_dimodali.py
 
@@ -332,7 +333,7 @@ Repositori ini menghimpun seluruh komponen proyek Tim `A26-CS039` dalam satu mon
 | :--- | :--- | :--- | :---: |
 | **Next-Gen AI Microservice** | [`ai/`](ai/README.md) | [Gahyaka/dimodali-ai-services](https://github.com/Gahyaka/dimodali-ai-services/tree/ba5feb9) | **Terintegrasi** (`ba5feb9`) |
 | **Full-Stack Web (Frontend & Backend)** | [`frontend/`](frontend/INTEGRASI.md), [`backend/`](backend/INTEGRASI.md) | [Gahyaka/dimodali-web](https://github.com/Gahyaka/dimodali-web) | Menunggu PR `integrasi/fs` |
-| **Data Science & EDA** | [`ds/data/`](ds/data/INTEGRASI.md) | [Gahyaka/dimodali-data-analytics](https://github.com/Gahyaka/dimodali-data-analytics) | Menunggu PR `integrasi/ds-data` |
-| **Dasbor Analitik Streamlit** | [`ds/dashboard/`](ds/dashboard/INTEGRASI.md) | [elvinaa12/dimodali-sales-dashboard](https://github.com/elvinaa12/dimodali-sales-dashboard) | Menunggu PR `integrasi/ds-dashboard` |
+| **Data Science & EDA** | [`ds/data/`](ds/data/INTEGRASI.md) | [Gahyaka/dimodali-data-analytics](https://github.com/Gahyaka/dimodali-data-analytics/tree/bebf26e) | **Terintegrasi** (`bebf26e`) |
+| **Dasbor Analitik Streamlit** | [`ds/dashboard/`](ds/dashboard/INTEGRASI.md) | [elvinaa12/dimodali-sales-dashboard](https://github.com/elvinaa12/dimodali-sales-dashboard/tree/e7184df) | **Terintegrasi** (`e7184df`) |
 
 Panduan langkah penyalinan berkas dan pemeriksaan PR untuk masing-masing folder tersedia pada berkas `INTEGRASI.md` di tiap subfolder.
