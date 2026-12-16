@@ -332,7 +332,7 @@ Repositori ini menghimpun seluruh komponen proyek Tim `A26-CS039` dalam satu mon
 | Komponen | Folder Monorepo | Repositori Sumber | Status Integrasi |
 | :--- | :--- | :--- | :---: |
 | **Next-Gen AI Microservice** | [`ai/`](ai/README.md) | [Gahyaka/dimodali-ai-services](https://github.com/Gahyaka/dimodali-ai-services/tree/ba5feb9) | **Terintegrasi** (`ba5feb9`) |
-| **Full-Stack Web (Frontend & Backend)** | [`frontend/`](frontend/INTEGRASI.md), [`backend/`](backend/INTEGRASI.md) | [Gahyaka/dimodali-web](https://github.com/Gahyaka/dimodali-web) | Menunggu PR `integrasi/fs` |
+| **Full-Stack Web (Frontend & Backend)** | [`frontend/`](frontend/INTEGRASI.md), [`backend/`](backend/INTEGRASI.md) | [Gahyaka/dimodali-web (`b0bdb6c`)](https://github.com/Gahyaka/dimodali-web/tree/b0bdb6c) | **Terintegrasi** ([PR #1](https://github.com/Gahyaka/dimodali-smart-bakery/pull/1); sumber `b0bdb6c`) |
 | **Data Science & EDA** | [`ds/data/`](ds/data/INTEGRASI.md) | [Gahyaka/dimodali-data-analytics](https://github.com/Gahyaka/dimodali-data-analytics/tree/bebf26e) | **Terintegrasi** (`bebf26e`) |
 | **Dasbor Analitik Streamlit** | [`ds/dashboard/`](ds/dashboard/INTEGRASI.md) | [elvinaa12/dimodali-sales-dashboard](https://github.com/elvinaa12/dimodali-sales-dashboard/tree/e7184df) | **Terintegrasi** (`e7184df`) |
 
