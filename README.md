@@ -76,7 +76,7 @@ flowchart TB
     end
 
     subgraph DSLayer["Data Science & Analitik (ds/)"]
-        ST["Dasbor Analitik Streamlit\n5 Tab Interaktif\n(Supabase ds_reader / CSV)"]
+        ST["Dasbor Analitik Streamlit\n6 Tab (EDA + Forecasting Ridge)\n(Supabase ds_reader / CSV)"]
     end
 
     WA["WhatsApp Admin DimoDali\n(wa.me terformat / Redirect)"]
@@ -119,8 +119,8 @@ dimodali-smart-bakery/
 │   ├── requirements.txt
 │   └── README.md                 # Dokumentasi teknis mendalam AI Microservice
 ├── ds/
-│   ├── data/                     # DS — menu_catalog.json, intent_dataset.csv, dummy_transactions*.csv, eda_dimodali.ipynb/.py
-│   └── dashboard/                # DS — Dasbor Streamlit (app.py, requirements.txt, logo.jpg, .streamlit/config.toml)
+│   ├── data/                     # DS — menu_catalog.json, intent_dataset.csv, dummy_transactions*.csv, eda_dimodali.ipynb/.py, forecasting_dimodali.ipynb/.py
+│   └── dashboard/                # DS — Dasbor Streamlit 6 Tab (app.py, requirements.txt, logo.jpg, .streamlit/config.toml, README.md)
 ├── docs/
 │   └── PENGUJIAN.md              # Ringkasan pengujian komponen dan skenario lintas role
 ├── .gitignore
@@ -192,16 +192,19 @@ Dokumentasi teknis lengkap tersedia pada [`ai/README.md`](ai/README.md). Microse
 ### 4.3 Data Science, EDA & Dasbor Analitik (`ds/data/` & `ds/dashboard/`)
 
 - **Aset Data & Kamus Data (`ds/data/`):**
-  - `menu_catalog.json` (43 produk terverifikasi UMKM), `intent_dataset.csv` (450 baris seimbang 5 kelas), `eda_dimodali.ipynb` / `eda_dimodali.py`, serta dua berkas transaksi simulasi Zero-PII (`dummy_transactions.csv` 910 baris Sep–Nov 2026 dan `dummy_transactions_tambahan.csv` 2.793 baris Des 2025–Agu 2026; total **3.703 baris**, `0` duplikat, `0` nilai kosong, `100%` subtotal cocok = `Rp286.395.500`).
+  - `menu_catalog.json` (43 produk terverifikasi UMKM), `intent_dataset.csv` (450 baris seimbang 5 kelas), `eda_dimodali.ipynb` / `eda_dimodali.py`, `forecasting_dimodali.ipynb` / `forecasting_dimodali.py`, serta dua berkas transaksi simulasi Zero-PII (`dummy_transactions.csv` 910 baris Sep–Nov 2026 dan `dummy_transactions_tambahan.csv` 2.793 baris Des 2025–Agu 2026; total **3.703 baris**, `0` duplikat, `0` nilai kosong, `100%` subtotal cocok = `Rp286.395.500`).
   - **9 Kolom `dummy_transactions*.csv`:** `order_id` (kode unik), `created_at` (waktu WIB), `item_name`, `category`, `quantity`, `unit_price`, `total_price`, `payment_method` (`Tunai`/`QRIS`/`Transfer Bank`), dan `channel` (`offline`/`online`).
 - **Ringkasan 4 Pertanyaan Bisnis & Temuan EDA (Data Simulasi 3.703 Baris):**
   1. **Produk & Kategori Terlaris:** *Paket Snack Box 10k — Pilihan C* memimpin (`5.585` box / `36,5%`), diikuti *Pilihan A* (`5.105` box / `33,4%`) dan *Pilihan B* (`4.605` box / `30,1%`); kategori *Paket Snack Box* menyumbang `53,41%` dari total nilai checkout simulasi (`Rp286.395.500`).
   2. **Jam Ramai Pemesanan (WIB):** Puncak pagi terjadi pukul **07.00 WIB** (`884` transaksi) dan puncak sore pukul **16.00–18.00 WIB** (`1.452` transaksi).
   3. **AOV & Kewajiban DP 50%:** Pesanan `online` memiliki AOV lebih tinggi (`Rp330.461`) dibanding `offline` (`Rp36.912`) karena dominasi pesanan *Snack Box*, dengan `23` transaksi bernilai `>= Rp1.000.000`.
   4. **Acuan Kombinasi Paket:** Tiga paket standar Rp10.000 (A, B, C) dan sistem *Custom Snack Box* menjadi acuan panduan paket pada dasbor Streamlit.
+- **Model Forecasting Pesanan Harian (`forecasting_dimodali.ipynb`):**
+  - Menggunakan *temporal split* `80:20` tanpa kebocoran data pada seri kontinyu `362` hari (`284` hari latih `2025-12-08`–`2026-09-17`, `71` hari uji `2026-09-18`–`2026-11-27` setelah 7 hari awal `lag_7`).
+  - Membandingkan `Naive Lag-7` dan 3 model regresi sebelum vs sesudah *Feature Engineering* (`day_of_week`, `is_weekend`, `sin/cos_dow`, `is_payday`, `lag_1`, `lag_7`, `rolling_mean_7`, `rolling_std_7`), dengan penurunan RMSE test **Ridge `-21,0%`**, **Random Forest `-28,6%`**, dan **Gradient Boosting `-34,8%`**. Model terpilih **Ridge Regression** mencatat `MAE = 1,2729`, `RMSE = 1,4396`, `MAPE = 12,83%`, `R² = 0,3762` pada CSV uji (`MAE = 1,29`, `RMSE = 1,45`, `R² = 0,375` pada data Supabase).
 - **Dasbor Analitik Pemilik (`ds/dashboard/` — Streamlit):**
-  - Menyajikan **5 tab analitik** lengkap dengan 4 kartu KPI, filter rentang tanggal, kategori, dan jenis keranjang (`order_type`), label transparan *"Mode: Data Demo & Uji Coba"*, ekspor CSV, serta pilihan dua sumber data (**Database Live Supabase** melalui akun *read-only* `ds_reader` dan **Unggah File CSV**).
-  - Verifikasi langsung pada 14 Desember menunjukkan KPI dasbor cocok **100%** dengan query SQL Supabase (`3.716` pesanan, nilai checkout `Rp290.229.500`; filter `SNACKBOX`: `339` pesanan, `Rp153.150.000`).
+  - Menyajikan **6 tab analitik** (termasuk tab **`🔮 Prediksi Pesanan (ML)`** untuk horison `3 / 7 / 14 hari`) lengkap dengan 4 kartu KPI, filter rentang tanggal, kategori, dan jenis keranjang (`order_type`), label transparan *"Mode: Data Demo & Uji Coba"*, ekspor CSV, serta pilihan dua sumber data (**Database Live Supabase** melalui akun *read-only* `ds_reader` dan **Unggah File CSV**).
+  - Verifikasi langsung pada 14–15 Desember menunjukkan KPI dasbor cocok **100%** dengan query SQL Supabase (`3.716` pesanan, nilai checkout `Rp290.229.500`; filter `SNACKBOX`: `339` pesanan, `Rp153.150.000`).
 
 ---
 
@@ -258,7 +261,7 @@ Dievaluasi pada 700 ulasan seimbang (`560` dev / `140` hold-out test):
 - **Hasil Pengujian Terverifikasi ([`docs/PENGUJIAN.md`](docs/PENGUJIAN.md)):** `49/50` skenario komponen FastAPI lulus (termasuk `18/18` validasi input HTTP 422/401/200), `4/4` skenario Simulator 3 Mode Snack Box & validasi PO/budget lulus, `2/2` skenario Checkout Order-to-WhatsApp (`MIXED` DP 50% & `SINGLE` H+1) lulus, *graceful degradation* saat layanan AI mati lulus di `/chat-ai` & `/#testimoni`, responsivitas `390×844` & `1280×800` pada 5 halaman lulus (`0` overflow), login-logout portal pemilik `/dashboardanalitik` lulus, dan KPI dasbor Streamlit cocok **100%** dengan query SQL Supabase (`3.716` pesanan).
 - **Keterbatasan Sistem:**
   1. Pelatihan model AI dan analitik dasbor didominasi data sintetis/simulasi sehingga penghematan waktu layanan dan dampak bisnis nyata baru dapat diukur setelah sesi demonstrasi serta pemakaian bersama Ibu Prasti.
-  2. Pada antarmuka chat web, dokumen sumber aturan toko masih perlu difilter agar tidak ikut tampil sebagai kartu produk `Rp0`.
+  2. Filter `doc_type == "product"` sudah diterapkan pada `ai/app/services/rag_service.py` sehingga dokumen `INFO-STORE` dan `RULE-*` tidak lagi memancarkan kartu sumber `Rp0` dari microservice AI (efek pada layanan produksi berlaku penuh setelah redeploy Render dan sinkronisasi fungsi `enrichSources()` di backend web).
   3. Instance *free tier* Render mengalami *cold start* setelah 15 menit tidak aktif (dimitigasi *timeout* Axios 30 detik, *keep-alive ping* `/api/v1/health`, dan *graceful degradation* ke tombol WhatsApp).
 
 ---
@@ -301,15 +304,21 @@ npm run dev
 # Build & lint: npm run lint && npm run build
 ```
 
-### D. EDA & Dasbor Streamlit (`ds/`) — Port `8501`
+### D. EDA, Forecasting & Dasbor Streamlit (`ds/`) — Port `8501`
 ```bash
-# Menjalankan ulang ringkasan EDA lokal
+# Menjalankan ulang ringkasan EDA & evaluasi model forecasting lokal
 cd ds/data
 python eda_dimodali.py
+python forecasting_dimodali.py
 
-# Menjalankan dasbor analitik Streamlit
+# Menjalankan dasbor analitik Streamlit (pilih Unggah File CSV atau salin secrets.toml.example)
 cd ../dashboard
 python -m pip install -r requirements.txt
+# Untuk mode Database Live Supabase (read-only), siapkan .streamlit/secrets.toml:
+#   [connections.supabase]
+#   url = "postgresql://..."
+# atau set environment variable SUPABASE_DB_URL sebelum menjalankan Streamlit.
+# (Mode "Unggah File CSV" tetap dapat dijalankan secara lokal tanpa kredensial Supabase.)
 python -m streamlit run app.py
 ```
 
