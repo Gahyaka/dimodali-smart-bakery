@@ -1,0 +1,911 @@
+order_id,created_at,item_name,category,quantity,unit_price,total_price,payment_method,channel
+ORD-20260901-0008,2026-09-01 07:11:13,Marmer Cake Mini (Diameter 16 cm),Kue dan Dessert,3,45000,135000,Tunai,offline
+ORD-20260901-0004,2026-09-01 14:28:48,Roti Piscok (Pisang Coklat),Roti Manis dan Pastry,1,5000,5000,Tunai,offline
+ORD-20260901-0001,2026-09-01 14:29:08,Pizza DimoDali (Diameter 22 cm),Pizza dan Savory,2,30000,60000,Transfer Bank,online
+ORD-20260901-0003,2026-09-01 14:36:51,Bolen Pisang Coklat Keju (1 Box),Roti Manis dan Pastry,2,35000,70000,Tunai,offline
+ORD-20260901-0007,2026-09-01 14:38:05,Pizza DimoDali (Diameter 22 cm),Pizza dan Savory,1,30000,30000,Transfer Bank,online
+ORD-20260901-0002,2026-09-01 15:18:01,Paket Snack Box 10k — Pilihan C,Paket Snack Box,100,10000,1000000,Transfer Bank,online
+ORD-20260901-0006,2026-09-01 15:21:39,Ketan Hitam Panggang (Diameter 22 cm),Kue dan Dessert,2,55000,110000,Transfer Bank,online
+ORD-20260901-0005,2026-09-01 16:05:46,Garlic Bread,Roti Manis dan Pastry,1,8000,8000,QRIS,offline
+ORD-20260901-0009,2026-09-01 16:31:10,Garlic Bread,Roti Manis dan Pastry,1,8000,8000,QRIS,offline
+ORD-20260902-0014,2026-09-02 07:03:09,Paket Snack Box 10k — Pilihan C,Paket Snack Box,50,10000,500000,Transfer Bank,online
+ORD-20260902-0022,2026-09-02 07:16:55,Tahu Bakso,Gorengan dan Basah,4,2500,10000,QRIS,offline
+ORD-20260902-0017,2026-09-02 07:23:56,Kue Soes,Gorengan dan Basah,3,3000,9000,Tunai,offline
+ORD-20260902-0016,2026-09-02 07:28:34,Fudgie Brownies (Ukuran 20x20 cm),Kue dan Dessert,2,80000,160000,Tunai,offline
+ORD-20260902-0011,2026-09-02 07:29:36,Roti Tawar Milk Bread,Roti Tawar dan Loaf,3,16000,48000,Tunai,offline
+ORD-20260902-0021,2026-09-02 14:09:48,Paket Snack Box 10k — Pilihan A,Paket Snack Box,25,10000,250000,Transfer Bank,online
+ORD-20260902-0012,2026-09-02 14:34:08,Roti Tawar Gandum,Roti Tawar dan Loaf,2,20000,40000,Tunai,offline
+ORD-20260902-0010,2026-09-02 15:39:49,Mille Crepes Coklat,Kue dan Dessert,3,19000,57000,QRIS,offline
+ORD-20260902-0015,2026-09-02 16:59:33,Roti Tawar Gandum,Roti Tawar dan Loaf,2,20000,40000,QRIS,offline
+ORD-20260902-0018,2026-09-02 17:21:32,Paket Snack Box 10k — Pilihan A,Paket Snack Box,40,10000,400000,QRIS,online
+ORD-20260902-0020,2026-09-02 18:10:15,Mille Crepes Coklat,Kue dan Dessert,4,19000,76000,QRIS,offline
+ORD-20260902-0013,2026-09-02 18:22:23,Mille Crepes Matcha,Kue dan Dessert,6,18000,108000,Tunai,offline
+ORD-20260902-0019,2026-09-02 18:38:58,Ketan Hitam Keju Lumer,Kue dan Dessert,2,45000,90000,Tunai,offline
+ORD-20260903-0024,2026-09-03 07:00:37,Roti Krim Mesis,Roti Manis dan Pastry,1,5000,5000,QRIS,offline
+ORD-20260903-0025,2026-09-03 07:01:55,Paket Snack Box 10k — Pilihan C,Paket Snack Box,30,10000,300000,Transfer Bank,online
+ORD-20260903-0027,2026-09-03 07:13:22,Karipap DimoDali (Curry Puff),Gorengan dan Basah,4,3500,14000,Tunai,offline
+ORD-20260903-0032,2026-09-03 14:50:16,Brownies Kukus (Ukuran 20x10 cm),Kue dan Dessert,1,40000,40000,Transfer Bank,online
+ORD-20260903-0023,2026-09-03 15:26:41,Roti Caterpillar Sosis,Roti Manis dan Pastry,4,5000,20000,Tunai,offline
+ORD-20260903-0028,2026-09-03 16:07:25,Marmer Cake Besar (Diameter 24 cm),Kue dan Dessert,2,75000,150000,Tunai,offline
+ORD-20260903-0029,2026-09-03 16:17:27,Mille Crepes Blueberry,Kue dan Dessert,2,18000,36000,QRIS,offline
+ORD-20260903-0026,2026-09-03 17:13:36,Garlic Bread,Roti Manis dan Pastry,3,8000,24000,QRIS,offline
+ORD-20260903-0031,2026-09-03 17:52:26,Roti Sarikaya,Roti Manis dan Pastry,1,5000,5000,Tunai,offline
+ORD-20260903-0030,2026-09-03 18:41:06,Paket Snack Box 10k — Pilihan C,Paket Snack Box,20,10000,200000,QRIS,online
+ORD-20260904-0040,2026-09-04 07:07:23,Karipap DimoDali (Curry Puff),Gorengan dan Basah,4,3500,14000,QRIS,offline
+ORD-20260904-0045,2026-09-04 07:08:10,Roti Blueberry Cheese,Roti Manis dan Pastry,2,6000,12000,Tunai,offline
+ORD-20260904-0034,2026-09-04 14:07:37,Paket Snack Box 10k — Pilihan C,Paket Snack Box,25,10000,250000,Transfer Bank,online
+ORD-20260904-0033,2026-09-04 14:25:18,Mille Crepes Matcha,Kue dan Dessert,1,18000,18000,QRIS,offline
+ORD-20260904-0037,2026-09-04 14:34:13,Donat DimoDali (1 Lusin),Roti Manis dan Pastry,1,42000,42000,Tunai,offline
+ORD-20260904-0039,2026-09-04 16:12:04,Roti Keju,Roti Manis dan Pastry,2,5000,10000,Tunai,offline
+ORD-20260904-0043,2026-09-04 16:43:13,Pandan Mini (Diameter 16 cm),Kue dan Dessert,4,35000,140000,Tunai,offline
+ORD-20260904-0038,2026-09-04 16:58:20,Pastel,Gorengan dan Basah,5,2500,12500,Tunai,offline
+ORD-20260904-0036,2026-09-04 17:14:38,Mille Crepes Coklat,Kue dan Dessert,1,19000,19000,QRIS,offline
+ORD-20260904-0044,2026-09-04 17:37:05,Pizza DimoDali (Diameter 22 cm),Pizza dan Savory,3,30000,90000,Tunai,offline
+ORD-20260904-0035,2026-09-04 17:39:38,Mille Crepes Strawberry,Kue dan Dessert,4,19000,76000,Tunai,offline
+ORD-20260904-0042,2026-09-04 17:48:16,Mille Crepes Vanila,Kue dan Dessert,1,15000,15000,Tunai,offline
+ORD-20260904-0041,2026-09-04 18:54:33,Ketan Hitam Keju Lumer,Kue dan Dessert,3,45000,135000,Tunai,offline
+ORD-20260905-0051,2026-09-05 15:28:24,Bolen Pisang Coklat Keju (1 Box),Roti Manis dan Pastry,2,35000,70000,Tunai,offline
+ORD-20260905-0050,2026-09-05 16:26:50,Pastel,Gorengan dan Basah,3,2500,7500,QRIS,offline
+ORD-20260905-0047,2026-09-05 16:34:57,Pastel,Gorengan dan Basah,5,2500,12500,Tunai,offline
+ORD-20260905-0046,2026-09-05 17:50:34,Mille Crepes Coklat,Kue dan Dessert,2,19000,38000,Tunai,offline
+ORD-20260905-0049,2026-09-05 18:01:55,Mille Crepes Blueberry,Kue dan Dessert,3,18000,54000,Tunai,offline
+ORD-20260905-0048,2026-09-05 18:56:06,Roti Piscok (Pisang Coklat),Roti Manis dan Pastry,2,5000,10000,QRIS,offline
+ORD-20260906-0058,2026-09-06 15:32:46,Box Roti Manis Aneka Rasa (Isi 10 Pcs),Roti Manis dan Pastry,1,5000,5000,QRIS,offline
+ORD-20260906-0055,2026-09-06 16:52:22,Marmer Cake Besar (Diameter 24 cm),Kue dan Dessert,1,75000,75000,Tunai,offline
+ORD-20260906-0060,2026-09-06 17:26:19,Roti Abon,Roti Manis dan Pastry,4,8000,32000,Tunai,offline
+ORD-20260906-0054,2026-09-06 17:45:56,Kue Soes,Gorengan dan Basah,1,3000,3000,QRIS,offline
+ORD-20260906-0052,2026-09-06 18:00:14,Mille Crepes Coklat,Kue dan Dessert,1,19000,19000,Tunai,offline
+ORD-20260906-0053,2026-09-06 18:06:22,Pizza DimoDali (Diameter 22 cm),Pizza dan Savory,2,30000,60000,QRIS,offline
+ORD-20260906-0059,2026-09-06 18:41:08,Mille Crepes Blueberry,Kue dan Dessert,3,18000,54000,Tunai,offline
+ORD-20260906-0056,2026-09-06 18:44:12,Roti Tawar Gandum,Roti Tawar dan Loaf,3,20000,60000,Tunai,offline
+ORD-20260906-0057,2026-09-06 18:56:12,Roti Piscok (Pisang Coklat),Roti Manis dan Pastry,1,5000,5000,QRIS,offline
+ORD-20260907-0067,2026-09-07 07:07:58,"Roti Triple (Coklat, Blueberry, Susu)",Roti Manis dan Pastry,3,5000,15000,QRIS,offline
+ORD-20260907-0069,2026-09-07 14:21:47,Bolen Pisang Coklat Keju (1 Box),Roti Manis dan Pastry,1,35000,35000,QRIS,offline
+ORD-20260907-0070,2026-09-07 15:40:33,Roti Sarikaya,Roti Manis dan Pastry,1,5000,5000,Tunai,offline
+ORD-20260907-0068,2026-09-07 16:56:39,Karipap DimoDali (Curry Puff),Gorengan dan Basah,4,3500,14000,Tunai,offline
+ORD-20260907-0061,2026-09-07 17:23:20,Garlic Bread,Roti Manis dan Pastry,2,8000,16000,Tunai,offline
+ORD-20260907-0066,2026-09-07 17:44:49,Roti Krim Mesis,Roti Manis dan Pastry,1,5000,5000,QRIS,offline
+ORD-20260907-0062,2026-09-07 17:52:42,Mille Crepes Strawberry,Kue dan Dessert,2,19000,38000,Tunai,offline
+ORD-20260907-0063,2026-09-07 18:01:43,Roti Tawar Milk Bread,Roti Tawar dan Loaf,3,16000,48000,Tunai,offline
+ORD-20260907-0065,2026-09-07 18:34:25,Mille Crepes Matcha,Kue dan Dessert,3,18000,54000,Tunai,offline
+ORD-20260907-0064,2026-09-07 18:49:54,Brownies Kukus (Ukuran 20x10 cm),Kue dan Dessert,1,40000,40000,Transfer Bank,online
+ORD-20260908-0081,2026-09-08 07:07:12,Pandan Mini (Diameter 16 cm),Kue dan Dessert,1,35000,35000,Transfer Bank,online
+ORD-20260908-0076,2026-09-08 07:10:42,Roti Abon,Roti Manis dan Pastry,1,8000,8000,Tunai,offline
+ORD-20260908-0078,2026-09-08 07:14:11,Donat DimoDali (1 Lusin),Roti Manis dan Pastry,1,42000,42000,Tunai,offline
+ORD-20260908-0074,2026-09-08 14:46:19,Ketan Hitam Panggang (Diameter 22 cm),Kue dan Dessert,4,55000,220000,QRIS,offline
+ORD-20260908-0072,2026-09-08 14:54:26,Roti Caterpillar Pisang,Roti Manis dan Pastry,2,5000,10000,Tunai,offline
+ORD-20260908-0073,2026-09-08 15:39:37,Pastel,Gorengan dan Basah,1,2500,2500,QRIS,offline
+ORD-20260908-0071,2026-09-08 15:55:34,Mille Crepes Strawberry,Kue dan Dessert,1,19000,19000,Tunai,offline
+ORD-20260908-0077,2026-09-08 16:03:58,Roti Abon,Roti Manis dan Pastry,2,8000,16000,Tunai,offline
+ORD-20260908-0080,2026-09-08 17:37:22,Mille Crepes Matcha,Kue dan Dessert,1,18000,18000,QRIS,offline
+ORD-20260908-0079,2026-09-08 18:06:48,Tahu Bakso,Gorengan dan Basah,2,2500,5000,QRIS,offline
+ORD-20260908-0075,2026-09-08 18:40:51,Cranberry Cheese,Roti Manis dan Pastry,1,14000,14000,Tunai,offline
+ORD-20260909-0086,2026-09-09 07:17:27,Mille Crepes Strawberry,Kue dan Dessert,2,19000,38000,Tunai,offline
+ORD-20260909-0083,2026-09-09 07:26:10,Mille Crepes Strawberry,Kue dan Dessert,1,19000,19000,Tunai,offline
+ORD-20260909-0087,2026-09-09 14:56:23,Pizza DimoDali (Diameter 22 cm),Pizza dan Savory,3,30000,90000,QRIS,offline
+ORD-20260909-0082,2026-09-09 15:30:16,Fudgie Brownies (Ukuran 20x20 cm),Kue dan Dessert,1,80000,80000,Tunai,offline
+ORD-20260909-0090,2026-09-09 15:37:29,Roti Coklat Lumer,Roti Manis dan Pastry,3,5000,15000,Tunai,offline
+ORD-20260909-0085,2026-09-09 18:09:54,Pandan Mini (Diameter 16 cm),Kue dan Dessert,3,35000,105000,QRIS,offline
+ORD-20260909-0084,2026-09-09 18:21:45,Mille Crepes Blueberry,Kue dan Dessert,2,18000,36000,QRIS,offline
+ORD-20260909-0089,2026-09-09 18:46:17,Roti Caterpillar Pisang,Roti Manis dan Pastry,1,5000,5000,QRIS,offline
+ORD-20260909-0088,2026-09-09 18:54:17,Pizza DimoDali (Diameter 22 cm),Pizza dan Savory,4,30000,120000,QRIS,offline
+ORD-20260910-0096,2026-09-10 07:06:20,Roti Caterpillar Pisang,Roti Manis dan Pastry,1,5000,5000,QRIS,offline
+ORD-20260910-0092,2026-09-10 14:02:33,Pastel,Gorengan dan Basah,1,2500,2500,QRIS,offline
+ORD-20260910-0098,2026-09-10 14:02:45,Roti Keju,Roti Manis dan Pastry,1,5000,5000,QRIS,offline
+ORD-20260910-0091,2026-09-10 14:28:22,Brownies Kukus (Ukuran 20x10 cm),Kue dan Dessert,2,40000,80000,QRIS,offline
+ORD-20260910-0100,2026-09-10 14:57:21,Mille Crepes Blueberry,Kue dan Dessert,1,18000,18000,QRIS,offline
+ORD-20260910-0094,2026-09-10 15:29:15,Paket Snack Box 10k — Pilihan C,Paket Snack Box,40,10000,400000,Transfer Bank,online
+ORD-20260910-0095,2026-09-10 15:36:35,Roti Caterpillar Pisang,Roti Manis dan Pastry,3,5000,15000,Tunai,offline
+ORD-20260910-0102,2026-09-10 16:38:05,Kletikan / Snack Asin Gurih,Lain-lain,1,1000,1000,QRIS,offline
+ORD-20260910-0097,2026-09-10 17:07:38,Roti Tawar Zebra,Roti Tawar dan Loaf,1,20000,20000,Tunai,offline
+ORD-20260910-0099,2026-09-10 17:47:40,Bolen Pisang Coklat Keju (1 Box),Roti Manis dan Pastry,1,35000,35000,QRIS,offline
+ORD-20260910-0101,2026-09-10 18:22:31,Mille Crepes Strawberry,Kue dan Dessert,2,19000,38000,Tunai,offline
+ORD-20260910-0093,2026-09-10 18:59:30,Pizza DimoDali (Diameter 22 cm),Pizza dan Savory,2,30000,60000,QRIS,offline
+ORD-20260911-0109,2026-09-11 07:05:50,Roti Coklat Lumer,Roti Manis dan Pastry,2,5000,10000,Tunai,offline
+ORD-20260911-0114,2026-09-11 14:12:30,Roti Piscok (Pisang Coklat),Roti Manis dan Pastry,2,5000,10000,QRIS,offline
+ORD-20260911-0110,2026-09-11 14:35:32,Roti Keju,Roti Manis dan Pastry,2,5000,10000,Tunai,offline
+ORD-20260911-0106,2026-09-11 15:17:30,Paket Snack Box 10k — Pilihan A,Paket Snack Box,35,10000,350000,Transfer Bank,online
+ORD-20260911-0104,2026-09-11 15:20:03,Cranberry Cheese,Roti Manis dan Pastry,3,14000,42000,QRIS,offline
+ORD-20260911-0113,2026-09-11 15:24:28,Lemper Ayam,Gorengan dan Basah,1,2500,2500,Tunai,offline
+ORD-20260911-0105,2026-09-11 15:25:05,Mille Crepes Blueberry,Kue dan Dessert,1,18000,18000,Tunai,offline
+ORD-20260911-0107,2026-09-11 15:28:14,Lemper Ayam,Gorengan dan Basah,3,2500,7500,Tunai,offline
+ORD-20260911-0115,2026-09-11 15:29:31,Roti Tawar Zebra,Roti Tawar dan Loaf,5,20000,100000,QRIS,offline
+ORD-20260911-0112,2026-09-11 16:02:48,Donat DimoDali (1 Lusin),Roti Manis dan Pastry,1,42000,42000,Tunai,offline
+ORD-20260911-0103,2026-09-11 17:06:24,"Roti Triple (Coklat, Blueberry, Susu)",Roti Manis dan Pastry,2,5000,10000,QRIS,offline
+ORD-20260911-0108,2026-09-11 18:25:07,Roti Keju,Roti Manis dan Pastry,2,5000,10000,QRIS,offline
+ORD-20260911-0111,2026-09-11 18:48:16,Mille Crepes Coklat,Kue dan Dessert,1,19000,19000,QRIS,offline
+ORD-20260912-0116,2026-09-12 16:05:20,Paket Snack Box 10k — Pilihan B,Paket Snack Box,60,10000,600000,QRIS,online
+ORD-20260912-0123,2026-09-12 16:47:21,Marmer Cake Besar (Diameter 24 cm),Kue dan Dessert,3,75000,225000,Transfer Bank,online
+ORD-20260912-0119,2026-09-12 17:34:40,Cranberry Cheese,Roti Manis dan Pastry,1,14000,14000,Tunai,offline
+ORD-20260912-0118,2026-09-12 17:37:13,Roti Tawar Gandum,Roti Tawar dan Loaf,1,20000,20000,Tunai,offline
+ORD-20260912-0120,2026-09-12 17:42:14,Kletikan / Snack Asin Gurih,Lain-lain,4,1000,4000,Tunai,offline
+ORD-20260912-0122,2026-09-12 17:49:24,Mille Crepes Blueberry,Kue dan Dessert,2,18000,36000,QRIS,offline
+ORD-20260912-0125,2026-09-12 18:19:29,Pastel,Gorengan dan Basah,4,2500,10000,QRIS,offline
+ORD-20260912-0117,2026-09-12 18:30:26,Paket Snack Box 10k — Pilihan C,Paket Snack Box,40,10000,400000,Transfer Bank,online
+ORD-20260912-0121,2026-09-12 18:34:59,Marmer Cake Besar (Diameter 24 cm),Kue dan Dessert,1,75000,75000,Transfer Bank,online
+ORD-20260912-0124,2026-09-12 18:55:31,Bolen Pisang Coklat Keju (1 Box),Roti Manis dan Pastry,1,35000,35000,Tunai,offline
+ORD-20260913-0132,2026-09-13 15:59:47,Mille Crepes Strawberry,Kue dan Dessert,5,19000,95000,QRIS,offline
+ORD-20260913-0126,2026-09-13 16:46:02,Roti Caterpillar Pisang,Roti Manis dan Pastry,2,5000,10000,QRIS,offline
+ORD-20260913-0129,2026-09-13 17:50:04,Garlic Bread,Roti Manis dan Pastry,5,8000,40000,Tunai,offline
+ORD-20260913-0130,2026-09-13 18:13:54,Donat DimoDali (1 Lusin),Roti Manis dan Pastry,1,42000,42000,QRIS,offline
+ORD-20260913-0128,2026-09-13 18:27:06,Roti Krim Susu,Roti Manis dan Pastry,2,5000,10000,QRIS,offline
+ORD-20260913-0131,2026-09-13 18:33:55,Roti Keju,Roti Manis dan Pastry,2,5000,10000,Tunai,offline
+ORD-20260913-0127,2026-09-13 18:54:09,Roti Kelapa,Roti Manis dan Pastry,1,4000,4000,Tunai,offline
+ORD-20260914-0137,2026-09-14 07:30:22,Roti Tawar Milk Bread,Roti Tawar dan Loaf,5,16000,80000,QRIS,offline
+ORD-20260914-0138,2026-09-14 14:50:54,Roti Sarikaya,Roti Manis dan Pastry,1,5000,5000,Tunai,offline
+ORD-20260914-0134,2026-09-14 14:53:36,Pandan Mini (Diameter 16 cm),Kue dan Dessert,1,35000,35000,Tunai,offline
+ORD-20260914-0136,2026-09-14 15:26:00,Box Roti Manis Aneka Rasa (Isi 10 Pcs),Roti Manis dan Pastry,1,5000,5000,Tunai,offline
+ORD-20260914-0135,2026-09-14 15:28:15,Roti Kelapa,Roti Manis dan Pastry,2,4000,8000,Tunai,offline
+ORD-20260914-0133,2026-09-14 17:34:02,Roti Caterpillar Pisang,Roti Manis dan Pastry,1,5000,5000,Tunai,offline
+ORD-20260914-0140,2026-09-14 17:37:58,Cranberry Cheese,Roti Manis dan Pastry,2,14000,28000,QRIS,offline
+ORD-20260914-0139,2026-09-14 18:08:01,Kue Soes,Gorengan dan Basah,3,3000,9000,Tunai,offline
+ORD-20260914-0141,2026-09-14 18:48:51,Roti Piscok (Pisang Coklat),Roti Manis dan Pastry,2,5000,10000,Tunai,offline
+ORD-20260915-0143,2026-09-15 07:09:20,Mille Crepes Blueberry,Kue dan Dessert,1,18000,18000,Tunai,offline
+ORD-20260915-0147,2026-09-15 07:12:00,Roti Caterpillar Sosis,Roti Manis dan Pastry,2,5000,10000,QRIS,offline
+ORD-20260915-0151,2026-09-15 15:09:08,Paket Snack Box 10k — Pilihan B,Paket Snack Box,100,10000,1000000,QRIS,online
+ORD-20260915-0146,2026-09-15 15:27:46,Donat DimoDali (1 Lusin),Roti Manis dan Pastry,1,42000,42000,QRIS,offline
+ORD-20260915-0145,2026-09-15 15:52:21,Karipap DimoDali (Curry Puff),Gorengan dan Basah,2,3500,7000,Tunai,offline
+ORD-20260915-0150,2026-09-15 16:14:08,Mille Crepes Coklat,Kue dan Dessert,1,19000,19000,QRIS,offline
+ORD-20260915-0144,2026-09-15 16:34:53,Mille Crepes Blueberry,Kue dan Dessert,4,18000,72000,QRIS,offline
+ORD-20260915-0149,2026-09-15 17:18:14,Pizza DimoDali (Diameter 22 cm),Pizza dan Savory,2,30000,60000,Tunai,offline
+ORD-20260915-0148,2026-09-15 17:21:23,Mille Crepes Strawberry,Kue dan Dessert,1,19000,19000,Tunai,offline
+ORD-20260915-0142,2026-09-15 18:53:02,Roti Tawar Milk Bread,Roti Tawar dan Loaf,2,16000,32000,Tunai,offline
+ORD-20260916-0154,2026-09-16 07:21:23,Roti Keju,Roti Manis dan Pastry,1,5000,5000,Tunai,offline
+ORD-20260916-0159,2026-09-16 07:25:50,Paket Snack Box 10k — Pilihan B,Paket Snack Box,20,10000,200000,Transfer Bank,online
+ORD-20260916-0162,2026-09-16 14:04:03,Kletikan / Snack Asin Gurih,Lain-lain,4,1000,4000,Tunai,offline
+ORD-20260916-0161,2026-09-16 14:29:39,Mille Crepes Coklat,Kue dan Dessert,3,19000,57000,QRIS,offline
+ORD-20260916-0157,2026-09-16 15:52:14,Roti Caterpillar Pisang,Roti Manis dan Pastry,1,5000,5000,QRIS,offline
+ORD-20260916-0164,2026-09-16 17:10:45,Roti Caterpillar Pisang,Roti Manis dan Pastry,6,5000,30000,Tunai,offline
+ORD-20260916-0153,2026-09-16 17:35:44,Roti Piscok (Pisang Coklat),Roti Manis dan Pastry,2,5000,10000,QRIS,offline
+ORD-20260916-0158,2026-09-16 17:49:08,Paket Snack Box 10k — Pilihan A,Paket Snack Box,20,10000,200000,Transfer Bank,online
+ORD-20260916-0152,2026-09-16 17:50:56,Roti Abon,Roti Manis dan Pastry,1,8000,8000,Tunai,offline
+ORD-20260916-0156,2026-09-16 18:02:08,Marmer Cake Mini (Diameter 16 cm),Kue dan Dessert,1,45000,45000,QRIS,online
+ORD-20260916-0163,2026-09-16 18:27:04,Ketan Hitam Panggang (Diameter 22 cm),Kue dan Dessert,2,55000,110000,Transfer Bank,online
+ORD-20260916-0155,2026-09-16 18:29:05,Donat DimoDali (1 Lusin),Roti Manis dan Pastry,1,42000,42000,Tunai,offline
+ORD-20260916-0160,2026-09-16 18:38:07,Brownies Kukus (Ukuran 20x10 cm),Kue dan Dessert,1,40000,40000,Transfer Bank,online
+ORD-20260917-0169,2026-09-17 07:01:37,Roti Blueberry Cheese,Roti Manis dan Pastry,3,6000,18000,Tunai,offline
+ORD-20260917-0171,2026-09-17 07:16:13,Karipap DimoDali (Curry Puff),Gorengan dan Basah,1,3500,3500,Tunai,offline
+ORD-20260917-0168,2026-09-17 14:12:53,Mille Crepes Strawberry,Kue dan Dessert,2,19000,38000,QRIS,offline
+ORD-20260917-0174,2026-09-17 14:24:17,Marmer Cake Mini (Diameter 16 cm),Kue dan Dessert,2,45000,90000,Tunai,offline
+ORD-20260917-0172,2026-09-17 15:38:17,Roti Coklat Lumer,Roti Manis dan Pastry,3,5000,15000,QRIS,offline
+ORD-20260917-0165,2026-09-17 15:42:44,Mille Crepes Vanila,Kue dan Dessert,3,15000,45000,QRIS,offline
+ORD-20260917-0176,2026-09-17 16:48:26,Paket Snack Box 10k — Pilihan A,Paket Snack Box,40,10000,400000,Transfer Bank,online
+ORD-20260917-0167,2026-09-17 18:11:27,Roti Tawar Milk Bread,Roti Tawar dan Loaf,1,16000,16000,QRIS,offline
+ORD-20260917-0170,2026-09-17 18:25:55,Lemper Ayam,Gorengan dan Basah,1,2500,2500,Tunai,offline
+ORD-20260917-0166,2026-09-17 18:26:28,Bolen Pisang Coklat Keju (1 Box),Roti Manis dan Pastry,1,35000,35000,QRIS,offline
+ORD-20260917-0175,2026-09-17 18:43:42,Paket Snack Box 10k — Pilihan A,Paket Snack Box,100,10000,1000000,QRIS,online
+ORD-20260917-0173,2026-09-17 18:49:43,Pizza DimoDali (Diameter 22 cm),Pizza dan Savory,1,30000,30000,QRIS,offline
+ORD-20260918-0179,2026-09-18 07:13:07,Karipap DimoDali (Curry Puff),Gorengan dan Basah,2,3500,7000,Tunai,offline
+ORD-20260918-0187,2026-09-18 07:20:07,Roti Krim Mesis,Roti Manis dan Pastry,4,5000,20000,Tunai,offline
+ORD-20260918-0186,2026-09-18 14:11:25,Bolen Pisang Coklat Keju (1 Box),Roti Manis dan Pastry,1,35000,35000,Tunai,offline
+ORD-20260918-0181,2026-09-18 14:16:00,Roti Kelapa,Roti Manis dan Pastry,2,4000,8000,Tunai,offline
+ORD-20260918-0183,2026-09-18 14:59:58,Mille Crepes Strawberry,Kue dan Dessert,2,19000,38000,Tunai,offline
+ORD-20260918-0182,2026-09-18 15:12:53,Donat DimoDali (1 Lusin),Roti Manis dan Pastry,1,42000,42000,Tunai,offline
+ORD-20260918-0178,2026-09-18 15:25:27,Roti Sarikaya,Roti Manis dan Pastry,2,5000,10000,Tunai,offline
+ORD-20260918-0185,2026-09-18 15:29:58,Roti Piscok (Pisang Coklat),Roti Manis dan Pastry,2,5000,10000,Tunai,offline
+ORD-20260918-0177,2026-09-18 16:10:56,Mille Crepes Coklat,Kue dan Dessert,1,19000,19000,Tunai,offline
+ORD-20260918-0184,2026-09-18 16:37:07,Roti Abon,Roti Manis dan Pastry,5,8000,40000,Tunai,offline
+ORD-20260918-0180,2026-09-18 17:38:00,Mille Crepes Matcha,Kue dan Dessert,5,18000,90000,QRIS,offline
+ORD-20260919-0188,2026-09-19 15:51:11,Cranberry Cheese,Roti Manis dan Pastry,3,14000,42000,QRIS,offline
+ORD-20260919-0192,2026-09-19 16:14:04,Pizza DimoDali (Diameter 22 cm),Pizza dan Savory,5,30000,150000,Tunai,offline
+ORD-20260919-0194,2026-09-19 17:55:20,Cranberry Cheese,Roti Manis dan Pastry,2,14000,28000,QRIS,offline
+ORD-20260919-0191,2026-09-19 18:06:37,Mille Crepes Coklat,Kue dan Dessert,2,19000,38000,Tunai,offline
+ORD-20260919-0190,2026-09-19 18:12:55,Kue Soes,Gorengan dan Basah,2,3000,6000,Tunai,offline
+ORD-20260919-0189,2026-09-19 18:34:29,Brownies Kukus (Ukuran 20x10 cm),Kue dan Dessert,2,40000,80000,QRIS,online
+ORD-20260919-0193,2026-09-19 18:45:35,Tahu Bakso,Gorengan dan Basah,3,2500,7500,Tunai,offline
+ORD-20260920-0199,2026-09-20 15:21:37,Donat DimoDali (1 Lusin),Roti Manis dan Pastry,2,42000,84000,Tunai,offline
+ORD-20260920-0201,2026-09-20 15:33:42,Marmer Cake Mini (Diameter 16 cm),Kue dan Dessert,5,45000,225000,QRIS,offline
+ORD-20260920-0202,2026-09-20 16:49:32,Roti Piscok (Pisang Coklat),Roti Manis dan Pastry,2,5000,10000,Tunai,offline
+ORD-20260920-0200,2026-09-20 17:47:38,Marmer Cake Mini (Diameter 16 cm),Kue dan Dessert,1,45000,45000,Tunai,offline
+ORD-20260920-0195,2026-09-20 18:14:45,Paket Snack Box 10k — Pilihan C,Paket Snack Box,25,10000,250000,Transfer Bank,online
+ORD-20260920-0198,2026-09-20 18:20:18,Roti Tawar Gandum,Roti Tawar dan Loaf,4,20000,80000,QRIS,offline
+ORD-20260920-0203,2026-09-20 18:33:12,Paket Snack Box 10k — Pilihan A,Paket Snack Box,25,10000,250000,Transfer Bank,online
+ORD-20260920-0196,2026-09-20 18:38:33,Cranberry Cheese,Roti Manis dan Pastry,2,14000,28000,QRIS,offline
+ORD-20260920-0197,2026-09-20 18:57:38,Mille Crepes Coklat,Kue dan Dessert,2,19000,38000,Tunai,offline
+ORD-20260921-0212,2026-09-21 07:01:25,Roti Krim Mesis,Roti Manis dan Pastry,2,5000,10000,Tunai,offline
+ORD-20260921-0205,2026-09-21 07:05:53,Pizza DimoDali (Diameter 22 cm),Pizza dan Savory,4,30000,120000,QRIS,offline
+ORD-20260921-0206,2026-09-21 15:33:15,Marmer Cake Besar (Diameter 24 cm),Kue dan Dessert,2,75000,150000,QRIS,online
+ORD-20260921-0207,2026-09-21 15:44:50,Garlic Bread,Roti Manis dan Pastry,4,8000,32000,Tunai,offline
+ORD-20260921-0211,2026-09-21 16:55:05,Pastel,Gorengan dan Basah,1,2500,2500,Tunai,offline
+ORD-20260921-0204,2026-09-21 17:07:02,Donat DimoDali (1 Lusin),Roti Manis dan Pastry,2,42000,84000,Tunai,offline
+ORD-20260921-0208,2026-09-21 18:30:49,Roti Tawar Zebra,Roti Tawar dan Loaf,2,20000,40000,Tunai,offline
+ORD-20260921-0210,2026-09-21 18:37:54,Mille Crepes Vanila,Kue dan Dessert,1,15000,15000,Tunai,offline
+ORD-20260921-0209,2026-09-21 18:48:08,Bolen Pisang Coklat Keju (1 Box),Roti Manis dan Pastry,1,35000,35000,Tunai,offline
+ORD-20260922-0220,2026-09-22 07:12:23,Roti Piscok (Pisang Coklat),Roti Manis dan Pastry,2,5000,10000,Tunai,offline
+ORD-20260922-0215,2026-09-22 07:30:46,Roti Abon,Roti Manis dan Pastry,3,8000,24000,Tunai,offline
+ORD-20260922-0218,2026-09-22 15:14:26,Paket Snack Box 10k — Pilihan C,Paket Snack Box,20,10000,200000,Transfer Bank,online
+ORD-20260922-0216,2026-09-22 15:22:50,Pizza DimoDali (Diameter 22 cm),Pizza dan Savory,1,30000,30000,QRIS,offline
+ORD-20260922-0222,2026-09-22 15:23:11,Karipap DimoDali (Curry Puff),Gorengan dan Basah,3,3500,10500,QRIS,offline
+ORD-20260922-0221,2026-09-22 16:13:49,Choco Melt,Roti Manis dan Pastry,3,14000,42000,Tunai,offline
+ORD-20260922-0217,2026-09-22 17:20:32,Roti Coklat Lumer,Roti Manis dan Pastry,3,5000,15000,Tunai,offline
+ORD-20260922-0214,2026-09-22 18:31:28,Pizza DimoDali (Diameter 22 cm),Pizza dan Savory,4,30000,120000,Tunai,offline
+ORD-20260922-0219,2026-09-22 18:40:32,Brownies Kukus (Ukuran 20x10 cm),Kue dan Dessert,2,40000,80000,Tunai,offline
+ORD-20260922-0213,2026-09-22 18:54:21,Pandan Mini (Diameter 16 cm),Kue dan Dessert,1,35000,35000,QRIS,online
+ORD-20260923-0226,2026-09-23 07:11:27,Ketan Hitam Panggang (Diameter 22 cm),Kue dan Dessert,4,55000,220000,Tunai,offline
+ORD-20260923-0228,2026-09-23 07:19:52,Roti Coklat Lumer,Roti Manis dan Pastry,2,5000,10000,Tunai,offline
+ORD-20260923-0224,2026-09-23 14:06:20,Fudgie Brownies (Ukuran 20x20 cm),Kue dan Dessert,5,80000,400000,Transfer Bank,online
+ORD-20260923-0227,2026-09-23 15:04:23,Lemper Ayam,Gorengan dan Basah,2,2500,5000,QRIS,offline
+ORD-20260923-0233,2026-09-23 15:13:02,Cranberry Cheese,Roti Manis dan Pastry,3,14000,42000,QRIS,offline
+ORD-20260923-0229,2026-09-23 15:18:45,Roti Krim Mesis,Roti Manis dan Pastry,3,5000,15000,Tunai,offline
+ORD-20260923-0223,2026-09-23 17:39:45,Fudgie Brownies (Ukuran 20x20 cm),Kue dan Dessert,2,80000,160000,Tunai,offline
+ORD-20260923-0225,2026-09-23 17:55:18,Roti Piscok (Pisang Coklat),Roti Manis dan Pastry,3,5000,15000,QRIS,offline
+ORD-20260923-0230,2026-09-23 18:16:39,Marmer Cake Besar (Diameter 24 cm),Kue dan Dessert,2,75000,150000,QRIS,online
+ORD-20260923-0231,2026-09-23 18:22:23,Paket Snack Box 10k — Pilihan C,Paket Snack Box,100,10000,1000000,Transfer Bank,online
+ORD-20260923-0234,2026-09-23 18:44:08,Roti Keju,Roti Manis dan Pastry,2,5000,10000,Tunai,offline
+ORD-20260923-0232,2026-09-23 18:57:50,Paket Snack Box 10k — Pilihan A,Paket Snack Box,20,10000,200000,Transfer Bank,online
+ORD-20260924-0235,2026-09-24 07:05:31,Roti Caterpillar Sosis,Roti Manis dan Pastry,1,5000,5000,Tunai,offline
+ORD-20260924-0244,2026-09-24 07:16:58,Karipap DimoDali (Curry Puff),Gorengan dan Basah,2,3500,7000,Tunai,offline
+ORD-20260924-0240,2026-09-24 07:25:31,Roti Keju,Roti Manis dan Pastry,2,5000,10000,QRIS,offline
+ORD-20260924-0238,2026-09-24 14:45:45,Mille Crepes Coklat,Kue dan Dessert,2,19000,38000,QRIS,offline
+ORD-20260924-0242,2026-09-24 15:14:04,Mille Crepes Vanila,Kue dan Dessert,2,15000,30000,Tunai,offline
+ORD-20260924-0237,2026-09-24 15:56:45,"Roti Triple (Coklat, Blueberry, Susu)",Roti Manis dan Pastry,1,5000,5000,QRIS,offline
+ORD-20260924-0243,2026-09-24 16:16:56,Karipap DimoDali (Curry Puff),Gorengan dan Basah,2,3500,7000,Tunai,offline
+ORD-20260924-0241,2026-09-24 17:39:19,Roti Abon,Roti Manis dan Pastry,3,8000,24000,Tunai,offline
+ORD-20260924-0236,2026-09-24 18:07:44,Lemper Ayam,Gorengan dan Basah,2,2500,5000,Tunai,offline
+ORD-20260924-0239,2026-09-24 18:52:11,Brownies Kukus (Ukuran 20x10 cm),Kue dan Dessert,2,40000,80000,Tunai,offline
+ORD-20260925-0251,2026-09-25 07:14:26,Paket Snack Box 10k — Pilihan A,Paket Snack Box,40,10000,400000,Transfer Bank,online
+ORD-20260925-0253,2026-09-25 14:35:28,Roti Tawar Gandum,Roti Tawar dan Loaf,1,20000,20000,Tunai,offline
+ORD-20260925-0248,2026-09-25 16:03:05,Mille Crepes Coklat,Kue dan Dessert,2,19000,38000,Tunai,offline
+ORD-20260925-0246,2026-09-25 16:16:40,Roti Tawar Milk Bread,Roti Tawar dan Loaf,2,16000,32000,Tunai,offline
+ORD-20260925-0254,2026-09-25 16:31:55,Box Roti Manis Aneka Rasa (Isi 10 Pcs),Roti Manis dan Pastry,2,5000,10000,QRIS,offline
+ORD-20260925-0247,2026-09-25 17:50:10,Donat DimoDali (1 Lusin),Roti Manis dan Pastry,1,42000,42000,Tunai,offline
+ORD-20260925-0252,2026-09-25 18:15:25,Mille Crepes Vanila,Kue dan Dessert,2,15000,30000,Tunai,offline
+ORD-20260925-0245,2026-09-25 18:15:33,Box Roti Manis Aneka Rasa (Isi 10 Pcs),Roti Manis dan Pastry,2,5000,10000,Tunai,offline
+ORD-20260925-0249,2026-09-25 18:24:39,Pizza DimoDali (Diameter 22 cm),Pizza dan Savory,2,30000,60000,Tunai,offline
+ORD-20260925-0250,2026-09-25 18:32:15,Karipap DimoDali (Curry Puff),Gorengan dan Basah,3,3500,10500,Tunai,offline
+ORD-20260926-0262,2026-09-26 16:26:51,Paket Snack Box 10k — Pilihan B,Paket Snack Box,25,10000,250000,Transfer Bank,online
+ORD-20260926-0258,2026-09-26 16:34:48,Paket Snack Box 10k — Pilihan A,Paket Snack Box,50,10000,500000,Transfer Bank,online
+ORD-20260926-0255,2026-09-26 17:12:29,Paket Snack Box 10k — Pilihan B,Paket Snack Box,50,10000,500000,Transfer Bank,online
+ORD-20260926-0256,2026-09-26 18:01:13,Choco Melt,Roti Manis dan Pastry,1,14000,14000,Tunai,offline
+ORD-20260926-0259,2026-09-26 18:07:04,Roti Caterpillar Sosis,Roti Manis dan Pastry,2,5000,10000,Tunai,offline
+ORD-20260926-0261,2026-09-26 18:17:48,Mille Crepes Vanila,Kue dan Dessert,2,15000,30000,Tunai,offline
+ORD-20260926-0260,2026-09-26 18:49:07,Mille Crepes Vanila,Kue dan Dessert,1,15000,15000,Tunai,offline
+ORD-20260926-0257,2026-09-26 18:57:30,Roti Tawar Zebra,Roti Tawar dan Loaf,1,20000,20000,Tunai,offline
+ORD-20260927-0271,2026-09-27 15:45:29,Lemper Ayam,Gorengan dan Basah,2,2500,5000,Tunai,offline
+ORD-20260927-0265,2026-09-27 16:47:37,Roti Tawar Milk Bread,Roti Tawar dan Loaf,4,16000,64000,QRIS,offline
+ORD-20260927-0268,2026-09-27 17:35:36,Pizza DimoDali (Diameter 22 cm),Pizza dan Savory,1,30000,30000,Transfer Bank,online
+ORD-20260927-0270,2026-09-27 17:48:33,Mille Crepes Matcha,Kue dan Dessert,2,18000,36000,QRIS,offline
+ORD-20260927-0267,2026-09-27 17:52:33,Pizza DimoDali (Diameter 22 cm),Pizza dan Savory,2,30000,60000,QRIS,offline
+ORD-20260927-0269,2026-09-27 17:57:26,Roti Kelapa,Roti Manis dan Pastry,2,4000,8000,Tunai,offline
+ORD-20260927-0266,2026-09-27 18:04:41,Brownies Kukus (Ukuran 20x10 cm),Kue dan Dessert,3,40000,120000,Tunai,offline
+ORD-20260927-0263,2026-09-27 18:11:10,Paket Snack Box 10k — Pilihan C,Paket Snack Box,35,10000,350000,Transfer Bank,online
+ORD-20260927-0264,2026-09-27 18:33:45,Roti Coklat Lumer,Roti Manis dan Pastry,2,5000,10000,Tunai,offline
+ORD-20260927-0272,2026-09-27 18:53:51,Pandan Mini (Diameter 16 cm),Kue dan Dessert,2,35000,70000,Tunai,offline
+ORD-20260928-0281,2026-09-28 07:24:05,Mille Crepes Matcha,Kue dan Dessert,3,18000,54000,QRIS,offline
+ORD-20260928-0273,2026-09-28 14:39:49,Roti Tawar Zebra,Roti Tawar dan Loaf,1,20000,20000,QRIS,offline
+ORD-20260928-0276,2026-09-28 14:57:41,Roti Tawar Gandum,Roti Tawar dan Loaf,2,20000,40000,Tunai,offline
+ORD-20260928-0274,2026-09-28 15:42:46,Roti Tawar Zebra,Roti Tawar dan Loaf,1,20000,20000,QRIS,offline
+ORD-20260928-0279,2026-09-28 17:48:00,Tahu Bakso,Gorengan dan Basah,5,2500,12500,Tunai,offline
+ORD-20260928-0278,2026-09-28 17:59:40,Paket Snack Box 10k — Pilihan A,Paket Snack Box,50,10000,500000,Transfer Bank,online
+ORD-20260928-0277,2026-09-28 18:05:08,Mille Crepes Strawberry,Kue dan Dessert,3,19000,57000,Tunai,offline
+ORD-20260928-0275,2026-09-28 18:15:49,Karipap DimoDali (Curry Puff),Gorengan dan Basah,1,3500,3500,Tunai,offline
+ORD-20260928-0282,2026-09-28 18:24:56,Ketan Hitam Keju Lumer,Kue dan Dessert,5,45000,225000,Transfer Bank,online
+ORD-20260928-0280,2026-09-28 18:31:30,Pizza DimoDali (Diameter 22 cm),Pizza dan Savory,3,30000,90000,Tunai,offline
+ORD-20260929-0290,2026-09-29 07:03:29,Donat DimoDali (1 Lusin),Roti Manis dan Pastry,1,42000,42000,QRIS,offline
+ORD-20260929-0285,2026-09-29 14:25:51,Mille Crepes Vanila,Kue dan Dessert,1,15000,15000,Tunai,offline
+ORD-20260929-0284,2026-09-29 14:59:41,Roti Keju,Roti Manis dan Pastry,2,5000,10000,QRIS,offline
+ORD-20260929-0286,2026-09-29 15:35:21,Brownies Kukus (Ukuran 20x10 cm),Kue dan Dessert,2,40000,80000,QRIS,offline
+ORD-20260929-0294,2026-09-29 17:41:33,"Roti Triple (Coklat, Blueberry, Susu)",Roti Manis dan Pastry,3,5000,15000,Tunai,offline
+ORD-20260929-0283,2026-09-29 18:08:56,Mille Crepes Coklat,Kue dan Dessert,1,19000,19000,Tunai,offline
+ORD-20260929-0289,2026-09-29 18:09:37,Marmer Cake Besar (Diameter 24 cm),Kue dan Dessert,1,75000,75000,QRIS,offline
+ORD-20260929-0287,2026-09-29 18:22:52,Roti Krim Mesis,Roti Manis dan Pastry,2,5000,10000,Tunai,offline
+ORD-20260929-0292,2026-09-29 18:32:09,"Roti Triple (Coklat, Blueberry, Susu)",Roti Manis dan Pastry,6,5000,30000,Tunai,offline
+ORD-20260929-0288,2026-09-29 18:32:20,Ketan Hitam Keju Lumer,Kue dan Dessert,1,45000,45000,Transfer Bank,online
+ORD-20260929-0293,2026-09-29 18:39:51,Donat DimoDali (1 Lusin),Roti Manis dan Pastry,1,42000,42000,Tunai,offline
+ORD-20260929-0291,2026-09-29 18:59:07,Pizza DimoDali (Diameter 22 cm),Pizza dan Savory,5,30000,150000,Tunai,offline
+ORD-20260930-0299,2026-09-30 07:01:59,Kue Soes,Gorengan dan Basah,2,3000,6000,Tunai,offline
+ORD-20260930-0296,2026-09-30 07:06:45,Roti Caterpillar Sosis,Roti Manis dan Pastry,4,5000,20000,Tunai,offline
+ORD-20260930-0298,2026-09-30 07:08:52,Roti Krim Mesis,Roti Manis dan Pastry,2,5000,10000,Tunai,offline
+ORD-20260930-0297,2026-09-30 07:13:29,Paket Snack Box 10k — Pilihan C,Paket Snack Box,50,10000,500000,Transfer Bank,online
+ORD-20260930-0300,2026-09-30 07:20:46,Roti Abon,Roti Manis dan Pastry,6,8000,48000,Tunai,offline
+ORD-20260930-0302,2026-09-30 14:23:34,Roti Abon,Roti Manis dan Pastry,1,8000,8000,QRIS,offline
+ORD-20260930-0304,2026-09-30 14:45:09,Roti Tawar Zebra,Roti Tawar dan Loaf,5,20000,100000,QRIS,offline
+ORD-20260930-0306,2026-09-30 15:27:45,Bolen Pisang Coklat Keju (1 Box),Roti Manis dan Pastry,1,35000,35000,Tunai,offline
+ORD-20260930-0307,2026-09-30 16:07:08,Roti Kelapa,Roti Manis dan Pastry,1,4000,4000,QRIS,offline
+ORD-20260930-0303,2026-09-30 18:09:29,Donat DimoDali (1 Lusin),Roti Manis dan Pastry,1,42000,42000,Tunai,offline
+ORD-20260930-0301,2026-09-30 18:19:05,Pandan Mini (Diameter 16 cm),Kue dan Dessert,3,35000,105000,Tunai,offline
+ORD-20260930-0305,2026-09-30 18:24:39,Ketan Hitam Keju Lumer,Kue dan Dessert,1,45000,45000,Transfer Bank,online
+ORD-20260930-0295,2026-09-30 18:35:12,Paket Snack Box 10k — Pilihan A,Paket Snack Box,25,10000,250000,Transfer Bank,online
+ORD-20261001-0315,2026-10-01 07:02:12,Choco Melt,Roti Manis dan Pastry,3,14000,42000,Tunai,offline
+ORD-20261001-0314,2026-10-01 07:14:54,Roti Krim Mesis,Roti Manis dan Pastry,1,5000,5000,Tunai,offline
+ORD-20261001-0318,2026-10-01 14:37:24,Garlic Bread,Roti Manis dan Pastry,2,8000,16000,Tunai,offline
+ORD-20261001-0309,2026-10-01 14:39:17,Mille Crepes Coklat,Kue dan Dessert,5,19000,95000,QRIS,offline
+ORD-20261001-0320,2026-10-01 14:41:26,Mille Crepes Coklat,Kue dan Dessert,4,19000,76000,QRIS,offline
+ORD-20261001-0312,2026-10-01 15:49:14,Roti Tawar Milk Bread,Roti Tawar dan Loaf,3,16000,48000,QRIS,offline
+ORD-20261001-0313,2026-10-01 16:53:35,Roti Keju,Roti Manis dan Pastry,2,5000,10000,Tunai,offline
+ORD-20261001-0310,2026-10-01 16:54:35,Roti Kelapa,Roti Manis dan Pastry,5,4000,20000,QRIS,offline
+ORD-20261001-0308,2026-10-01 17:26:52,Roti Caterpillar Pisang,Roti Manis dan Pastry,2,5000,10000,Tunai,offline
+ORD-20261001-0316,2026-10-01 18:09:58,Ketan Hitam Keju Lumer,Kue dan Dessert,5,45000,225000,QRIS,offline
+ORD-20261001-0311,2026-10-01 18:11:44,Roti Abon,Roti Manis dan Pastry,1,8000,8000,Tunai,offline
+ORD-20261001-0319,2026-10-01 18:30:06,Karipap DimoDali (Curry Puff),Gorengan dan Basah,3,3500,10500,QRIS,offline
+ORD-20261001-0317,2026-10-01 18:32:58,Paket Snack Box 10k — Pilihan C,Paket Snack Box,30,10000,300000,Transfer Bank,online
+ORD-20261002-0328,2026-10-02 07:16:46,Roti Coklat Lumer,Roti Manis dan Pastry,1,5000,5000,QRIS,offline
+ORD-20261002-0325,2026-10-02 07:27:04,Ketan Hitam Keju Lumer,Kue dan Dessert,2,45000,90000,Transfer Bank,online
+ORD-20261002-0326,2026-10-02 15:31:09,Ketan Hitam Keju Lumer,Kue dan Dessert,2,45000,90000,Tunai,offline
+ORD-20261002-0327,2026-10-02 17:18:58,Roti Sarikaya,Roti Manis dan Pastry,2,5000,10000,Tunai,offline
+ORD-20261002-0329,2026-10-02 17:53:06,Lemper Ayam,Gorengan dan Basah,2,2500,5000,Tunai,offline
+ORD-20261002-0324,2026-10-02 18:33:11,Lemper Ayam,Gorengan dan Basah,2,2500,5000,Tunai,offline
+ORD-20261002-0322,2026-10-02 18:34:35,Pizza DimoDali (Diameter 22 cm),Pizza dan Savory,3,30000,90000,Tunai,offline
+ORD-20261002-0321,2026-10-02 18:45:46,Roti Abon,Roti Manis dan Pastry,1,8000,8000,Tunai,offline
+ORD-20261002-0323,2026-10-02 18:53:47,Roti Sarikaya,Roti Manis dan Pastry,1,5000,5000,QRIS,offline
+ORD-20261003-0335,2026-10-03 15:20:43,Lemper Ayam,Gorengan dan Basah,4,2500,10000,Tunai,offline
+ORD-20261003-0338,2026-10-03 15:36:50,Kue Soes,Gorengan dan Basah,3,3000,9000,Tunai,offline
+ORD-20261003-0337,2026-10-03 15:42:36,Mille Crepes Matcha,Kue dan Dessert,4,18000,72000,Tunai,offline
+ORD-20261003-0339,2026-10-03 16:52:14,Karipap DimoDali (Curry Puff),Gorengan dan Basah,2,3500,7000,QRIS,offline
+ORD-20261003-0333,2026-10-03 17:08:54,Paket Snack Box 10k — Pilihan B,Paket Snack Box,75,10000,750000,QRIS,online
+ORD-20261003-0334,2026-10-03 17:36:14,Mille Crepes Matcha,Kue dan Dessert,4,18000,72000,QRIS,offline
+ORD-20261003-0332,2026-10-03 17:42:25,Roti Caterpillar Sosis,Roti Manis dan Pastry,2,5000,10000,Tunai,offline
+ORD-20261003-0331,2026-10-03 17:59:19,Pandan Mini (Diameter 16 cm),Kue dan Dessert,4,35000,140000,QRIS,offline
+ORD-20261003-0330,2026-10-03 18:05:50,Roti Abon,Roti Manis dan Pastry,2,8000,16000,Tunai,offline
+ORD-20261003-0336,2026-10-03 18:11:01,Pandan Mini (Diameter 16 cm),Kue dan Dessert,2,35000,70000,Transfer Bank,online
+ORD-20261004-0348,2026-10-04 15:20:23,Roti Tawar Gandum,Roti Tawar dan Loaf,1,20000,20000,Tunai,offline
+ORD-20261004-0349,2026-10-04 15:28:08,Roti Tawar Milk Bread,Roti Tawar dan Loaf,5,16000,80000,Tunai,offline
+ORD-20261004-0344,2026-10-04 15:48:27,"Roti Triple (Coklat, Blueberry, Susu)",Roti Manis dan Pastry,2,5000,10000,Tunai,offline
+ORD-20261004-0347,2026-10-04 16:09:19,Roti Tawar Gandum,Roti Tawar dan Loaf,1,20000,20000,Tunai,offline
+ORD-20261004-0340,2026-10-04 17:34:40,Roti Tawar Zebra,Roti Tawar dan Loaf,6,20000,120000,Tunai,offline
+ORD-20261004-0342,2026-10-04 17:40:05,Roti Tawar Gandum,Roti Tawar dan Loaf,2,20000,40000,QRIS,offline
+ORD-20261004-0345,2026-10-04 17:42:38,Paket Snack Box 10k — Pilihan B,Paket Snack Box,50,10000,500000,Transfer Bank,online
+ORD-20261004-0343,2026-10-04 18:17:06,Paket Snack Box 10k — Pilihan B,Paket Snack Box,50,10000,500000,Transfer Bank,online
+ORD-20261004-0341,2026-10-04 18:26:11,Pandan Mini (Diameter 16 cm),Kue dan Dessert,3,35000,105000,Tunai,offline
+ORD-20261004-0346,2026-10-04 18:42:57,Kletikan / Snack Asin Gurih,Lain-lain,1,1000,1000,Tunai,offline
+ORD-20261005-0351,2026-10-05 15:18:44,Mille Crepes Matcha,Kue dan Dessert,2,18000,36000,QRIS,offline
+ORD-20261005-0355,2026-10-05 15:29:04,Karipap DimoDali (Curry Puff),Gorengan dan Basah,3,3500,10500,Tunai,offline
+ORD-20261005-0352,2026-10-05 15:29:40,Roti Sarikaya,Roti Manis dan Pastry,2,5000,10000,Tunai,offline
+ORD-20261005-0360,2026-10-05 15:37:21,Tahu Bakso,Gorengan dan Basah,2,2500,5000,Tunai,offline
+ORD-20261005-0358,2026-10-05 15:55:51,Roti Keju,Roti Manis dan Pastry,2,5000,10000,Tunai,offline
+ORD-20261005-0356,2026-10-05 16:30:16,Donat DimoDali (1 Lusin),Roti Manis dan Pastry,1,42000,42000,QRIS,offline
+ORD-20261005-0359,2026-10-05 16:45:10,Pizza DimoDali (Diameter 22 cm),Pizza dan Savory,1,30000,30000,QRIS,offline
+ORD-20261005-0361,2026-10-05 17:06:35,Choco Melt,Roti Manis dan Pastry,2,14000,28000,Tunai,offline
+ORD-20261005-0353,2026-10-05 18:21:23,Mille Crepes Vanila,Kue dan Dessert,2,15000,30000,Tunai,offline
+ORD-20261005-0350,2026-10-05 18:27:21,Roti Krim Mesis,Roti Manis dan Pastry,3,5000,15000,QRIS,offline
+ORD-20261005-0357,2026-10-05 18:32:37,Paket Snack Box 10k — Pilihan C,Paket Snack Box,50,10000,500000,Transfer Bank,online
+ORD-20261005-0354,2026-10-05 18:41:01,Tahu Bakso,Gorengan dan Basah,2,2500,5000,QRIS,offline
+ORD-20261005-0362,2026-10-05 18:46:44,Roti Kelapa,Roti Manis dan Pastry,2,4000,8000,Tunai,offline
+ORD-20261006-0365,2026-10-06 07:01:51,Mille Crepes Coklat,Kue dan Dessert,2,19000,38000,Tunai,offline
+ORD-20261006-0370,2026-10-06 14:34:42,Bolen Pisang Coklat Keju (1 Box),Roti Manis dan Pastry,1,35000,35000,Tunai,offline
+ORD-20261006-0367,2026-10-06 14:52:40,Mille Crepes Blueberry,Kue dan Dessert,2,18000,36000,Tunai,offline
+ORD-20261006-0368,2026-10-06 16:25:28,Paket Snack Box 10k — Pilihan B,Paket Snack Box,20,10000,200000,Transfer Bank,online
+ORD-20261006-0371,2026-10-06 17:15:07,Roti Piscok (Pisang Coklat),Roti Manis dan Pastry,4,5000,20000,Tunai,offline
+ORD-20261006-0369,2026-10-06 17:39:36,Mille Crepes Strawberry,Kue dan Dessert,4,19000,76000,Tunai,offline
+ORD-20261006-0363,2026-10-06 17:41:07,Karipap DimoDali (Curry Puff),Gorengan dan Basah,3,3500,10500,Tunai,offline
+ORD-20261006-0366,2026-10-06 18:02:33,Mille Crepes Blueberry,Kue dan Dessert,1,18000,18000,Tunai,offline
+ORD-20261006-0364,2026-10-06 18:37:30,Roti Piscok (Pisang Coklat),Roti Manis dan Pastry,1,5000,5000,QRIS,offline
+ORD-20261007-0373,2026-10-07 07:12:26,Donat DimoDali (1 Lusin),Roti Manis dan Pastry,1,42000,42000,Tunai,offline
+ORD-20261007-0380,2026-10-07 15:35:53,Pizza DimoDali (Diameter 22 cm),Pizza dan Savory,1,30000,30000,QRIS,offline
+ORD-20261007-0381,2026-10-07 15:51:52,Paket Snack Box 10k — Pilihan A,Paket Snack Box,30,10000,300000,Transfer Bank,online
+ORD-20261007-0377,2026-10-07 16:28:18,Mille Crepes Coklat,Kue dan Dessert,1,19000,19000,Tunai,offline
+ORD-20261007-0375,2026-10-07 16:45:00,Roti Sarikaya,Roti Manis dan Pastry,1,5000,5000,Tunai,offline
+ORD-20261007-0376,2026-10-07 16:52:43,Roti Sarikaya,Roti Manis dan Pastry,3,5000,15000,Tunai,offline
+ORD-20261007-0378,2026-10-07 17:03:35,Roti Krim Susu,Roti Manis dan Pastry,2,5000,10000,Tunai,offline
+ORD-20261007-0372,2026-10-07 17:26:08,Roti Tawar Milk Bread,Roti Tawar dan Loaf,1,16000,16000,Tunai,offline
+ORD-20261007-0374,2026-10-07 17:53:35,Mille Crepes Blueberry,Kue dan Dessert,1,18000,18000,Tunai,offline
+ORD-20261007-0379,2026-10-07 18:40:52,Ketan Hitam Panggang (Diameter 22 cm),Kue dan Dessert,3,55000,165000,Tunai,offline
+ORD-20261007-0382,2026-10-07 18:49:40,Roti Krim Mesis,Roti Manis dan Pastry,2,5000,10000,QRIS,offline
+ORD-20261008-0386,2026-10-08 14:32:48,Karipap DimoDali (Curry Puff),Gorengan dan Basah,2,3500,7000,Tunai,offline
+ORD-20261008-0391,2026-10-08 15:11:36,Mille Crepes Vanila,Kue dan Dessert,4,15000,60000,QRIS,offline
+ORD-20261008-0387,2026-10-08 16:48:28,Mille Crepes Strawberry,Kue dan Dessert,3,19000,57000,QRIS,offline
+ORD-20261008-0384,2026-10-08 17:05:57,Pandan Mini (Diameter 16 cm),Kue dan Dessert,1,35000,35000,QRIS,offline
+ORD-20261008-0383,2026-10-08 17:08:17,Cranberry Cheese,Roti Manis dan Pastry,1,14000,14000,QRIS,offline
+ORD-20261008-0392,2026-10-08 17:36:06,Pizza DimoDali (Diameter 22 cm),Pizza dan Savory,4,30000,120000,Tunai,offline
+ORD-20261008-0389,2026-10-08 17:42:46,Kue Soes,Gorengan dan Basah,2,3000,6000,QRIS,offline
+ORD-20261008-0385,2026-10-08 18:06:55,Pizza DimoDali (Diameter 22 cm),Pizza dan Savory,3,30000,90000,Tunai,offline
+ORD-20261008-0390,2026-10-08 18:21:13,Tahu Bakso,Gorengan dan Basah,3,2500,7500,Tunai,offline
+ORD-20261008-0388,2026-10-08 18:59:59,Bolen Pisang Coklat Keju (1 Box),Roti Manis dan Pastry,1,35000,35000,Tunai,offline
+ORD-20261009-0395,2026-10-09 07:20:19,Ketan Hitam Panggang (Diameter 22 cm),Kue dan Dessert,2,55000,110000,Tunai,offline
+ORD-20261009-0393,2026-10-09 07:30:27,Roti Caterpillar Pisang,Roti Manis dan Pastry,4,5000,20000,Tunai,offline
+ORD-20261009-0396,2026-10-09 14:10:08,Paket Snack Box 10k — Pilihan C,Paket Snack Box,100,10000,1000000,Transfer Bank,online
+ORD-20261009-0397,2026-10-09 14:16:55,Paket Snack Box 10k — Pilihan A,Paket Snack Box,50,10000,500000,Transfer Bank,online
+ORD-20261009-0402,2026-10-09 15:42:08,Roti Tawar Gandum,Roti Tawar dan Loaf,2,20000,40000,Tunai,offline
+ORD-20261009-0401,2026-10-09 15:55:06,Mille Crepes Vanila,Kue dan Dessert,1,15000,15000,QRIS,offline
+ORD-20261009-0400,2026-10-09 16:56:22,Pandan Mini (Diameter 16 cm),Kue dan Dessert,3,35000,105000,Transfer Bank,online
+ORD-20261009-0394,2026-10-09 17:42:41,Roti Piscok (Pisang Coklat),Roti Manis dan Pastry,1,5000,5000,QRIS,offline
+ORD-20261009-0398,2026-10-09 17:44:06,Roti Tawar Milk Bread,Roti Tawar dan Loaf,4,16000,64000,Tunai,offline
+ORD-20261009-0399,2026-10-09 17:48:41,Kletikan / Snack Asin Gurih,Lain-lain,1,1000,1000,Tunai,offline
+ORD-20261010-0407,2026-10-10 17:40:01,Choco Melt,Roti Manis dan Pastry,1,14000,14000,Tunai,offline
+ORD-20261010-0412,2026-10-10 17:45:29,Cranberry Cheese,Roti Manis dan Pastry,1,14000,14000,QRIS,offline
+ORD-20261010-0410,2026-10-10 17:50:34,Paket Snack Box 10k — Pilihan C,Paket Snack Box,100,10000,1000000,QRIS,online
+ORD-20261010-0405,2026-10-10 18:01:31,Pizza DimoDali (Diameter 22 cm),Pizza dan Savory,1,30000,30000,QRIS,offline
+ORD-20261010-0411,2026-10-10 18:10:44,Roti Krim Mesis,Roti Manis dan Pastry,5,5000,25000,Tunai,offline
+ORD-20261010-0406,2026-10-10 18:11:08,Paket Snack Box 10k — Pilihan C,Paket Snack Box,50,10000,500000,Transfer Bank,online
+ORD-20261010-0404,2026-10-10 18:21:18,Pizza DimoDali (Diameter 22 cm),Pizza dan Savory,3,30000,90000,QRIS,offline
+ORD-20261010-0408,2026-10-10 18:21:32,Roti Tawar Zebra,Roti Tawar dan Loaf,3,20000,60000,QRIS,offline
+ORD-20261010-0409,2026-10-10 18:52:34,Roti Keju,Roti Manis dan Pastry,1,5000,5000,Tunai,offline
+ORD-20261010-0403,2026-10-10 18:59:01,Bolen Pisang Coklat Keju (1 Box),Roti Manis dan Pastry,1,35000,35000,Tunai,offline
+ORD-20261011-0418,2026-10-11 15:04:15,Mille Crepes Coklat,Kue dan Dessert,2,19000,38000,QRIS,offline
+ORD-20261011-0417,2026-10-11 15:27:57,Paket Snack Box 10k — Pilihan C,Paket Snack Box,20,10000,200000,Transfer Bank,online
+ORD-20261011-0414,2026-10-11 16:36:08,Ketan Hitam Panggang (Diameter 22 cm),Kue dan Dessert,4,55000,220000,QRIS,offline
+ORD-20261011-0413,2026-10-11 17:32:10,Paket Snack Box 10k — Pilihan B,Paket Snack Box,60,10000,600000,Transfer Bank,online
+ORD-20261011-0419,2026-10-11 17:35:35,Fudgie Brownies (Ukuran 20x20 cm),Kue dan Dessert,1,80000,80000,Transfer Bank,online
+ORD-20261011-0415,2026-10-11 18:13:51,Paket Snack Box 10k — Pilihan C,Paket Snack Box,20,10000,200000,Transfer Bank,online
+ORD-20261011-0416,2026-10-11 18:34:29,Roti Krim Susu,Roti Manis dan Pastry,1,5000,5000,QRIS,offline
+ORD-20261012-0427,2026-10-12 07:07:57,Roti Abon,Roti Manis dan Pastry,4,8000,32000,Tunai,offline
+ORD-20261012-0420,2026-10-12 07:11:07,Roti Piscok (Pisang Coklat),Roti Manis dan Pastry,1,5000,5000,QRIS,offline
+ORD-20261012-0426,2026-10-12 07:16:15,Roti Piscok (Pisang Coklat),Roti Manis dan Pastry,5,5000,25000,Tunai,offline
+ORD-20261012-0430,2026-10-12 14:35:14,Mille Crepes Strawberry,Kue dan Dessert,1,19000,19000,QRIS,offline
+ORD-20261012-0423,2026-10-12 15:16:31,Kletikan / Snack Asin Gurih,Lain-lain,3,1000,3000,QRIS,offline
+ORD-20261012-0422,2026-10-12 16:01:23,Mille Crepes Matcha,Kue dan Dessert,2,18000,36000,Tunai,offline
+ORD-20261012-0429,2026-10-12 16:16:15,Paket Snack Box 10k — Pilihan B,Paket Snack Box,50,10000,500000,Transfer Bank,online
+ORD-20261012-0428,2026-10-12 17:04:08,Pizza DimoDali (Diameter 22 cm),Pizza dan Savory,2,30000,60000,Tunai,offline
+ORD-20261012-0425,2026-10-12 17:32:21,Ketan Hitam Keju Lumer,Kue dan Dessert,3,45000,135000,QRIS,offline
+ORD-20261012-0421,2026-10-12 17:39:56,Garlic Bread,Roti Manis dan Pastry,1,8000,8000,QRIS,offline
+ORD-20261012-0424,2026-10-12 17:50:00,Pastel,Gorengan dan Basah,1,2500,2500,Tunai,offline
+ORD-20261013-0436,2026-10-13 07:00:03,Kue Soes,Gorengan dan Basah,1,3000,3000,QRIS,offline
+ORD-20261013-0431,2026-10-13 07:14:29,Paket Snack Box 10k — Pilihan A,Paket Snack Box,60,10000,600000,Transfer Bank,online
+ORD-20261013-0438,2026-10-13 07:28:41,Paket Snack Box 10k — Pilihan A,Paket Snack Box,20,10000,200000,QRIS,online
+ORD-20261013-0439,2026-10-13 14:06:29,Mille Crepes Coklat,Kue dan Dessert,4,19000,76000,Tunai,offline
+ORD-20261013-0441,2026-10-13 14:20:02,Pizza DimoDali (Diameter 22 cm),Pizza dan Savory,2,30000,60000,Tunai,offline
+ORD-20261013-0440,2026-10-13 14:49:43,Roti Krim Mesis,Roti Manis dan Pastry,2,5000,10000,QRIS,offline
+ORD-20261013-0432,2026-10-13 15:00:16,Bolen Pisang Coklat Keju (1 Box),Roti Manis dan Pastry,1,35000,35000,QRIS,offline
+ORD-20261013-0437,2026-10-13 17:22:05,Choco Melt,Roti Manis dan Pastry,1,14000,14000,QRIS,offline
+ORD-20261013-0443,2026-10-13 18:02:40,Kletikan / Snack Asin Gurih,Lain-lain,2,1000,2000,Tunai,offline
+ORD-20261013-0434,2026-10-13 18:21:32,Mille Crepes Coklat,Kue dan Dessert,1,19000,19000,QRIS,offline
+ORD-20261013-0435,2026-10-13 18:28:35,Ketan Hitam Panggang (Diameter 22 cm),Kue dan Dessert,1,55000,55000,Tunai,offline
+ORD-20261013-0442,2026-10-13 18:32:03,Mille Crepes Strawberry,Kue dan Dessert,2,19000,38000,Tunai,offline
+ORD-20261013-0433,2026-10-13 18:48:02,Mille Crepes Matcha,Kue dan Dessert,4,18000,72000,Tunai,offline
+ORD-20261014-0455,2026-10-14 14:18:10,Fudgie Brownies (Ukuran 20x20 cm),Kue dan Dessert,3,80000,240000,QRIS,online
+ORD-20261014-0445,2026-10-14 14:41:38,Mille Crepes Matcha,Kue dan Dessert,4,18000,72000,QRIS,offline
+ORD-20261014-0452,2026-10-14 14:43:58,Paket Snack Box 10k — Pilihan A,Paket Snack Box,40,10000,400000,Transfer Bank,online
+ORD-20261014-0444,2026-10-14 15:10:50,Roti Sarikaya,Roti Manis dan Pastry,4,5000,20000,Tunai,offline
+ORD-20261014-0449,2026-10-14 15:35:44,Roti Piscok (Pisang Coklat),Roti Manis dan Pastry,2,5000,10000,QRIS,offline
+ORD-20261014-0447,2026-10-14 15:45:50,Lemper Ayam,Gorengan dan Basah,1,2500,2500,QRIS,offline
+ORD-20261014-0450,2026-10-14 16:18:36,Tahu Bakso,Gorengan dan Basah,4,2500,10000,QRIS,offline
+ORD-20261014-0451,2026-10-14 16:22:31,Mille Crepes Coklat,Kue dan Dessert,1,19000,19000,Tunai,offline
+ORD-20261014-0453,2026-10-14 18:12:03,Mille Crepes Coklat,Kue dan Dessert,2,19000,38000,QRIS,offline
+ORD-20261014-0454,2026-10-14 18:17:04,Roti Caterpillar Sosis,Roti Manis dan Pastry,5,5000,25000,Tunai,offline
+ORD-20261014-0448,2026-10-14 18:20:22,Pastel,Gorengan dan Basah,6,2500,15000,Tunai,offline
+ORD-20261014-0446,2026-10-14 18:38:22,Marmer Cake Mini (Diameter 16 cm),Kue dan Dessert,5,45000,225000,Transfer Bank,online
+ORD-20261015-0460,2026-10-15 07:11:20,Roti Caterpillar Sosis,Roti Manis dan Pastry,3,5000,15000,QRIS,offline
+ORD-20261015-0461,2026-10-15 14:02:16,Mille Crepes Matcha,Kue dan Dessert,3,18000,54000,Tunai,offline
+ORD-20261015-0465,2026-10-15 14:14:04,Paket Snack Box 10k — Pilihan B,Paket Snack Box,25,10000,250000,Transfer Bank,online
+ORD-20261015-0457,2026-10-15 14:40:46,Pandan Mini (Diameter 16 cm),Kue dan Dessert,1,35000,35000,QRIS,offline
+ORD-20261015-0462,2026-10-15 17:37:24,Roti Krim Mesis,Roti Manis dan Pastry,2,5000,10000,Tunai,offline
+ORD-20261015-0466,2026-10-15 17:42:21,Choco Melt,Roti Manis dan Pastry,2,14000,28000,Tunai,offline
+ORD-20261015-0464,2026-10-15 17:59:10,"Roti Triple (Coklat, Blueberry, Susu)",Roti Manis dan Pastry,3,5000,15000,Tunai,offline
+ORD-20261015-0463,2026-10-15 18:15:34,Roti Caterpillar Sosis,Roti Manis dan Pastry,3,5000,15000,QRIS,offline
+ORD-20261015-0458,2026-10-15 18:21:54,Kletikan / Snack Asin Gurih,Lain-lain,5,1000,5000,Tunai,offline
+ORD-20261015-0459,2026-10-15 18:49:14,Pizza DimoDali (Diameter 22 cm),Pizza dan Savory,1,30000,30000,Tunai,offline
+ORD-20261015-0456,2026-10-15 18:59:56,Pastel,Gorengan dan Basah,3,2500,7500,Tunai,offline
+ORD-20261016-0469,2026-10-16 07:12:36,Karipap DimoDali (Curry Puff),Gorengan dan Basah,1,3500,3500,Tunai,offline
+ORD-20261016-0475,2026-10-16 14:08:53,Roti Caterpillar Sosis,Roti Manis dan Pastry,2,5000,10000,QRIS,offline
+ORD-20261016-0471,2026-10-16 14:11:30,Karipap DimoDali (Curry Puff),Gorengan dan Basah,2,3500,7000,Tunai,offline
+ORD-20261016-0473,2026-10-16 14:34:28,Garlic Bread,Roti Manis dan Pastry,1,8000,8000,Tunai,offline
+ORD-20261016-0468,2026-10-16 15:11:46,Lemper Ayam,Gorengan dan Basah,2,2500,5000,QRIS,offline
+ORD-20261016-0470,2026-10-16 15:25:40,Cranberry Cheese,Roti Manis dan Pastry,1,14000,14000,Tunai,offline
+ORD-20261016-0472,2026-10-16 16:11:41,Roti Keju,Roti Manis dan Pastry,1,5000,5000,QRIS,offline
+ORD-20261016-0467,2026-10-16 17:17:56,Roti Krim Mesis,Roti Manis dan Pastry,1,5000,5000,Tunai,offline
+ORD-20261016-0474,2026-10-16 18:56:06,Paket Snack Box 10k — Pilihan B,Paket Snack Box,60,10000,600000,Transfer Bank,online
+ORD-20261017-0476,2026-10-17 16:17:05,Roti Abon,Roti Manis dan Pastry,4,8000,32000,Tunai,offline
+ORD-20261017-0480,2026-10-17 16:40:35,Roti Abon,Roti Manis dan Pastry,2,8000,16000,Tunai,offline
+ORD-20261017-0482,2026-10-17 17:43:59,Paket Snack Box 10k — Pilihan A,Paket Snack Box,35,10000,350000,QRIS,online
+ORD-20261017-0478,2026-10-17 17:52:13,Karipap DimoDali (Curry Puff),Gorengan dan Basah,1,3500,3500,Tunai,offline
+ORD-20261017-0483,2026-10-17 18:04:24,Pizza DimoDali (Diameter 22 cm),Pizza dan Savory,2,30000,60000,Tunai,offline
+ORD-20261017-0477,2026-10-17 18:44:43,Kue Soes,Gorengan dan Basah,1,3000,3000,QRIS,offline
+ORD-20261017-0481,2026-10-17 18:50:37,Roti Krim Susu,Roti Manis dan Pastry,2,5000,10000,Tunai,offline
+ORD-20261017-0484,2026-10-17 18:50:38,Fudgie Brownies (Ukuran 20x20 cm),Kue dan Dessert,1,80000,80000,QRIS,online
+ORD-20261017-0479,2026-10-17 18:51:09,Karipap DimoDali (Curry Puff),Gorengan dan Basah,1,3500,3500,QRIS,offline
+ORD-20261018-0490,2026-10-18 15:50:56,Karipap DimoDali (Curry Puff),Gorengan dan Basah,4,3500,14000,Tunai,offline
+ORD-20261018-0489,2026-10-18 16:20:45,Roti Kelapa,Roti Manis dan Pastry,1,4000,4000,QRIS,offline
+ORD-20261018-0485,2026-10-18 17:02:58,Roti Tawar Gandum,Roti Tawar dan Loaf,2,20000,40000,Tunai,offline
+ORD-20261018-0486,2026-10-18 17:06:54,Pandan Mini (Diameter 16 cm),Kue dan Dessert,1,35000,35000,QRIS,offline
+ORD-20261018-0491,2026-10-18 17:56:17,Roti Piscok (Pisang Coklat),Roti Manis dan Pastry,2,5000,10000,Tunai,offline
+ORD-20261018-0492,2026-10-18 18:01:23,Roti Sarikaya,Roti Manis dan Pastry,2,5000,10000,QRIS,offline
+ORD-20261018-0488,2026-10-18 18:23:47,Paket Snack Box 10k — Pilihan C,Paket Snack Box,40,10000,400000,QRIS,online
+ORD-20261018-0487,2026-10-18 18:27:49,Marmer Cake Besar (Diameter 24 cm),Kue dan Dessert,2,75000,150000,Transfer Bank,online
+ORD-20261019-0500,2026-10-19 07:08:40,Paket Snack Box 10k — Pilihan B,Paket Snack Box,35,10000,350000,Transfer Bank,online
+ORD-20261019-0496,2026-10-19 07:29:08,Cranberry Cheese,Roti Manis dan Pastry,1,14000,14000,Tunai,offline
+ORD-20261019-0493,2026-10-19 14:21:53,Box Roti Manis Aneka Rasa (Isi 10 Pcs),Roti Manis dan Pastry,1,5000,5000,QRIS,offline
+ORD-20261019-0494,2026-10-19 14:21:54,Roti Coklat Lumer,Roti Manis dan Pastry,5,5000,25000,QRIS,offline
+ORD-20261019-0498,2026-10-19 14:39:43,Roti Krim Susu,Roti Manis dan Pastry,2,5000,10000,Tunai,offline
+ORD-20261019-0497,2026-10-19 15:31:41,Roti Tawar Zebra,Roti Tawar dan Loaf,4,20000,80000,QRIS,offline
+ORD-20261019-0503,2026-10-19 15:57:26,Roti Abon,Roti Manis dan Pastry,3,8000,24000,Tunai,offline
+ORD-20261019-0501,2026-10-19 16:24:09,Roti Krim Susu,Roti Manis dan Pastry,1,5000,5000,Tunai,offline
+ORD-20261019-0495,2026-10-19 18:05:41,Roti Abon,Roti Manis dan Pastry,1,8000,8000,QRIS,offline
+ORD-20261019-0504,2026-10-19 18:14:46,Marmer Cake Mini (Diameter 16 cm),Kue dan Dessert,3,45000,135000,Tunai,offline
+ORD-20261019-0499,2026-10-19 18:18:35,Paket Snack Box 10k — Pilihan C,Paket Snack Box,35,10000,350000,Transfer Bank,online
+ORD-20261019-0502,2026-10-19 18:22:42,Roti Caterpillar Pisang,Roti Manis dan Pastry,1,5000,5000,Tunai,offline
+ORD-20261020-0506,2026-10-20 07:04:47,Roti Caterpillar Pisang,Roti Manis dan Pastry,5,5000,25000,QRIS,offline
+ORD-20261020-0515,2026-10-20 14:02:57,Roti Caterpillar Pisang,Roti Manis dan Pastry,4,5000,20000,Tunai,offline
+ORD-20261020-0507,2026-10-20 14:29:47,Bolen Pisang Coklat Keju (1 Box),Roti Manis dan Pastry,1,35000,35000,QRIS,offline
+ORD-20261020-0513,2026-10-20 15:38:10,Roti Sarikaya,Roti Manis dan Pastry,3,5000,15000,Tunai,offline
+ORD-20261020-0510,2026-10-20 15:52:54,Mille Crepes Vanila,Kue dan Dessert,6,15000,90000,Tunai,offline
+ORD-20261020-0512,2026-10-20 16:22:20,Pizza DimoDali (Diameter 22 cm),Pizza dan Savory,1,30000,30000,Tunai,offline
+ORD-20261020-0516,2026-10-20 16:31:14,Pandan Mini (Diameter 16 cm),Kue dan Dessert,2,35000,70000,Tunai,offline
+ORD-20261020-0514,2026-10-20 16:51:27,Tahu Bakso,Gorengan dan Basah,2,2500,5000,Tunai,offline
+ORD-20261020-0508,2026-10-20 16:59:54,Mille Crepes Vanila,Kue dan Dessert,1,15000,15000,Tunai,offline
+ORD-20261020-0509,2026-10-20 17:00:56,Mille Crepes Blueberry,Kue dan Dessert,1,18000,18000,QRIS,offline
+ORD-20261020-0511,2026-10-20 18:29:09,Roti Tawar Milk Bread,Roti Tawar dan Loaf,3,16000,48000,QRIS,offline
+ORD-20261020-0505,2026-10-20 18:35:19,Bolen Pisang Coklat Keju (1 Box),Roti Manis dan Pastry,2,35000,70000,QRIS,offline
+ORD-20261021-0524,2026-10-21 07:16:17,Marmer Cake Mini (Diameter 16 cm),Kue dan Dessert,2,45000,90000,QRIS,offline
+ORD-20261021-0520,2026-10-21 07:23:01,Roti Caterpillar Pisang,Roti Manis dan Pastry,1,5000,5000,QRIS,offline
+ORD-20261021-0522,2026-10-21 07:26:01,Paket Snack Box 10k — Pilihan A,Paket Snack Box,50,10000,500000,Transfer Bank,online
+ORD-20261021-0517,2026-10-21 14:09:52,Mille Crepes Coklat,Kue dan Dessert,5,19000,95000,Tunai,offline
+ORD-20261021-0527,2026-10-21 15:02:21,Mille Crepes Matcha,Kue dan Dessert,1,18000,18000,Tunai,offline
+ORD-20261021-0521,2026-10-21 15:22:16,Fudgie Brownies (Ukuran 20x20 cm),Kue dan Dessert,2,80000,160000,Tunai,offline
+ORD-20261021-0523,2026-10-21 15:30:09,Mille Crepes Matcha,Kue dan Dessert,3,18000,54000,Tunai,offline
+ORD-20261021-0525,2026-10-21 16:36:07,Brownies Kukus (Ukuran 20x10 cm),Kue dan Dessert,2,40000,80000,Tunai,offline
+ORD-20261021-0518,2026-10-21 16:55:56,Pandan Mini (Diameter 16 cm),Kue dan Dessert,1,35000,35000,QRIS,offline
+ORD-20261021-0528,2026-10-21 17:03:09,Pizza DimoDali (Diameter 22 cm),Pizza dan Savory,2,30000,60000,Transfer Bank,online
+ORD-20261021-0519,2026-10-21 17:52:58,Lemper Ayam,Gorengan dan Basah,2,2500,5000,Tunai,offline
+ORD-20261021-0526,2026-10-21 17:56:22,Marmer Cake Mini (Diameter 16 cm),Kue dan Dessert,1,45000,45000,Tunai,offline
+ORD-20261022-0534,2026-10-22 07:22:46,Roti Caterpillar Pisang,Roti Manis dan Pastry,1,5000,5000,QRIS,offline
+ORD-20261022-0531,2026-10-22 07:27:08,Mille Crepes Blueberry,Kue dan Dessert,2,18000,36000,Tunai,offline
+ORD-20261022-0529,2026-10-22 14:38:16,Garlic Bread,Roti Manis dan Pastry,1,8000,8000,Tunai,offline
+ORD-20261022-0537,2026-10-22 14:41:00,Marmer Cake Mini (Diameter 16 cm),Kue dan Dessert,5,45000,225000,Transfer Bank,online
+ORD-20261022-0533,2026-10-22 14:50:44,Bolen Pisang Coklat Keju (1 Box),Roti Manis dan Pastry,2,35000,70000,Tunai,offline
+ORD-20261022-0530,2026-10-22 15:43:43,Paket Snack Box 10k — Pilihan C,Paket Snack Box,20,10000,200000,Transfer Bank,online
+ORD-20261022-0535,2026-10-22 16:56:11,Cranberry Cheese,Roti Manis dan Pastry,3,14000,42000,Tunai,offline
+ORD-20261022-0538,2026-10-22 17:29:39,Mille Crepes Strawberry,Kue dan Dessert,3,19000,57000,Tunai,offline
+ORD-20261022-0532,2026-10-22 17:42:23,Karipap DimoDali (Curry Puff),Gorengan dan Basah,1,3500,3500,Tunai,offline
+ORD-20261022-0536,2026-10-22 17:47:30,Lemper Ayam,Gorengan dan Basah,1,2500,2500,Tunai,offline
+ORD-20261022-0539,2026-10-22 18:20:09,Karipap DimoDali (Curry Puff),Gorengan dan Basah,2,3500,7000,QRIS,offline
+ORD-20261023-0542,2026-10-23 07:14:51,Roti Caterpillar Sosis,Roti Manis dan Pastry,4,5000,20000,Tunai,offline
+ORD-20261023-0544,2026-10-23 07:19:39,Paket Snack Box 10k — Pilihan C,Paket Snack Box,60,10000,600000,Transfer Bank,online
+ORD-20261023-0541,2026-10-23 14:36:03,Roti Kelapa,Roti Manis dan Pastry,2,4000,8000,Tunai,offline
+ORD-20261023-0547,2026-10-23 14:44:22,Karipap DimoDali (Curry Puff),Gorengan dan Basah,5,3500,17500,Tunai,offline
+ORD-20261023-0543,2026-10-23 15:24:01,Paket Snack Box 10k — Pilihan B,Paket Snack Box,20,10000,200000,Transfer Bank,online
+ORD-20261023-0546,2026-10-23 17:00:45,Pizza DimoDali (Diameter 22 cm),Pizza dan Savory,3,30000,90000,Tunai,offline
+ORD-20261023-0548,2026-10-23 17:36:57,Mille Crepes Blueberry,Kue dan Dessert,1,18000,18000,QRIS,offline
+ORD-20261023-0545,2026-10-23 18:17:52,Mille Crepes Coklat,Kue dan Dessert,1,19000,19000,Tunai,offline
+ORD-20261023-0540,2026-10-23 18:35:54,Paket Snack Box 10k — Pilihan B,Paket Snack Box,25,10000,250000,Transfer Bank,online
+ORD-20261024-0553,2026-10-24 16:40:42,Cranberry Cheese,Roti Manis dan Pastry,4,14000,56000,Tunai,offline
+ORD-20261024-0555,2026-10-24 17:48:26,Cranberry Cheese,Roti Manis dan Pastry,4,14000,56000,Tunai,offline
+ORD-20261024-0551,2026-10-24 17:48:31,Ketan Hitam Keju Lumer,Kue dan Dessert,3,45000,135000,Tunai,offline
+ORD-20261024-0549,2026-10-24 17:55:07,Fudgie Brownies (Ukuran 20x20 cm),Kue dan Dessert,1,80000,80000,QRIS,online
+ORD-20261024-0556,2026-10-24 18:11:45,Marmer Cake Besar (Diameter 24 cm),Kue dan Dessert,1,75000,75000,Tunai,offline
+ORD-20261024-0550,2026-10-24 18:24:02,Pizza DimoDali (Diameter 22 cm),Pizza dan Savory,2,30000,60000,Transfer Bank,online
+ORD-20261024-0552,2026-10-24 18:36:49,Lemper Ayam,Gorengan dan Basah,1,2500,2500,Tunai,offline
+ORD-20261024-0557,2026-10-24 18:58:22,Pandan Mini (Diameter 16 cm),Kue dan Dessert,5,35000,175000,Transfer Bank,online
+ORD-20261024-0554,2026-10-24 18:59:48,Roti Tawar Gandum,Roti Tawar dan Loaf,2,20000,40000,Tunai,offline
+ORD-20261025-0562,2026-10-25 17:35:22,Karipap DimoDali (Curry Puff),Gorengan dan Basah,1,3500,3500,QRIS,offline
+ORD-20261025-0564,2026-10-25 17:37:59,Roti Caterpillar Sosis,Roti Manis dan Pastry,2,5000,10000,QRIS,offline
+ORD-20261025-0561,2026-10-25 17:51:18,Pandan Mini (Diameter 16 cm),Kue dan Dessert,3,35000,105000,Transfer Bank,online
+ORD-20261025-0558,2026-10-25 18:12:45,Mille Crepes Vanila,Kue dan Dessert,2,15000,30000,Tunai,offline
+ORD-20261025-0559,2026-10-25 18:24:43,Ketan Hitam Panggang (Diameter 22 cm),Kue dan Dessert,4,55000,220000,Tunai,offline
+ORD-20261025-0560,2026-10-25 18:37:06,Mille Crepes Coklat,Kue dan Dessert,1,19000,19000,QRIS,offline
+ORD-20261025-0563,2026-10-25 18:53:35,Roti Caterpillar Sosis,Roti Manis dan Pastry,2,5000,10000,QRIS,offline
+ORD-20261026-0574,2026-10-26 07:11:28,Roti Krim Mesis,Roti Manis dan Pastry,5,5000,25000,QRIS,offline
+ORD-20261026-0565,2026-10-26 07:23:16,Karipap DimoDali (Curry Puff),Gorengan dan Basah,3,3500,10500,QRIS,offline
+ORD-20261026-0571,2026-10-26 14:29:11,Roti Krim Susu,Roti Manis dan Pastry,3,5000,15000,Tunai,offline
+ORD-20261026-0572,2026-10-26 14:45:14,Bolen Pisang Coklat Keju (1 Box),Roti Manis dan Pastry,1,35000,35000,Tunai,offline
+ORD-20261026-0568,2026-10-26 15:12:16,Mille Crepes Vanila,Kue dan Dessert,2,15000,30000,Tunai,offline
+ORD-20261026-0567,2026-10-26 15:28:04,Mille Crepes Blueberry,Kue dan Dessert,1,18000,18000,Tunai,offline
+ORD-20261026-0566,2026-10-26 17:15:34,Ketan Hitam Panggang (Diameter 22 cm),Kue dan Dessert,1,55000,55000,QRIS,offline
+ORD-20261026-0570,2026-10-26 17:24:19,Roti Sarikaya,Roti Manis dan Pastry,2,5000,10000,Tunai,offline
+ORD-20261026-0575,2026-10-26 17:45:24,Roti Tawar Gandum,Roti Tawar dan Loaf,3,20000,60000,Tunai,offline
+ORD-20261026-0569,2026-10-26 17:50:02,Mille Crepes Vanila,Kue dan Dessert,2,15000,30000,Tunai,offline
+ORD-20261026-0573,2026-10-26 18:50:33,Garlic Bread,Roti Manis dan Pastry,2,8000,16000,QRIS,offline
+ORD-20261027-0584,2026-10-27 07:24:59,Donat DimoDali (1 Lusin),Roti Manis dan Pastry,1,42000,42000,Tunai,offline
+ORD-20261027-0587,2026-10-27 07:27:35,Roti Piscok (Pisang Coklat),Roti Manis dan Pastry,1,5000,5000,Tunai,offline
+ORD-20261027-0581,2026-10-27 14:34:26,Roti Caterpillar Sosis,Roti Manis dan Pastry,2,5000,10000,Tunai,offline
+ORD-20261027-0578,2026-10-27 15:21:49,Mille Crepes Matcha,Kue dan Dessert,3,18000,54000,QRIS,offline
+ORD-20261027-0585,2026-10-27 15:36:25,Brownies Kukus (Ukuran 20x10 cm),Kue dan Dessert,4,40000,160000,Tunai,offline
+ORD-20261027-0576,2026-10-27 15:43:32,"Roti Triple (Coklat, Blueberry, Susu)",Roti Manis dan Pastry,1,5000,5000,QRIS,offline
+ORD-20261027-0586,2026-10-27 15:54:58,Tahu Bakso,Gorengan dan Basah,4,2500,10000,Tunai,offline
+ORD-20261027-0577,2026-10-27 16:12:10,Kue Soes,Gorengan dan Basah,3,3000,9000,Tunai,offline
+ORD-20261027-0580,2026-10-27 17:35:05,Paket Snack Box 10k — Pilihan A,Paket Snack Box,35,10000,350000,Transfer Bank,online
+ORD-20261027-0583,2026-10-27 17:40:22,Pastel,Gorengan dan Basah,1,2500,2500,QRIS,offline
+ORD-20261027-0588,2026-10-27 18:10:13,Ketan Hitam Panggang (Diameter 22 cm),Kue dan Dessert,4,55000,220000,Tunai,offline
+ORD-20261027-0579,2026-10-27 18:26:41,Karipap DimoDali (Curry Puff),Gorengan dan Basah,1,3500,3500,QRIS,offline
+ORD-20261027-0582,2026-10-27 18:39:00,Paket Snack Box 10k — Pilihan C,Paket Snack Box,20,10000,200000,QRIS,online
+ORD-20261028-0598,2026-10-28 07:16:40,Paket Snack Box 10k — Pilihan C,Paket Snack Box,75,10000,750000,Transfer Bank,online
+ORD-20261028-0600,2026-10-28 14:29:57,Fudgie Brownies (Ukuran 20x20 cm),Kue dan Dessert,3,80000,240000,Tunai,offline
+ORD-20261028-0595,2026-10-28 14:47:08,Pandan Mini (Diameter 16 cm),Kue dan Dessert,2,35000,70000,Tunai,offline
+ORD-20261028-0593,2026-10-28 15:25:19,Pandan Mini (Diameter 16 cm),Kue dan Dessert,1,35000,35000,Tunai,offline
+ORD-20261028-0589,2026-10-28 17:49:10,Mille Crepes Blueberry,Kue dan Dessert,2,18000,36000,Tunai,offline
+ORD-20261028-0594,2026-10-28 17:52:00,Roti Tawar Milk Bread,Roti Tawar dan Loaf,3,16000,48000,QRIS,offline
+ORD-20261028-0592,2026-10-28 18:01:06,Roti Tawar Zebra,Roti Tawar dan Loaf,1,20000,20000,Tunai,offline
+ORD-20261028-0591,2026-10-28 18:03:06,Paket Snack Box 10k — Pilihan C,Paket Snack Box,50,10000,500000,QRIS,online
+ORD-20261028-0596,2026-10-28 18:33:35,Mille Crepes Strawberry,Kue dan Dessert,2,19000,38000,Tunai,offline
+ORD-20261028-0597,2026-10-28 18:39:12,Roti Tawar Gandum,Roti Tawar dan Loaf,4,20000,80000,Tunai,offline
+ORD-20261028-0599,2026-10-28 18:41:16,Roti Keju,Roti Manis dan Pastry,6,5000,30000,Tunai,offline
+ORD-20261028-0590,2026-10-28 18:43:54,Paket Snack Box 10k — Pilihan C,Paket Snack Box,50,10000,500000,Transfer Bank,online
+ORD-20261029-0601,2026-10-29 07:11:32,Roti Krim Mesis,Roti Manis dan Pastry,4,5000,20000,QRIS,offline
+ORD-20261029-0602,2026-10-29 07:16:08,Roti Caterpillar Pisang,Roti Manis dan Pastry,2,5000,10000,Tunai,offline
+ORD-20261029-0603,2026-10-29 07:23:30,Mille Crepes Coklat,Kue dan Dessert,3,19000,57000,Tunai,offline
+ORD-20261029-0611,2026-10-29 14:27:37,Mille Crepes Blueberry,Kue dan Dessert,4,18000,72000,Tunai,offline
+ORD-20261029-0609,2026-10-29 14:30:04,Roti Krim Susu,Roti Manis dan Pastry,1,5000,5000,Tunai,offline
+ORD-20261029-0604,2026-10-29 15:26:13,Roti Krim Susu,Roti Manis dan Pastry,3,5000,15000,Tunai,offline
+ORD-20261029-0607,2026-10-29 16:09:33,Roti Tawar Gandum,Roti Tawar dan Loaf,5,20000,100000,Tunai,offline
+ORD-20261029-0610,2026-10-29 16:15:42,Mille Crepes Matcha,Kue dan Dessert,3,18000,54000,QRIS,offline
+ORD-20261029-0612,2026-10-29 16:20:08,Paket Snack Box 10k — Pilihan A,Paket Snack Box,75,10000,750000,Transfer Bank,online
+ORD-20261029-0605,2026-10-29 17:36:41,Roti Caterpillar Pisang,Roti Manis dan Pastry,3,5000,15000,Tunai,offline
+ORD-20261029-0606,2026-10-29 18:04:37,Roti Keju,Roti Manis dan Pastry,1,5000,5000,QRIS,offline
+ORD-20261029-0608,2026-10-29 18:15:31,Brownies Kukus (Ukuran 20x10 cm),Kue dan Dessert,4,40000,160000,Tunai,offline
+ORD-20261030-0618,2026-10-30 07:03:11,Roti Piscok (Pisang Coklat),Roti Manis dan Pastry,4,5000,20000,Tunai,offline
+ORD-20261030-0619,2026-10-30 07:21:08,Roti Keju,Roti Manis dan Pastry,1,5000,5000,QRIS,offline
+ORD-20261030-0617,2026-10-30 14:14:01,Mille Crepes Matcha,Kue dan Dessert,4,18000,72000,Tunai,offline
+ORD-20261030-0613,2026-10-30 14:52:38,Kue Soes,Gorengan dan Basah,2,3000,6000,QRIS,offline
+ORD-20261030-0620,2026-10-30 14:54:23,Bolen Pisang Coklat Keju (1 Box),Roti Manis dan Pastry,1,35000,35000,Tunai,offline
+ORD-20261030-0616,2026-10-30 15:33:43,Roti Piscok (Pisang Coklat),Roti Manis dan Pastry,2,5000,10000,Tunai,offline
+ORD-20261030-0621,2026-10-30 15:39:24,Roti Piscok (Pisang Coklat),Roti Manis dan Pastry,3,5000,15000,QRIS,offline
+ORD-20261030-0622,2026-10-30 16:54:08,Roti Tawar Gandum,Roti Tawar dan Loaf,3,20000,60000,QRIS,offline
+ORD-20261030-0614,2026-10-30 17:41:13,"Roti Triple (Coklat, Blueberry, Susu)",Roti Manis dan Pastry,6,5000,30000,QRIS,offline
+ORD-20261030-0615,2026-10-30 18:47:09,Brownies Kukus (Ukuran 20x10 cm),Kue dan Dessert,3,40000,120000,Tunai,offline
+ORD-20261031-0624,2026-10-31 15:02:24,Pizza DimoDali (Diameter 22 cm),Pizza dan Savory,3,30000,90000,Tunai,offline
+ORD-20261031-0625,2026-10-31 17:30:16,Roti Tawar Gandum,Roti Tawar dan Loaf,2,20000,40000,Tunai,offline
+ORD-20261031-0628,2026-10-31 17:46:47,Paket Snack Box 10k — Pilihan C,Paket Snack Box,25,10000,250000,Transfer Bank,online
+ORD-20261031-0626,2026-10-31 18:21:48,Mille Crepes Matcha,Kue dan Dessert,2,18000,36000,Tunai,offline
+ORD-20261031-0623,2026-10-31 18:23:16,Mille Crepes Blueberry,Kue dan Dessert,3,18000,54000,QRIS,offline
+ORD-20261031-0627,2026-10-31 18:32:16,Ketan Hitam Panggang (Diameter 22 cm),Kue dan Dessert,2,55000,110000,Transfer Bank,online
+ORD-20261101-0631,2026-11-01 15:21:38,Paket Snack Box 10k — Pilihan B,Paket Snack Box,50,10000,500000,Transfer Bank,online
+ORD-20261101-0636,2026-11-01 15:24:35,Roti Tawar Zebra,Roti Tawar dan Loaf,3,20000,60000,QRIS,offline
+ORD-20261101-0630,2026-11-01 15:24:52,Mille Crepes Vanila,Kue dan Dessert,4,15000,60000,Tunai,offline
+ORD-20261101-0635,2026-11-01 16:43:22,Fudgie Brownies (Ukuran 20x20 cm),Kue dan Dessert,2,80000,160000,Transfer Bank,online
+ORD-20261101-0638,2026-11-01 16:45:32,Mille Crepes Strawberry,Kue dan Dessert,1,19000,19000,Tunai,offline
+ORD-20261101-0633,2026-11-01 17:13:18,Mille Crepes Blueberry,Kue dan Dessert,3,18000,54000,Tunai,offline
+ORD-20261101-0637,2026-11-01 18:06:14,Cranberry Cheese,Roti Manis dan Pastry,1,14000,14000,QRIS,offline
+ORD-20261101-0629,2026-11-01 18:41:39,Marmer Cake Mini (Diameter 16 cm),Kue dan Dessert,3,45000,135000,Tunai,offline
+ORD-20261101-0632,2026-11-01 18:47:03,Pastel,Gorengan dan Basah,3,2500,7500,Tunai,offline
+ORD-20261101-0634,2026-11-01 18:57:02,Roti Piscok (Pisang Coklat),Roti Manis dan Pastry,3,5000,15000,QRIS,offline
+ORD-20261102-0643,2026-11-02 14:12:25,Donat DimoDali (1 Lusin),Roti Manis dan Pastry,1,42000,42000,Tunai,offline
+ORD-20261102-0640,2026-11-02 14:32:48,Roti Piscok (Pisang Coklat),Roti Manis dan Pastry,3,5000,15000,QRIS,offline
+ORD-20261102-0646,2026-11-02 14:32:53,Pizza DimoDali (Diameter 22 cm),Pizza dan Savory,1,30000,30000,Tunai,offline
+ORD-20261102-0644,2026-11-02 14:46:13,Box Roti Manis Aneka Rasa (Isi 10 Pcs),Roti Manis dan Pastry,1,5000,5000,QRIS,offline
+ORD-20261102-0642,2026-11-02 18:11:26,Tahu Bakso,Gorengan dan Basah,2,2500,5000,Tunai,offline
+ORD-20261102-0641,2026-11-02 18:32:07,Roti Tawar Gandum,Roti Tawar dan Loaf,2,20000,40000,QRIS,offline
+ORD-20261102-0645,2026-11-02 18:34:47,Mille Crepes Blueberry,Kue dan Dessert,3,18000,54000,QRIS,offline
+ORD-20261102-0639,2026-11-02 18:39:52,Brownies Kukus (Ukuran 20x10 cm),Kue dan Dessert,1,40000,40000,Tunai,offline
+ORD-20261102-0647,2026-11-02 18:55:31,Pizza DimoDali (Diameter 22 cm),Pizza dan Savory,3,30000,90000,Tunai,offline
+ORD-20261103-0656,2026-11-03 07:30:47,Roti Piscok (Pisang Coklat),Roti Manis dan Pastry,1,5000,5000,Tunai,offline
+ORD-20261103-0655,2026-11-03 14:13:46,Roti Tawar Zebra,Roti Tawar dan Loaf,1,20000,20000,Tunai,offline
+ORD-20261103-0648,2026-11-03 14:41:31,Box Roti Manis Aneka Rasa (Isi 10 Pcs),Roti Manis dan Pastry,2,5000,10000,Tunai,offline
+ORD-20261103-0652,2026-11-03 15:15:06,Paket Snack Box 10k — Pilihan C,Paket Snack Box,35,10000,350000,Transfer Bank,online
+ORD-20261103-0653,2026-11-03 15:19:21,Roti Piscok (Pisang Coklat),Roti Manis dan Pastry,2,5000,10000,Tunai,offline
+ORD-20261103-0649,2026-11-03 15:38:58,Roti Krim Susu,Roti Manis dan Pastry,2,5000,10000,QRIS,offline
+ORD-20261103-0654,2026-11-03 15:50:25,Roti Tawar Zebra,Roti Tawar dan Loaf,1,20000,20000,Tunai,offline
+ORD-20261103-0650,2026-11-03 16:54:30,Pastel,Gorengan dan Basah,1,2500,2500,Tunai,offline
+ORD-20261103-0651,2026-11-03 18:29:07,Marmer Cake Mini (Diameter 16 cm),Kue dan Dessert,2,45000,90000,QRIS,offline
+ORD-20261104-0658,2026-11-04 07:06:52,Paket Snack Box 10k — Pilihan C,Paket Snack Box,20,10000,200000,Transfer Bank,online
+ORD-20261104-0668,2026-11-04 14:20:05,Fudgie Brownies (Ukuran 20x20 cm),Kue dan Dessert,1,80000,80000,Transfer Bank,online
+ORD-20261104-0661,2026-11-04 14:42:43,Roti Krim Susu,Roti Manis dan Pastry,3,5000,15000,Tunai,offline
+ORD-20261104-0657,2026-11-04 15:03:19,Roti Tawar Gandum,Roti Tawar dan Loaf,4,20000,80000,Tunai,offline
+ORD-20261104-0659,2026-11-04 15:12:35,Pastel,Gorengan dan Basah,1,2500,2500,Tunai,offline
+ORD-20261104-0669,2026-11-04 16:16:33,Karipap DimoDali (Curry Puff),Gorengan dan Basah,1,3500,3500,QRIS,offline
+ORD-20261104-0663,2026-11-04 16:51:54,Lemper Ayam,Gorengan dan Basah,1,2500,2500,Tunai,offline
+ORD-20261104-0662,2026-11-04 16:59:40,Pandan Mini (Diameter 16 cm),Kue dan Dessert,2,35000,70000,QRIS,online
+ORD-20261104-0664,2026-11-04 17:30:17,Cranberry Cheese,Roti Manis dan Pastry,2,14000,28000,QRIS,offline
+ORD-20261104-0667,2026-11-04 18:31:35,Paket Snack Box 10k — Pilihan B,Paket Snack Box,60,10000,600000,QRIS,online
+ORD-20261104-0665,2026-11-04 18:46:33,Tahu Bakso,Gorengan dan Basah,2,2500,5000,Tunai,offline
+ORD-20261104-0660,2026-11-04 18:48:12,Roti Coklat Lumer,Roti Manis dan Pastry,2,5000,10000,Tunai,offline
+ORD-20261104-0666,2026-11-04 18:55:16,Pizza DimoDali (Diameter 22 cm),Pizza dan Savory,1,30000,30000,Transfer Bank,online
+ORD-20261105-0674,2026-11-05 07:09:30,Karipap DimoDali (Curry Puff),Gorengan dan Basah,5,3500,17500,Tunai,offline
+ORD-20261105-0680,2026-11-05 14:03:09,Mille Crepes Coklat,Kue dan Dessert,2,19000,38000,Tunai,offline
+ORD-20261105-0679,2026-11-05 14:38:07,Pizza DimoDali (Diameter 22 cm),Pizza dan Savory,2,30000,60000,Tunai,offline
+ORD-20261105-0675,2026-11-05 14:38:38,Paket Snack Box 10k — Pilihan A,Paket Snack Box,60,10000,600000,Transfer Bank,online
+ORD-20261105-0673,2026-11-05 14:53:16,Paket Snack Box 10k — Pilihan A,Paket Snack Box,20,10000,200000,Transfer Bank,online
+ORD-20261105-0677,2026-11-05 14:55:40,Mille Crepes Matcha,Kue dan Dessert,3,18000,54000,QRIS,offline
+ORD-20261105-0670,2026-11-05 15:52:34,Pastel,Gorengan dan Basah,2,2500,5000,Tunai,offline
+ORD-20261105-0676,2026-11-05 16:50:15,Mille Crepes Blueberry,Kue dan Dessert,3,18000,54000,Tunai,offline
+ORD-20261105-0672,2026-11-05 17:08:19,Lemper Ayam,Gorengan dan Basah,2,2500,5000,Tunai,offline
+ORD-20261105-0671,2026-11-05 17:15:38,"Roti Triple (Coklat, Blueberry, Susu)",Roti Manis dan Pastry,3,5000,15000,QRIS,offline
+ORD-20261105-0678,2026-11-05 18:07:41,Ketan Hitam Panggang (Diameter 22 cm),Kue dan Dessert,3,55000,165000,Tunai,offline
+ORD-20261106-0681,2026-11-06 07:14:46,Roti Caterpillar Sosis,Roti Manis dan Pastry,1,5000,5000,Tunai,offline
+ORD-20261106-0688,2026-11-06 07:21:13,Mille Crepes Matcha,Kue dan Dessert,2,18000,36000,Tunai,offline
+ORD-20261106-0685,2026-11-06 14:57:15,Marmer Cake Besar (Diameter 24 cm),Kue dan Dessert,1,75000,75000,Tunai,offline
+ORD-20261106-0682,2026-11-06 15:43:31,Kletikan / Snack Asin Gurih,Lain-lain,2,1000,2000,QRIS,offline
+ORD-20261106-0686,2026-11-06 16:26:30,Roti Caterpillar Sosis,Roti Manis dan Pastry,5,5000,25000,QRIS,offline
+ORD-20261106-0689,2026-11-06 16:50:50,Mille Crepes Matcha,Kue dan Dessert,5,18000,90000,Tunai,offline
+ORD-20261106-0683,2026-11-06 17:49:03,Roti Tawar Gandum,Roti Tawar dan Loaf,2,20000,40000,Tunai,offline
+ORD-20261106-0684,2026-11-06 18:03:52,Roti Caterpillar Sosis,Roti Manis dan Pastry,1,5000,5000,QRIS,offline
+ORD-20261106-0687,2026-11-06 18:41:33,Mille Crepes Vanila,Kue dan Dessert,2,15000,30000,Tunai,offline
+ORD-20261107-0690,2026-11-07 15:23:15,Mille Crepes Blueberry,Kue dan Dessert,1,18000,18000,Tunai,offline
+ORD-20261107-0692,2026-11-07 16:00:20,Kue Soes,Gorengan dan Basah,3,3000,9000,QRIS,offline
+ORD-20261107-0696,2026-11-07 16:34:29,Ketan Hitam Keju Lumer,Kue dan Dessert,2,45000,90000,Tunai,offline
+ORD-20261107-0697,2026-11-07 16:34:49,Paket Snack Box 10k — Pilihan B,Paket Snack Box,20,10000,200000,Transfer Bank,online
+ORD-20261107-0693,2026-11-07 17:55:01,Pandan Mini (Diameter 16 cm),Kue dan Dessert,2,35000,70000,Tunai,offline
+ORD-20261107-0694,2026-11-07 18:27:35,Roti Tawar Milk Bread,Roti Tawar dan Loaf,3,16000,48000,Tunai,offline
+ORD-20261107-0695,2026-11-07 18:30:17,Pandan Mini (Diameter 16 cm),Kue dan Dessert,1,35000,35000,Transfer Bank,online
+ORD-20261107-0698,2026-11-07 18:38:43,Roti Kelapa,Roti Manis dan Pastry,2,4000,8000,Tunai,offline
+ORD-20261107-0691,2026-11-07 18:51:03,Mille Crepes Coklat,Kue dan Dessert,2,19000,38000,QRIS,offline
+ORD-20261108-0699,2026-11-08 15:25:33,Donat DimoDali (1 Lusin),Roti Manis dan Pastry,1,42000,42000,QRIS,offline
+ORD-20261108-0700,2026-11-08 15:28:31,Paket Snack Box 10k — Pilihan A,Paket Snack Box,75,10000,750000,Transfer Bank,online
+ORD-20261108-0706,2026-11-08 15:46:35,Ketan Hitam Panggang (Diameter 22 cm),Kue dan Dessert,2,55000,110000,Tunai,offline
+ORD-20261108-0702,2026-11-08 15:54:41,Roti Sarikaya,Roti Manis dan Pastry,4,5000,20000,Tunai,offline
+ORD-20261108-0703,2026-11-08 17:23:47,Pastel,Gorengan dan Basah,2,2500,5000,Tunai,offline
+ORD-20261108-0705,2026-11-08 17:43:06,Marmer Cake Besar (Diameter 24 cm),Kue dan Dessert,1,75000,75000,Tunai,offline
+ORD-20261108-0704,2026-11-08 18:05:33,Mille Crepes Coklat,Kue dan Dessert,1,19000,19000,Tunai,offline
+ORD-20261108-0701,2026-11-08 18:50:44,Choco Melt,Roti Manis dan Pastry,1,14000,14000,Tunai,offline
+ORD-20261109-0714,2026-11-09 07:01:29,Roti Caterpillar Pisang,Roti Manis dan Pastry,1,5000,5000,QRIS,offline
+ORD-20261109-0712,2026-11-09 07:28:19,Paket Snack Box 10k — Pilihan A,Paket Snack Box,30,10000,300000,QRIS,online
+ORD-20261109-0708,2026-11-09 14:21:34,Kletikan / Snack Asin Gurih,Lain-lain,2,1000,2000,Tunai,offline
+ORD-20261109-0715,2026-11-09 14:39:05,Roti Coklat Lumer,Roti Manis dan Pastry,2,5000,10000,Tunai,offline
+ORD-20261109-0716,2026-11-09 15:02:11,Paket Snack Box 10k — Pilihan C,Paket Snack Box,75,10000,750000,QRIS,online
+ORD-20261109-0707,2026-11-09 15:26:27,Bolen Pisang Coklat Keju (1 Box),Roti Manis dan Pastry,1,35000,35000,Tunai,offline
+ORD-20261109-0718,2026-11-09 15:45:27,Roti Abon,Roti Manis dan Pastry,4,8000,32000,QRIS,offline
+ORD-20261109-0717,2026-11-09 16:04:46,Fudgie Brownies (Ukuran 20x20 cm),Kue dan Dessert,1,80000,80000,Transfer Bank,online
+ORD-20261109-0710,2026-11-09 17:12:34,Mille Crepes Matcha,Kue dan Dessert,3,18000,54000,QRIS,offline
+ORD-20261109-0719,2026-11-09 17:17:59,Ketan Hitam Keju Lumer,Kue dan Dessert,3,45000,135000,Tunai,offline
+ORD-20261109-0709,2026-11-09 18:12:54,Roti Piscok (Pisang Coklat),Roti Manis dan Pastry,3,5000,15000,Tunai,offline
+ORD-20261109-0711,2026-11-09 18:28:25,Ketan Hitam Keju Lumer,Kue dan Dessert,1,45000,45000,Tunai,offline
+ORD-20261109-0713,2026-11-09 18:59:52,Paket Snack Box 10k — Pilihan C,Paket Snack Box,60,10000,600000,Transfer Bank,online
+ORD-20261110-0723,2026-11-10 07:16:27,Mille Crepes Vanila,Kue dan Dessert,1,15000,15000,Tunai,offline
+ORD-20261110-0722,2026-11-10 14:17:21,Mille Crepes Strawberry,Kue dan Dessert,2,19000,38000,Tunai,offline
+ORD-20261110-0726,2026-11-10 14:45:38,Pizza DimoDali (Diameter 22 cm),Pizza dan Savory,3,30000,90000,Tunai,offline
+ORD-20261110-0720,2026-11-10 15:13:09,Roti Caterpillar Pisang,Roti Manis dan Pastry,3,5000,15000,Tunai,offline
+ORD-20261110-0730,2026-11-10 15:35:34,Mille Crepes Matcha,Kue dan Dessert,2,18000,36000,QRIS,offline
+ORD-20261110-0728,2026-11-10 15:37:46,Bolen Pisang Coklat Keju (1 Box),Roti Manis dan Pastry,1,35000,35000,Tunai,offline
+ORD-20261110-0724,2026-11-10 16:25:35,Pizza DimoDali (Diameter 22 cm),Pizza dan Savory,3,30000,90000,Tunai,offline
+ORD-20261110-0729,2026-11-10 18:07:00,Roti Piscok (Pisang Coklat),Roti Manis dan Pastry,3,5000,15000,Tunai,offline
+ORD-20261110-0725,2026-11-10 18:12:43,Pizza DimoDali (Diameter 22 cm),Pizza dan Savory,1,30000,30000,Transfer Bank,online
+ORD-20261110-0727,2026-11-10 18:27:39,Mille Crepes Vanila,Kue dan Dessert,1,15000,15000,QRIS,offline
+ORD-20261110-0721,2026-11-10 18:28:48,Choco Melt,Roti Manis dan Pastry,2,14000,28000,Tunai,offline
+ORD-20261111-0732,2026-11-11 07:05:03,Roti Coklat Lumer,Roti Manis dan Pastry,1,5000,5000,QRIS,offline
+ORD-20261111-0736,2026-11-11 07:29:33,Karipap DimoDali (Curry Puff),Gorengan dan Basah,2,3500,7000,Tunai,offline
+ORD-20261111-0733,2026-11-11 14:35:42,Ketan Hitam Panggang (Diameter 22 cm),Kue dan Dessert,3,55000,165000,Transfer Bank,online
+ORD-20261111-0739,2026-11-11 14:44:57,Roti Abon,Roti Manis dan Pastry,1,8000,8000,QRIS,offline
+ORD-20261111-0737,2026-11-11 15:21:19,Mille Crepes Matcha,Kue dan Dessert,5,18000,90000,Tunai,offline
+ORD-20261111-0735,2026-11-11 16:11:11,Mille Crepes Blueberry,Kue dan Dessert,5,18000,90000,Tunai,offline
+ORD-20261111-0734,2026-11-11 16:29:24,Roti Kelapa,Roti Manis dan Pastry,3,4000,12000,QRIS,offline
+ORD-20261111-0738,2026-11-11 16:49:56,Kletikan / Snack Asin Gurih,Lain-lain,6,1000,6000,QRIS,offline
+ORD-20261111-0742,2026-11-11 17:48:19,Pandan Mini (Diameter 16 cm),Kue dan Dessert,4,35000,140000,QRIS,offline
+ORD-20261111-0743,2026-11-11 17:49:41,Pastel,Gorengan dan Basah,4,2500,10000,Tunai,offline
+ORD-20261111-0731,2026-11-11 17:49:44,Marmer Cake Mini (Diameter 16 cm),Kue dan Dessert,1,45000,45000,Tunai,offline
+ORD-20261111-0741,2026-11-11 18:13:28,Roti Keju,Roti Manis dan Pastry,1,5000,5000,Tunai,offline
+ORD-20261111-0740,2026-11-11 18:51:43,Mille Crepes Matcha,Kue dan Dessert,1,18000,18000,Tunai,offline
+ORD-20261112-0750,2026-11-12 07:08:26,Roti Krim Mesis,Roti Manis dan Pastry,3,5000,15000,Tunai,offline
+ORD-20261112-0747,2026-11-12 15:13:39,Mille Crepes Matcha,Kue dan Dessert,1,18000,18000,QRIS,offline
+ORD-20261112-0746,2026-11-12 15:40:12,Mille Crepes Strawberry,Kue dan Dessert,1,19000,19000,QRIS,offline
+ORD-20261112-0756,2026-11-12 15:46:18,Garlic Bread,Roti Manis dan Pastry,2,8000,16000,Tunai,offline
+ORD-20261112-0754,2026-11-12 15:53:02,Marmer Cake Mini (Diameter 16 cm),Kue dan Dessert,2,45000,90000,Transfer Bank,online
+ORD-20261112-0755,2026-11-12 17:06:48,Pizza DimoDali (Diameter 22 cm),Pizza dan Savory,1,30000,30000,Tunai,offline
+ORD-20261112-0753,2026-11-12 17:08:33,Pizza DimoDali (Diameter 22 cm),Pizza dan Savory,3,30000,90000,Tunai,offline
+ORD-20261112-0744,2026-11-12 17:54:20,Karipap DimoDali (Curry Puff),Gorengan dan Basah,1,3500,3500,Tunai,offline
+ORD-20261112-0745,2026-11-12 18:23:19,"Roti Triple (Coklat, Blueberry, Susu)",Roti Manis dan Pastry,5,5000,25000,QRIS,offline
+ORD-20261112-0748,2026-11-12 18:32:08,Roti Kelapa,Roti Manis dan Pastry,2,4000,8000,QRIS,offline
+ORD-20261112-0749,2026-11-12 18:33:30,Mille Crepes Vanila,Kue dan Dessert,1,15000,15000,Tunai,offline
+ORD-20261112-0752,2026-11-12 18:48:47,Karipap DimoDali (Curry Puff),Gorengan dan Basah,3,3500,10500,Tunai,offline
+ORD-20261112-0751,2026-11-12 18:49:31,Pandan Mini (Diameter 16 cm),Kue dan Dessert,4,35000,140000,QRIS,offline
+ORD-20261113-0763,2026-11-13 07:09:19,Tahu Bakso,Gorengan dan Basah,1,2500,2500,Tunai,offline
+ORD-20261113-0762,2026-11-13 14:43:36,Pandan Mini (Diameter 16 cm),Kue dan Dessert,1,35000,35000,Transfer Bank,online
+ORD-20261113-0761,2026-11-13 15:42:32,Cranberry Cheese,Roti Manis dan Pastry,1,14000,14000,Tunai,offline
+ORD-20261113-0759,2026-11-13 16:25:56,"Roti Triple (Coklat, Blueberry, Susu)",Roti Manis dan Pastry,1,5000,5000,QRIS,offline
+ORD-20261113-0758,2026-11-13 17:29:34,Mille Crepes Vanila,Kue dan Dessert,2,15000,30000,Tunai,offline
+ORD-20261113-0764,2026-11-13 17:31:39,Fudgie Brownies (Ukuran 20x20 cm),Kue dan Dessert,1,80000,80000,Tunai,offline
+ORD-20261113-0760,2026-11-13 17:46:05,Mille Crepes Vanila,Kue dan Dessert,2,15000,30000,Tunai,offline
+ORD-20261113-0757,2026-11-13 18:30:53,Pizza DimoDali (Diameter 22 cm),Pizza dan Savory,1,30000,30000,Tunai,offline
+ORD-20261113-0765,2026-11-13 18:48:56,Roti Kelapa,Roti Manis dan Pastry,1,4000,4000,QRIS,offline
+ORD-20261114-0766,2026-11-14 15:02:15,Bolen Pisang Coklat Keju (1 Box),Roti Manis dan Pastry,1,35000,35000,Tunai,offline
+ORD-20261114-0767,2026-11-14 15:48:09,Mille Crepes Coklat,Kue dan Dessert,2,19000,38000,Tunai,offline
+ORD-20261114-0769,2026-11-14 16:13:39,Donat DimoDali (1 Lusin),Roti Manis dan Pastry,1,42000,42000,Tunai,offline
+ORD-20261114-0774,2026-11-14 16:22:16,Roti Krim Susu,Roti Manis dan Pastry,6,5000,30000,Tunai,offline
+ORD-20261114-0773,2026-11-14 17:16:05,Roti Sarikaya,Roti Manis dan Pastry,3,5000,15000,QRIS,offline
+ORD-20261114-0771,2026-11-14 17:39:48,Roti Krim Mesis,Roti Manis dan Pastry,2,5000,10000,Tunai,offline
+ORD-20261114-0772,2026-11-14 18:06:21,Paket Snack Box 10k — Pilihan C,Paket Snack Box,30,10000,300000,Transfer Bank,online
+ORD-20261114-0770,2026-11-14 18:45:23,Pastel,Gorengan dan Basah,1,2500,2500,Tunai,offline
+ORD-20261114-0768,2026-11-14 18:48:19,Paket Snack Box 10k — Pilihan A,Paket Snack Box,20,10000,200000,Transfer Bank,online
+ORD-20261115-0781,2026-11-15 15:35:30,Mille Crepes Blueberry,Kue dan Dessert,2,18000,36000,QRIS,offline
+ORD-20261115-0776,2026-11-15 17:31:07,Mille Crepes Coklat,Kue dan Dessert,2,19000,38000,Tunai,offline
+ORD-20261115-0779,2026-11-15 17:45:43,Roti Caterpillar Pisang,Roti Manis dan Pastry,2,5000,10000,Tunai,offline
+ORD-20261115-0780,2026-11-15 17:55:21,Karipap DimoDali (Curry Puff),Gorengan dan Basah,4,3500,14000,Tunai,offline
+ORD-20261115-0777,2026-11-15 18:24:26,Mille Crepes Coklat,Kue dan Dessert,2,19000,38000,QRIS,offline
+ORD-20261115-0775,2026-11-15 18:51:31,Roti Sarikaya,Roti Manis dan Pastry,1,5000,5000,Tunai,offline
+ORD-20261115-0778,2026-11-15 18:59:18,Paket Snack Box 10k — Pilihan A,Paket Snack Box,35,10000,350000,Transfer Bank,online
+ORD-20261116-0788,2026-11-16 07:10:59,Roti Coklat Lumer,Roti Manis dan Pastry,3,5000,15000,Tunai,offline
+ORD-20261116-0783,2026-11-16 07:18:43,Roti Keju,Roti Manis dan Pastry,1,5000,5000,Tunai,offline
+ORD-20261116-0785,2026-11-16 07:25:48,Roti Keju,Roti Manis dan Pastry,3,5000,15000,Tunai,offline
+ORD-20261116-0784,2026-11-16 14:49:40,Roti Keju,Roti Manis dan Pastry,1,5000,5000,Tunai,offline
+ORD-20261116-0791,2026-11-16 15:54:02,Mille Crepes Strawberry,Kue dan Dessert,3,19000,57000,QRIS,offline
+ORD-20261116-0782,2026-11-16 17:38:53,Roti Krim Susu,Roti Manis dan Pastry,2,5000,10000,QRIS,offline
+ORD-20261116-0790,2026-11-16 17:45:00,Roti Tawar Milk Bread,Roti Tawar dan Loaf,1,16000,16000,QRIS,offline
+ORD-20261116-0787,2026-11-16 17:56:58,Paket Snack Box 10k — Pilihan C,Paket Snack Box,20,10000,200000,QRIS,online
+ORD-20261116-0786,2026-11-16 18:18:28,Marmer Cake Besar (Diameter 24 cm),Kue dan Dessert,1,75000,75000,Transfer Bank,online
+ORD-20261116-0789,2026-11-16 18:37:43,Kletikan / Snack Asin Gurih,Lain-lain,1,1000,1000,Tunai,offline
+ORD-20261116-0792,2026-11-16 18:52:57,Paket Snack Box 10k — Pilihan A,Paket Snack Box,30,10000,300000,Transfer Bank,online
+ORD-20261117-0802,2026-11-17 07:03:22,Roti Caterpillar Pisang,Roti Manis dan Pastry,1,5000,5000,Tunai,offline
+ORD-20261117-0796,2026-11-17 07:15:57,Mille Crepes Strawberry,Kue dan Dessert,1,19000,19000,Tunai,offline
+ORD-20261117-0799,2026-11-17 07:26:51,Garlic Bread,Roti Manis dan Pastry,2,8000,16000,QRIS,offline
+ORD-20261117-0805,2026-11-17 14:09:21,Mille Crepes Matcha,Kue dan Dessert,3,18000,54000,Tunai,offline
+ORD-20261117-0793,2026-11-17 14:16:17,Mille Crepes Vanila,Kue dan Dessert,1,15000,15000,Tunai,offline
+ORD-20261117-0800,2026-11-17 14:30:14,Mille Crepes Vanila,Kue dan Dessert,4,15000,60000,Tunai,offline
+ORD-20261117-0795,2026-11-17 14:32:10,Mille Crepes Strawberry,Kue dan Dessert,2,19000,38000,Tunai,offline
+ORD-20261117-0804,2026-11-17 15:00:25,Paket Snack Box 10k — Pilihan A,Paket Snack Box,75,10000,750000,Transfer Bank,online
+ORD-20261117-0801,2026-11-17 15:58:42,Roti Caterpillar Pisang,Roti Manis dan Pastry,4,5000,20000,Tunai,offline
+ORD-20261117-0794,2026-11-17 16:26:34,Roti Piscok (Pisang Coklat),Roti Manis dan Pastry,2,5000,10000,Tunai,offline
+ORD-20261117-0803,2026-11-17 16:51:52,Marmer Cake Mini (Diameter 16 cm),Kue dan Dessert,1,45000,45000,Tunai,offline
+ORD-20261117-0797,2026-11-17 17:15:40,Karipap DimoDali (Curry Puff),Gorengan dan Basah,3,3500,10500,Tunai,offline
+ORD-20261117-0798,2026-11-17 18:56:51,Roti Keju,Roti Manis dan Pastry,5,5000,25000,QRIS,offline
+ORD-20261118-0814,2026-11-18 07:22:35,Roti Piscok (Pisang Coklat),Roti Manis dan Pastry,4,5000,20000,QRIS,offline
+ORD-20261118-0817,2026-11-18 07:27:42,Roti Piscok (Pisang Coklat),Roti Manis dan Pastry,1,5000,5000,Tunai,offline
+ORD-20261118-0808,2026-11-18 14:52:04,Cranberry Cheese,Roti Manis dan Pastry,3,14000,42000,Tunai,offline
+ORD-20261118-0812,2026-11-18 14:56:45,Kue Soes,Gorengan dan Basah,2,3000,6000,Tunai,offline
+ORD-20261118-0809,2026-11-18 15:23:42,Mille Crepes Coklat,Kue dan Dessert,1,19000,19000,Tunai,offline
+ORD-20261118-0806,2026-11-18 15:29:15,Mille Crepes Blueberry,Kue dan Dessert,3,18000,54000,QRIS,offline
+ORD-20261118-0811,2026-11-18 16:25:13,Pandan Mini (Diameter 16 cm),Kue dan Dessert,2,35000,70000,Tunai,offline
+ORD-20261118-0816,2026-11-18 17:00:08,Mille Crepes Blueberry,Kue dan Dessert,2,18000,36000,QRIS,offline
+ORD-20261118-0810,2026-11-18 17:31:48,Mille Crepes Vanila,Kue dan Dessert,1,15000,15000,Tunai,offline
+ORD-20261118-0807,2026-11-18 17:45:37,Choco Melt,Roti Manis dan Pastry,2,14000,28000,Tunai,offline
+ORD-20261118-0815,2026-11-18 18:21:40,Roti Caterpillar Pisang,Roti Manis dan Pastry,2,5000,10000,Tunai,offline
+ORD-20261118-0813,2026-11-18 18:22:54,Paket Snack Box 10k — Pilihan B,Paket Snack Box,20,10000,200000,Transfer Bank,online
+ORD-20261119-0825,2026-11-19 07:10:34,Garlic Bread,Roti Manis dan Pastry,2,8000,16000,Tunai,offline
+ORD-20261119-0829,2026-11-19 14:17:39,Roti Tawar Zebra,Roti Tawar dan Loaf,4,20000,80000,Tunai,offline
+ORD-20261119-0820,2026-11-19 14:24:27,Cranberry Cheese,Roti Manis dan Pastry,2,14000,28000,QRIS,offline
+ORD-20261119-0826,2026-11-19 15:43:18,Roti Tawar Zebra,Roti Tawar dan Loaf,1,20000,20000,QRIS,offline
+ORD-20261119-0821,2026-11-19 16:52:59,Roti Blueberry Cheese,Roti Manis dan Pastry,2,6000,12000,QRIS,offline
+ORD-20261119-0824,2026-11-19 17:24:42,Mille Crepes Strawberry,Kue dan Dessert,2,19000,38000,QRIS,offline
+ORD-20261119-0822,2026-11-19 17:45:37,Roti Sarikaya,Roti Manis dan Pastry,3,5000,15000,Tunai,offline
+ORD-20261119-0818,2026-11-19 17:48:05,Mille Crepes Vanila,Kue dan Dessert,3,15000,45000,QRIS,offline
+ORD-20261119-0823,2026-11-19 18:06:29,Roti Krim Susu,Roti Manis dan Pastry,2,5000,10000,Tunai,offline
+ORD-20261119-0819,2026-11-19 18:25:39,Mille Crepes Blueberry,Kue dan Dessert,2,18000,36000,Tunai,offline
+ORD-20261119-0827,2026-11-19 18:43:16,Mille Crepes Coklat,Kue dan Dessert,2,19000,38000,Tunai,offline
+ORD-20261119-0828,2026-11-19 18:50:01,Paket Snack Box 10k — Pilihan A,Paket Snack Box,25,10000,250000,Transfer Bank,online
+ORD-20261120-0833,2026-11-20 15:22:10,Mille Crepes Matcha,Kue dan Dessert,3,18000,54000,Tunai,offline
+ORD-20261120-0831,2026-11-20 15:43:33,Bolen Pisang Coklat Keju (1 Box),Roti Manis dan Pastry,1,35000,35000,Tunai,offline
+ORD-20261120-0836,2026-11-20 17:32:18,Lemper Ayam,Gorengan dan Basah,2,2500,5000,QRIS,offline
+ORD-20261120-0837,2026-11-20 17:36:06,Lemper Ayam,Gorengan dan Basah,2,2500,5000,QRIS,offline
+ORD-20261120-0834,2026-11-20 17:45:03,Mille Crepes Blueberry,Kue dan Dessert,2,18000,36000,Tunai,offline
+ORD-20261120-0830,2026-11-20 17:50:42,"Roti Triple (Coklat, Blueberry, Susu)",Roti Manis dan Pastry,3,5000,15000,Tunai,offline
+ORD-20261120-0832,2026-11-20 17:50:53,Roti Kelapa,Roti Manis dan Pastry,6,4000,24000,QRIS,offline
+ORD-20261120-0838,2026-11-20 18:05:21,Roti Tawar Zebra,Roti Tawar dan Loaf,3,20000,60000,Tunai,offline
+ORD-20261120-0835,2026-11-20 18:39:14,Roti Caterpillar Sosis,Roti Manis dan Pastry,3,5000,15000,Tunai,offline
+ORD-20261121-0846,2026-11-21 15:16:24,Paket Snack Box 10k — Pilihan A,Paket Snack Box,35,10000,350000,QRIS,online
+ORD-20261121-0843,2026-11-21 15:34:24,Pizza DimoDali (Diameter 22 cm),Pizza dan Savory,4,30000,120000,Tunai,offline
+ORD-20261121-0842,2026-11-21 17:38:38,Marmer Cake Mini (Diameter 16 cm),Kue dan Dessert,4,45000,180000,Transfer Bank,online
+ORD-20261121-0844,2026-11-21 17:54:16,Roti Tawar Milk Bread,Roti Tawar dan Loaf,3,16000,48000,Tunai,offline
+ORD-20261121-0839,2026-11-21 18:01:46,Donat DimoDali (1 Lusin),Roti Manis dan Pastry,1,42000,42000,Tunai,offline
+ORD-20261121-0840,2026-11-21 18:11:35,Ketan Hitam Keju Lumer,Kue dan Dessert,1,45000,45000,Tunai,offline
+ORD-20261121-0845,2026-11-21 18:25:44,Box Roti Manis Aneka Rasa (Isi 10 Pcs),Roti Manis dan Pastry,2,5000,10000,Tunai,offline
+ORD-20261121-0848,2026-11-21 18:26:13,Paket Snack Box 10k — Pilihan A,Paket Snack Box,50,10000,500000,Transfer Bank,online
+ORD-20261121-0847,2026-11-21 18:33:59,Mille Crepes Matcha,Kue dan Dessert,2,18000,36000,Tunai,offline
+ORD-20261121-0841,2026-11-21 18:58:28,Roti Piscok (Pisang Coklat),Roti Manis dan Pastry,3,5000,15000,Tunai,offline
+ORD-20261122-0849,2026-11-22 16:05:49,Paket Snack Box 10k — Pilihan B,Paket Snack Box,25,10000,250000,Transfer Bank,online
+ORD-20261122-0850,2026-11-22 16:40:17,Paket Snack Box 10k — Pilihan B,Paket Snack Box,50,10000,500000,Transfer Bank,online
+ORD-20261122-0854,2026-11-22 17:17:54,Tahu Bakso,Gorengan dan Basah,1,2500,2500,Tunai,offline
+ORD-20261122-0852,2026-11-22 17:31:24,Tahu Bakso,Gorengan dan Basah,3,2500,7500,Tunai,offline
+ORD-20261122-0853,2026-11-22 18:16:21,Pandan Mini (Diameter 16 cm),Kue dan Dessert,2,35000,70000,Tunai,offline
+ORD-20261122-0851,2026-11-22 18:33:30,Roti Krim Mesis,Roti Manis dan Pastry,4,5000,20000,QRIS,offline
+ORD-20261123-0863,2026-11-23 07:19:51,Mille Crepes Coklat,Kue dan Dessert,1,19000,19000,Tunai,offline
+ORD-20261123-0859,2026-11-23 07:25:41,Brownies Kukus (Ukuran 20x10 cm),Kue dan Dessert,4,40000,160000,QRIS,online
+ORD-20261123-0855,2026-11-23 14:06:24,Donat DimoDali (1 Lusin),Roti Manis dan Pastry,1,42000,42000,Tunai,offline
+ORD-20261123-0858,2026-11-23 16:57:01,Mille Crepes Coklat,Kue dan Dessert,1,19000,19000,QRIS,offline
+ORD-20261123-0862,2026-11-23 17:43:29,Cranberry Cheese,Roti Manis dan Pastry,4,14000,56000,Tunai,offline
+ORD-20261123-0865,2026-11-23 17:58:48,Mille Crepes Coklat,Kue dan Dessert,1,19000,19000,Tunai,offline
+ORD-20261123-0860,2026-11-23 18:00:59,Mille Crepes Strawberry,Kue dan Dessert,3,19000,57000,Tunai,offline
+ORD-20261123-0864,2026-11-23 18:22:20,Mille Crepes Vanila,Kue dan Dessert,3,15000,45000,Tunai,offline
+ORD-20261123-0856,2026-11-23 18:33:05,Brownies Kukus (Ukuran 20x10 cm),Kue dan Dessert,2,40000,80000,Transfer Bank,online
+ORD-20261123-0857,2026-11-23 18:46:15,Roti Sarikaya,Roti Manis dan Pastry,1,5000,5000,Tunai,offline
+ORD-20261123-0861,2026-11-23 18:50:02,Paket Snack Box 10k — Pilihan C,Paket Snack Box,25,10000,250000,Transfer Bank,online
+ORD-20261124-0872,2026-11-24 07:11:55,Roti Keju,Roti Manis dan Pastry,1,5000,5000,QRIS,offline
+ORD-20261124-0867,2026-11-24 07:27:40,Paket Snack Box 10k — Pilihan A,Paket Snack Box,20,10000,200000,QRIS,online
+ORD-20261124-0868,2026-11-24 07:29:05,Marmer Cake Besar (Diameter 24 cm),Kue dan Dessert,1,75000,75000,QRIS,online
+ORD-20261124-0873,2026-11-24 14:25:07,Brownies Kukus (Ukuran 20x10 cm),Kue dan Dessert,3,40000,120000,QRIS,offline
+ORD-20261124-0874,2026-11-24 15:26:59,Mille Crepes Coklat,Kue dan Dessert,2,19000,38000,Tunai,offline
+ORD-20261124-0866,2026-11-24 15:30:23,Roti Blueberry Cheese,Roti Manis dan Pastry,2,6000,12000,QRIS,offline
+ORD-20261124-0876,2026-11-24 15:41:01,Roti Sarikaya,Roti Manis dan Pastry,1,5000,5000,QRIS,offline
+ORD-20261124-0875,2026-11-24 15:44:56,Ketan Hitam Panggang (Diameter 22 cm),Kue dan Dessert,1,55000,55000,QRIS,offline
+ORD-20261124-0870,2026-11-24 16:04:38,Mille Crepes Blueberry,Kue dan Dessert,2,18000,36000,QRIS,offline
+ORD-20261124-0869,2026-11-24 17:57:09,Pizza DimoDali (Diameter 22 cm),Pizza dan Savory,2,30000,60000,Tunai,offline
+ORD-20261124-0871,2026-11-24 18:15:26,Ketan Hitam Keju Lumer,Kue dan Dessert,1,45000,45000,Tunai,offline
+ORD-20261125-0881,2026-11-25 07:04:07,"Roti Triple (Coklat, Blueberry, Susu)",Roti Manis dan Pastry,1,5000,5000,Tunai,offline
+ORD-20261125-0888,2026-11-25 07:09:15,Mille Crepes Strawberry,Kue dan Dessert,2,19000,38000,Tunai,offline
+ORD-20261125-0884,2026-11-25 07:13:47,Roti Tawar Gandum,Roti Tawar dan Loaf,2,20000,40000,Tunai,offline
+ORD-20261125-0878,2026-11-25 07:23:26,Roti Caterpillar Sosis,Roti Manis dan Pastry,1,5000,5000,Tunai,offline
+ORD-20261125-0877,2026-11-25 14:26:47,Pandan Mini (Diameter 16 cm),Kue dan Dessert,2,35000,70000,QRIS,offline
+ORD-20261125-0887,2026-11-25 14:31:05,Roti Blueberry Cheese,Roti Manis dan Pastry,1,6000,6000,QRIS,offline
+ORD-20261125-0883,2026-11-25 15:07:31,Bolen Pisang Coklat Keju (1 Box),Roti Manis dan Pastry,1,35000,35000,Tunai,offline
+ORD-20261125-0882,2026-11-25 17:21:39,Box Roti Manis Aneka Rasa (Isi 10 Pcs),Roti Manis dan Pastry,1,5000,5000,Tunai,offline
+ORD-20261125-0886,2026-11-25 17:35:27,Roti Keju,Roti Manis dan Pastry,2,5000,10000,QRIS,offline
+ORD-20261125-0879,2026-11-25 17:49:13,Pastel,Gorengan dan Basah,2,2500,5000,Tunai,offline
+ORD-20261125-0885,2026-11-25 18:44:57,Ketan Hitam Keju Lumer,Kue dan Dessert,6,45000,270000,Tunai,offline
+ORD-20261125-0880,2026-11-25 18:51:22,Kue Soes,Gorengan dan Basah,1,3000,3000,Tunai,offline
+ORD-20261126-0898,2026-11-26 07:22:34,Roti Keju,Roti Manis dan Pastry,1,5000,5000,Tunai,offline
+ORD-20261126-0900,2026-11-26 14:10:06,Mille Crepes Blueberry,Kue dan Dessert,1,18000,18000,Tunai,offline
+ORD-20261126-0894,2026-11-26 14:23:41,Roti Blueberry Cheese,Roti Manis dan Pastry,1,6000,6000,QRIS,offline
+ORD-20261126-0892,2026-11-26 16:26:50,Pandan Mini (Diameter 16 cm),Kue dan Dessert,2,35000,70000,Tunai,offline
+ORD-20261126-0893,2026-11-26 17:26:23,Bolen Pisang Coklat Keju (1 Box),Roti Manis dan Pastry,1,35000,35000,Tunai,offline
+ORD-20261126-0889,2026-11-26 17:34:29,Garlic Bread,Roti Manis dan Pastry,1,8000,8000,QRIS,offline
+ORD-20261126-0899,2026-11-26 17:39:12,Box Roti Manis Aneka Rasa (Isi 10 Pcs),Roti Manis dan Pastry,1,5000,5000,Tunai,offline
+ORD-20261126-0896,2026-11-26 17:57:48,Ketan Hitam Panggang (Diameter 22 cm),Kue dan Dessert,1,55000,55000,Tunai,offline
+ORD-20261126-0895,2026-11-26 18:01:34,Mille Crepes Vanila,Kue dan Dessert,2,15000,30000,QRIS,offline
+ORD-20261126-0897,2026-11-26 18:06:03,Mille Crepes Coklat,Kue dan Dessert,2,19000,38000,Tunai,offline
+ORD-20261126-0891,2026-11-26 18:38:02,Roti Tawar Milk Bread,Roti Tawar dan Loaf,3,16000,48000,QRIS,offline
+ORD-20261126-0890,2026-11-26 18:51:29,Marmer Cake Mini (Diameter 16 cm),Kue dan Dessert,1,45000,45000,Tunai,offline
+ORD-20261127-0908,2026-11-27 14:06:20,Roti Coklat Lumer,Roti Manis dan Pastry,2,5000,10000,Tunai,offline
+ORD-20261127-0902,2026-11-27 14:57:47,Pizza DimoDali (Diameter 22 cm),Pizza dan Savory,1,30000,30000,Tunai,offline
+ORD-20261127-0903,2026-11-27 15:07:41,Roti Piscok (Pisang Coklat),Roti Manis dan Pastry,2,5000,10000,QRIS,offline
+ORD-20261127-0904,2026-11-27 15:26:44,Roti Keju,Roti Manis dan Pastry,2,5000,10000,Tunai,offline
+ORD-20261127-0910,2026-11-27 16:15:58,Mille Crepes Coklat,Kue dan Dessert,5,19000,95000,QRIS,offline
+ORD-20261127-0907,2026-11-27 16:23:11,Karipap DimoDali (Curry Puff),Gorengan dan Basah,3,3500,10500,QRIS,offline
+ORD-20261127-0901,2026-11-27 17:20:01,Roti Tawar Milk Bread,Roti Tawar dan Loaf,5,16000,80000,Tunai,offline
+ORD-20261127-0906,2026-11-27 17:49:22,Roti Tawar Zebra,Roti Tawar dan Loaf,5,20000,100000,Tunai,offline
+ORD-20261127-0905,2026-11-27 18:10:10,Brownies Kukus (Ukuran 20x10 cm),Kue dan Dessert,1,40000,40000,Tunai,offline
+ORD-20261127-0909,2026-11-27 18:56:20,Kue Soes,Gorengan dan Basah,1,3000,3000,Tunai,offline
