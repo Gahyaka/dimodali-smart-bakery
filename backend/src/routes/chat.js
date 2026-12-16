@@ -17,7 +17,7 @@ const chatRequestSchema = z.object({
     .string()
     .trim()
     .min(1)
-    .max(120)
+    .max(100)
     .optional()
     .default(() => `guest_${Date.now()}`),
   message: z

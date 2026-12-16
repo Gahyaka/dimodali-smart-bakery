@@ -203,22 +203,22 @@ npm run build
 | `FRONTEND_URL` | Origin frontend yang diizinkan CORS (mendukung multi-origin dipisah koma) | `https://dimodali.vercel.app,http://localhost:5173` |
 | `DATABASE_URL` | Connection string PostgreSQL untuk runtime Prisma (jika memakai Transaction Pooler Supabase port `6543`, wajib sertakan `?pgbouncer=true`) | `postgresql://postgres.<ref>:<pass>@...pooler.supabase.com:6543/postgres?pgbouncer=true` |
 | `DIRECT_URL` | Connection string langsung port `5432` untuk perintah CLI Prisma (`db push`) | `postgresql://postgres.<ref>:<pass>@...pooler.supabase.com:5432/postgres` |
-| `ADMIN_WHATSAPP_NUMBER` | Nomor WhatsApp tujuan checkout & redirect keluhan (format `628...`) | `6285946404733` |
+| `ADMIN_WHATSAPP_NUMBER` | Nomor WhatsApp tujuan checkout & redirect keluhan (format `628...`) | `6285235234052` |
 | `AI_SERVICE_BASE_URL` | Base URL FastAPI AE (hanya 1 URL aktif) | `https://dimodali-ai-services.onrender.com/api/v1` |
-| `AI_SERVICE_API_KEY` | Shared secret key untuk header `X-Internal-API-Key` (harus sama dengan `INTERNAL_API_KEY` AE) | `dmd_secret_ai_key_2026_xyz123` |
+| `AI_SERVICE_API_KEY` | Shared secret key untuk header `X-Internal-API-Key` (harus sama dengan `INTERNAL_API_KEY` AE) | `<ISI_KEY_RAHASIA_MIN_32_KARAKTER>` |
 | `AI_SERVICE_TIMEOUT_MS` | Timeout request Axios umum & chatbot (ms) | `30000` |
 | `AI_SENTIMENT_TIMEOUT_MS` | Timeout request Axios analisis sentimen (ms, disarankan `30000` untuk cold start Render) | `30000` |
 | `ENABLE_AI_SENTIMENT` | Set `false` untuk menonaktifkan pemanggilan `/sentiment/classify` | `true` |
 | `ENABLE_AI_KEEPALIVE` | Set `true` di produksi agar Express ping `/health` AE secara berkala | `true` |
 | `AI_KEEPALIVE_MINUTES` | Interval ping keep-alive dalam menit (minimal 5) | `12` |
-| `OWNER_EMAIL` / `OWNER_USERNAME` / `OWNER_PASSWORD` / `OWNER_NAME` | Kredensial login portal pemilik `/dashboardanalitik` | `owner@dimodalibakery.id` |
-| `AUTH_SECRET` | Secret key penandatangan HMAC token sesi owner | *(random string ≥ 32 karakter)* |
+| `OWNER_EMAIL` / `OWNER_USERNAME` / `OWNER_PASSWORD` / `OWNER_NAME` | Kredensial login portal pemilik `/dashboardanalitik` (wajib diisi di env, tanpa fallback hardcoded) | `<OWNER_EMAIL>` |
+| `AUTH_SECRET` | Secret key penandatangan HMAC token sesi owner (wajib diisi di env, tanpa fallback hardcoded) | *(random string ≥ 32 karakter)* |
 
 ### Frontend (`frontend/.env`)
 | Variabel | Keterangan | Contoh |
 |---|---|---|
 | `VITE_API_BASE_URL` | Base URL REST API Backend Express | `http://localhost:5000/api/v1` |
-| `VITE_UMKM_WA_NUMBER` | Nomor WhatsApp toko untuk tautan langsung di UI | `6285946404733` |
+| `VITE_UMKM_WA_NUMBER` | Nomor WhatsApp toko untuk tautan langsung di UI | `6285235234052` |
 | `VITE_STREAMLIT_URL` | URL aplikasi Streamlit tim Data Science untuk di-embed di `/dashboardanalitik` | *(diisi URL Streamlit Cloud)* |
 
 ---
