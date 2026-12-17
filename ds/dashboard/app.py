@@ -1469,16 +1469,24 @@ with tab6:
         )
     )
     fig_fc.update_layout(
-        title=dict(
-            text="Aktual vs Uji Model & Proyeksi Pesanan Harian (Berbasis Data Simulasi)",
-            x=0,
-        ),
         xaxis_title="Tanggal",
         yaxis_title="Jumlah Pesanan / Hari",
-        height=390,
-        margin=dict(l=10, r=10, t=45, b=10),
-        legend=dict(orientation="h", yanchor="bottom", y=1.02, x=0),
+        height=430,
+        margin=dict(l=10, r=10, t=15, b=125),
+        plot_bgcolor="rgba(0,0,0,0)",
+        legend=dict(
+            title_text="",
+            orientation="h",
+            yanchor="top",
+            y=-0.25,
+            xanchor="center",
+            x=0.5,
+        ),
         hovermode="x unified",
+    )
+    st.markdown(
+        "**Aktual vs Uji Model & Proyeksi Pesanan Harian (Berbasis Data"
+        " Simulasi)**"
     )
     render_plotly(fig_fc)
 
