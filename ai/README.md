@@ -68,7 +68,7 @@ Seluruh dataset, API eksternal, dan pustaka yang dipakai dalam pengembangan sert
 
 | Item / Berkas | Jenis & Ukuran | Sumber & Lisensi | Keterangan & Batasan |
 | :--- | :--- | :--- | :--- |
-| `data/menu_catalog.json` | Data Primer UMKM + Pengayaan Atribut (`43` produk, `6` kategori + `4` dokumen profil/aturan = `47` dokumen ChromaDB) | Daftar menu resmi, aturan PO, dan wawancara langsung pemilik **Toko Roti DimoDali (Ibu Prasti, Minggir, Sleman, DIY)** bersama tim Data Science. | Digunakan atas izin mitra UMKM untuk keperluan Capstone Asah 2026; tidak memuat data omzet riil atau data pribadi pelanggan (Zero PII). |
+| `data/menu_catalog.json` | Data Primer UMKM + Pengayaan Atribut (`43` produk, `7` label kategori termasuk Paket Snack Box, ditambah `4` dokumen profil/aturan sehingga ada `47` dokumen ChromaDB) | Daftar menu resmi, aturan PO, dan wawancara langsung pemilik **Toko Roti DimoDali (Ibu Prasti, Minggir, Sleman, DIY)** bersama tim Data Science. | Digunakan atas izin mitra UMKM untuk keperluan Capstone Asah 2026; tidak memuat data omzet riil atau data pribadi pelanggan (Zero PII). |
 | `data/intent_dataset.csv` | Dataset Sintetis Tim DS & AE (`450` baris seimbang: `90` pesan/kelas, `0` duplikat) | Disusun mandiri oleh tim Data Science Specialist & Next-Gen AI Engineer (`400` latih, `25` validasi, `25` uji). | Mengikuti pola chat pelanggan toko roti di WhatsApp; belum sepenuhnya mewakili seluruh variasi kalimat pelanggan nyata. |
 | `data/sentiment_dataset.csv` | Dataset Publik Teradaptasi + Sintetis (`700` ulasan seimbang: `350` positif / `350` negatif, `0` duplikat) | Mengadaptasi sebagian ulasan makanan/minuman dari **[PRDECT-ID: Indonesian Product Reviews Dataset](https://data.mendeley.com/datasets/574v66hf2v/1)** (Sutoyo et al., Mendeley Data, lisensi **CC BY 4.0**) ke konteks toko roti, ditambah data sintetis yang merujuk pola ulasan publik Google Maps. | Split terstratifikasi 80:20 (`560` dev, `140` hold-out test). Tidak menyalin identitas pengulas dan belum mewakili distribusi ulasan nyata Toko Roti DimoDali. |
 | Google Gemini API (`google-genai==1.5.0`) | API Model Generatif & Embedding | Google AI Studio (`gemini-3.5-flash-lite`, fallback `gemini-2.5-flash-lite`, `gemini-embedding-001`). | Menggunakan kuota *free tier* dengan pembatasan panggilan lewat pre-filter regex dan routing intent lokal. |
@@ -129,20 +129,30 @@ dimodali-ai-services/
 Komunikasi antara *backend* Express.js dan microservice FastAPI dilindungi menggunakan mekanisme *static shared secret key* melalui header kustom:
 
 * **Header Name:** `X-Internal-API-Key`
-* **Contoh Token Lokal (Dummy Dev):** `dmd_secret_ai_key_2026_xyz123`
+* **Contoh nilai lokal:** `<INTERNAL_API_KEY>`
 
-> **Catatan Keamanan:** Nilai `dmd_secret_ai_key_2026_xyz123` pada `.env.example` dan contoh dokumentasi lokal **hanya merupakan token *dummy* untuk pengembangan dan pengujian lokal**, bukan kredensial produksi. Pada lingkungan produksi (Render & Railway), autentikasi menggunakan *secret environment variable* privat (`INTERNAL_API_KEY` dan `AI_SERVICE_API_KEY`) yang disimpan terpisah dari repositori publik dan dapat dirotasi sewaktu-waktu tanpa mengubah kode sumber.
+> Samakan `INTERNAL_API_KEY` pada AI dengan `AI_SERVICE_API_KEY` pada backend untuk pengujian lokal. Simpan nilai sebenarnya di konfigurasi privat masing-masing layanan. Hindari mencantumkan kunci di tangkapan layar Swagger.
 
-Setiap *request* yang tidak menyertakan header atau menggunakan kunci yang keliru akan ditolak secara otomatis dengan status **`HTTP 401 Unauthorized`** berformat RFC 7807.
+Endpoint klasifikasi dan chat menolak kunci yang tidak sesuai dengan HTTP 401. Endpoint `GET /api/v1/health` dapat diperiksa tanpa kunci.
 
 ---
 
+## Artefak dan pelatihan
+
+Empat berkas yang diperlukan tersedia di [`app/models/`](app/models/). [Salinan ZIP untuk asesor](https://drive.google.com/file/d/1LzUSRybHt4GpS8TKX7jsjrlbwOgMfsR5/view?usp=drivesdk) menggunakan jalur dari akar monorepo. Verifikasi SHA-256 di [README utama](../README.md#artefak-model-ai) sebelum mengekstrak ZIP. Muat berkas pickle hanya dari sumber tepercaya dengan `scikit-learn==1.6.1`.
+
+| Fungsi | Notebook | Berkas |
+| --- | --- | --- |
+| Intent | [Pelatihan intent](scripts/train_intent_model.ipynb) | `tfidf_vectorizer.pkl`, `intent_classifier.pkl` |
+| Sentimen | [Pelatihan sentimen](scripts/train_sentiment_model.ipynb) | `sentiment_vectorizer.pkl`, `sentiment_classifier.pkl` |
+
+Untuk menjalankan API, gunakan artefak yang tersedia. Untuk mengulang pelatihan, gunakan salinan kerja terpisah. Setelah langkah 3, pasang JupyterLab dengan `python -m pip install jupyterlab`, jalankan `python -m jupyterlab` dari `ai/`, pilih kernel lingkungan tersebut dan jalankan sel notebook berurutan. Periksa jalur data dan keluaran sebelum mengekspor model.
+
 ## 🚀 Panduan Instalasi & Menjalankan Lokal
 
-1. **Clone repositori dan buat virtual environment:**
+1. **Masuk ke direktori AI dari akar monorepo dan buat lingkungan virtual.**
 ```bash
-git clone https://github.com/Gahyaka/dimodali-ai-services.git
-cd dimodali-ai-services
+cd ai
 python -m venv venv
 ```
 2. **Aktifkan virtual environment:**
@@ -156,20 +166,21 @@ source venv/bin/activate
 ```
 3. **Install dependensi yang diperlukan:**
 ```bash
-pip install -r requirements.txt
+python -m pip install -r requirements.txt
 ```
-4. **Konfigurasi Environment Variables:**
-Salin file `.env.example` menjadi `.env` lalu sesuaikan isinya:
+4. **Siapkan konfigurasi lokal.**
 ```powershell
-copy .env.example .env
+Copy-Item .env.example .env
 ```
-5. **Jalankan server pengembangan FastAPI:**
-```bash
-uvicorn app.main:app --host 0.0.0.0 --port 8000 --reload
+Di Bash, gunakan `cp .env.example .env`. Pertahankan `.env` jika sudah ada. Isi `GEMINI_API_KEY` dan `INTERNAL_API_KEY` untuk lingkungan lokal.
 
+5. **Jalankan server pengembangan FastAPI.**
+```bash
+python -m uvicorn app.main:app --host 127.0.0.1 --port 8000 --reload
 ```
 6. **Akses Dokumentasi Interaktif (Swagger UI):**
-Buka peramban dan kunjungi: [http://localhost:8000/docs](http://localhost:8000/docs)
+Buka [Swagger UI](http://localhost:8000/docs) lalu [status layanan](http://localhost:8000/api/v1/health). Pastikan `data.intent_model_ready`, `data.sentiment_model_ready` dan `data.rag_chroma_ready` bernilai `true`. Saat koleksi kosong, layanan mencoba mengindeks katalog. Periksa konfigurasi embedding dan log jika indeks belum siap. Status siap tidak mengukur akurasi jawaban.
+
 ---
 
 ## 🧪 Skenario Endpoint & Pengujian
@@ -253,5 +264,6 @@ Dievaluasi melalui `scripts/train_sentiment_model.ipynb` pada **700 baris** `dat
 
 - **Validasi Silang Penuh (`5-Fold CV` pada 700 data):** Rata-rata Macro-F1 **`0.8756`** (`0.8929`, `0.8857`, `0.8283`, `0.8857`, `0.8856`).
 - **Alasan Pemilihan & Ekspor:** Penambahan 4 fitur kamus domain bakery (`app/services/sentiment_features.py`: sinyal positif/negatif, polaritas akhir, dan skor pasca-kontras) menaikkan Macro-F1 sebesar **`+0.0839`** (dari `0.7909` menjadi `0.8748`) dibanding baseline. Model final dilatih ulang (*refit*) pada 700 data lalu diekspor ke `app/models/sentiment_vectorizer.pkl` dan `app/models/sentiment_classifier.pkl`.
+- **Batas interpretasi.** Set uji 140 ulasan dipakai dalam beberapa iterasi. Gunakan data baru yang belum tersentuh untuk menilai model akhir secara independen.
 - **Eksperimen Pembanding (`IndoBERT-Lite`):** Mengikuti masukan sesi mentoring Advisor, tim juga menguji *fine-tuning* model pralatih `IndoBERT-Lite` yang meraih **Macro-F1 `0.9285`** dan **Akurasi `0.9286`** pada `140` data *hold-out test*. Namun, ukuran artefak (`~45.25 MB`) dan kebutuhan RAM saat proses/inferensi (`~1.8 GB`) melampaui batas kapasitas **Render Free Tier (`512 MB` RAM)**. Oleh karena itu, layanan produksi tetap menggunakan **`LogisticRegression + FeatureUnion`** yang ringan dan stabil di *free-tier*, sementara `IndoBERT-Lite` (termasuk opsi **kuantisasi/kompresi model** untuk memperkecil memori) dicatat sebagai arah pengembangan apabila infrastruktur server ditingkatkan.
 - **Keterbatasan:** Sebagian besar data berstatus kurasi sintetis dan adaptasi ulasan produk makanan (`PRDECT-ID` + referensi pola Google Maps); kalimat dengan pujian implisit tanpa kata sifat eksplisit atau negasi ganda kompleks masih dapat menghasilkan prediksi konservatif. Selain itu, set *hold-out test* digunakan lintas beberapa iterasi pengembangan sehingga evaluasi independen pada ulasan nyata pelanggan DimoDali tetap diperlukan.

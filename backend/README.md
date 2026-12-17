@@ -14,7 +14,7 @@ Toko Roti DimoDali melayani penjualan roti harian (roti manis, bolen pisang, piz
 
 **Solusi yang dibangun dari sisi Full-Stack (`dimodali-web`):**
 1. **Zero-Friction Order-to-WhatsApp:** Pelanggan dapat menjelajahi katalog, meracik paket, memvalidasi aturan Pre-Order (PO), dan langsung mendapatkan tautan `wa.me` berisi rekap pesanan terformat tanpa wajib membuat akun.
-2. **Pencatatan Transaksi Terstruktur (Zero PII):** Setiap checkout WhatsApp mencatat item pesanan ke database PostgreSQL (Supabase) tanpa menyimpan data pribadi pelanggan, agar dapat dianalisis oleh tim Data Science.
+2. **Pencatatan checkout.** Tabel pesanan menyimpan rincian produk tanpa kolom khusus nama, nomor HP atau alamat pemesan. Catatan bebas, percakapan dan ulasan dapat memuat identitas. Gunakan data uji dan periksa isi sebelum berbagi atau mengekspor.
 3. **Arsitektur Decoupled & Tahan Gangguan (*Graceful Degradation*):** Seluruh komunikasi ke layanan AI (FastAPI) melewati backend Express.js terlebih dahulu sehingga kredensial internal aman dan web tetap berjalan normal jika layanan AI sedang mengalami *cold start* atau gangguan.
 
 ---
@@ -152,21 +152,20 @@ Database PostgreSQL (Supabase) memiliki 4 tabel utama:
 ## 8. Menjalankan Proyek Secara Lokal
 
 ### Prasyarat
-- **Node.js** (v18+ / LTS disarankan) dan `npm`
-- Database PostgreSQL / akun **Supabase**
+- **Node.js 22 mulai versi 22.12.0** dan `npm` untuk menjalankan backend dan frontend bersama
+- PostgreSQL lokal atau proyek Supabase khusus pengujian. Mulai setiap bagian dari akar monorepo di terminal terpisah. Salin templat hanya jika `.env` belum ada.
 
 ### A. Setup Backend (`backend/`)
 ```powershell
 cd backend
-npm install
-copy .env.example .env
+Copy-Item .env.example .env
 ```
-Sesuaikan nilai di `backend/.env` (lihat bagian Environment Variables di bawah), lalu sinkronkan Prisma:
+Isi `DATABASE_URL` dan `DIRECT_URL` dengan koneksi ke basis data uji kosong. Lengkapi konfigurasi lokal lainnya sebelum instalasi. `npm ci` menjalankan `prisma generate` secara otomatis.
 ```powershell
-npx prisma generate
+npm ci
 npx prisma db push
 ```
-*(Opsional)* Jika ingin mengisi contoh ulasan awal atau mengklasifikasikan ulang ulasan `null` ketika AI Service aktif:
+Langkah opsional berikut mengubah data ulasan. Gunakan hanya pada basis data uji yang disiapkan untuk tujuan ini.
 ```powershell
 node prisma/seedReviews.js
 node prisma/backfillSentiment.js
@@ -180,8 +179,9 @@ Server berjalan di `http://localhost:5000/api/v1` (atau sesuai `PORT`).
 ### B. Setup Frontend (`frontend/`)
 ```powershell
 cd frontend
-npm install
-copy .env.example .env
+npm ci
+Copy-Item .env.example .env
+# Isi konfigurasi lokal frontend sebelum menjalankan Vite.
 npm run dev
 ```
 Aplikasi web berjalan di `http://localhost:5173`.
@@ -319,7 +319,7 @@ npm run build
      ```
 2. **Backend (Railway):**
    - Pastikan Environment Variables di Railway sudah lengkap (`DATABASE_URL` dengan `?pgbouncer=true`, `DIRECT_URL`, `FRONTEND_URL=https://dimodali.vercel.app`, `AI_SERVICE_BASE_URL`, `AI_SERVICE_API_KEY`, `AI_SENTIMENT_TIMEOUT_MS=30000`, `ENABLE_AI_SENTIMENT=true`, `ENABLE_AI_KEEPALIVE=true`, `AUTH_SECRET`, dan kredensial `OWNER_*`).
-   - Deploy ulang via Railway CLI dari `backend/` (sudah dilindungi [backend/.railwayignore](backend/.railwayignore)):
+   - Deploy ulang via Railway CLI dari `backend/` (sudah dilindungi [backend/.railwayignore](./.railwayignore)):
      ```powershell
      cd backend
      railway link -p <PROJECT_ID>

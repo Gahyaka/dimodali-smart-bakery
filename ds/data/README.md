@@ -9,7 +9,7 @@ Repositori aset data, kamus menu, skrip *Exploratory Data Analysis* (EDA), dan d
 | `menu_catalog.json` | Kamus data katalog resmi berisi 43 produk Toko Roti DimoDali beserta harga, masa simpan, batas PO (`H-1`/`H-3`), varian, dan aturan paket Snack Box. | Basis katalog web (Full-Stack) & *knowledge base* RAG Chatbot (Gen AI). |
 | `intent_dataset.csv` | Dataset klasifikasi 5 kelas intent (`tanya_produk`, `rekomendasi_paket`, `aturan_pemesanan`, `keluhan`, `out_of_scope`) sebanyak 450 baris seimbang (`400 train`, `25 val`, `25 test`) yang disusun DS dan difinalisasi bersama tim Gen AI. | Data latih, validasi, dan uji model klasifikasi intent pada `dimodali-ai-services`. |
 | `dummy_transactions.csv` | Dataset transaksi simulasi (910 baris, Sep–Nov 2026) yang dikalibrasi dengan jam buka & pola belanja UMKM tanpa identitas pribadi pelanggan (*Zero PII*). | Seeder awal database Supabase & analisis EDA. |
-| `dummy_transactions_tambahan.csv` | Dataset transaksi simulasi lanjutan (2.793 baris, Des 2025–Agu 2026) untuk melengkapi rentang data 1 tahun penuh (total 3.703 baris simulasi). | Seeder database Supabase & analisis tren bulanan di dasbor Streamlit. |
+| `dummy_transactions_tambahan.csv` | Dataset transaksi simulasi lanjutan (2.793 baris, Des 2025–Agu 2026) untuk melengkapi rentang 362 hari (total 3.703 baris simulasi). | Seeder database Supabase & analisis tren bulanan di dasbor Streamlit. |
 | `eda_dimodali.ipynb` | Notebook EDA & *Data Wrangling* (*Assessing → Cleaning → Visualisasi*) yang menjawab 4 pertanyaan bisnis UMKM. | Dokumentasi & bukti analisis Data Science. |
 | `eda_dimodali.py` | Skrip Python versi ringkas untuk menjalankan ulang ringkasan wrangling & metrik EDA di terminal. | Eksekusi ulang metrik EDA secara lokal. |
 | `forecasting_dimodali.ipynb` | Notebook *Time-Series Forecasting* pesanan harian (`80:20` split kronologis, evaluasi *Feature Engineering*, perbandingan 3 model regresi + Naive Lag-7, proyeksi 7 hari ke depan, dan keterbatasan model). | Bukti Side Quest *Model Prediksi* & basis tab prediksi dasbor. |
@@ -46,10 +46,10 @@ Repositori aset data, kamus menu, skrip *Exploratory Data Analysis* (EDA), dan d
 
 ## 🔮 Ringkasan Model Prediksi Pesanan Harian (`forecasting_dimodali.ipynb`)
 
-- **Tugas & Pembagian Data:** *Time-series forecasting* jumlah pesanan harian pada `362` hari simulasi (`355` hari siap fitur setelah `lag_7`), dibagi kronologis `80:20` tanpa kebocoran data (`284` hari latih `2025-12-08` s.d. `2026-09-17`, `71` hari uji `2026-09-18` s.d. `2026-11-27`).
-- **Dampak Feature Engineering (`Baseline Kalender` → `Temporal + Lag + Rolling`):** Penambahan `day_of_week`, `is_weekend`, `sin/cos_dow`, `is_payday`, `lag_1`, `lag_7`, `rolling_mean_7`, dan `rolling_std_7` menurunkan RMSE test seluruh model secara konsisten (**Ridge:** `1,8230 → 1,4396` / `-21,0%`; **Random Forest:** `2,0256 → 1,4456` / `-28,6%`; **Gradient Boosting:** `2,3620 → 1,5390` / `-34,8%`).
-- **Model Terbaik:** **Ridge Regression** (`MAE = 1,2729`, `RMSE = 1,4396`, `MAPE = 12,83%`, `R² = 0,3762`) mengungguli `Random Forest` (`RMSE = 1,4456`), `Gradient Boosting` (`RMSE = 1,5390`), dan `Naive Lag-7` (`RMSE = 1,7361`).
-- **Integrasi & Keterbatasan:** Hasil prediksi terintegrasi pada tab `🔮 Prediksi Pesanan (ML)` di dasbor Streamlit yang ter-embed di portal owner web (`/dashboardanalitik`). Berbasis data simulasi dan belum memasukkan faktor libur nasional atau promo mendadak.
+- **Tugas & Pembagian Data:** *Time-series forecasting* jumlah pesanan harian pada `362` hari simulasi (`355` hari siap fitur setelah `lag_7`), dibagi kronologis `80:20` (`284` hari latih `2025-12-08` s.d. `2026-09-17`, `71` hari uji `2026-09-18` s.d. `2026-11-27`).
+- **Fitur historis.** Model menggunakan lag satu dan tujuh hari serta rata-rata dan simpangan baku dari tujuh hari sebelumnya. RMSE Ridge turun dari `1.8230` untuk fitur kalender menjadi `1.4396` setelah penambahan fitur historis. RMSE Random Forest turun dari `2.0256` menjadi `1.4456` dan Gradient Boosting dari `2.3620` menjadi `1.5390`.
+- **Hasil CSV.** Ridge Regression mencatat MAE `1.2729`, RMSE `1.4396`, MAPE `12.8306%` dan R² `0.3762`. RMSE Naive Lag-7 adalah `1.7361`.
+- **Batas evaluasi.** Perbandingan dan pemilihan model memakai 71 hari yang sama. Hasil satu langkah memakai riwayat aktual hingga hari sebelumnya. Proyeksi 3, 7 dan 14 hari di tab Prediksi Pesanan perlu evaluasi per horizon pada periode baru. Data simulasi belum mencakup hari libur nasional atau promo mendadak.
 
 ---
 

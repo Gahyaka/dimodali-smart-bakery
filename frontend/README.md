@@ -8,17 +8,20 @@ Dokumentasi arsitektur, alur bisnis, integrasi lintas tim, dan panduan lengkap m
 
 - **Beranda (`/`) & Testimoni Sentimen (`/#testimoni`)**: Produk unggulan, informasi operasional WIB, serta ulasan pelanggan terhubung analisis sentimen AI.
 - **Katalog Produk (`/menu`)**: Pencarian dan filter 43 produk resmi beserta informasi masa simpan dan aturan Pre-Order.
-- **Simulator Snack Box & Box Hantaran (`/snack-box`)**: Mode *Custom Snack Box* (min. 20 box, + dus Rp1.000/box, PO H-3), *Paket Standar Rp10.000* (Pilihan A/B/C), dan *Box Hantaran Roti Manis* (mulai 1 box, maks. 10 pcs/box, PO H-1).
+- **Simulator Snack Box & Box Hantaran (`/snack-box`)**: Mode *Custom Snack Box* (min. 20 box, + dus Rp1.000/box, PO H-3), *Paket Standar Rp10.000* (Pilihan A/B/C, min. 20 box, PO H-3), dan *Box Hantaran Roti Manis* (mulai 1 box, maks. 10 pcs/box, PO H-1).
 - **Rincian Pesanan (`/rincian-pesanan`)**: Validasi tanggal WIB, kalkulasi DP 50% (≥ Rp1.000.000), dan generator pesan & tautan *Order-to-WhatsApp*.
 - **Asisten Virtual AI (`/chat-ai` & Floating Bubble)**: Konsultasi katalog dan paket dengan *graceful fallback* ke WhatsApp Admin.
 - **Portal Analitik Owner (`/dashboardanalitik`)**: Gerbang login khusus pemilik toko yang menyematkan dasbor analitik Streamlit.
 
 ## Menjalankan Secara Lokal
 
+Gunakan Node.js 22 mulai versi 22.12.0 dan `npm`. Jalankan dari akar monorepo di PowerShell. Jika `.env` sudah ada, pertahankan isinya. Di Bash, gunakan `cp .env.example .env`.
+
 ```powershell
 cd frontend
 npm ci
-copy .env.example .env
+Copy-Item .env.example .env
+# Isi VITE_API_BASE_URL=http://localhost:5000/api/v1 dan konfigurasi lokal lainnya.
 npm run dev
 ```
 

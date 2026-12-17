@@ -27,6 +27,8 @@ Dasbor mendukung dua sumber data dari sidebar:
 
 > **Transparansi Data Demo:** Dasbor menampilkan label **`Mode: Data Demo & Uji Coba`** karena mencakup data simulasi terkalibrasi *Zero-PII* serta pesanan uji coba web (nilai checkout tercatat sebelum konfirmasi pembayaran).
 
+Dua CSV berisi simulasi. Data web dapat memuat catatan bebas pada `orders.notes`. Gunakan contoh tanpa identitas pribadi. Periksa kolom yang ikut diekspor sebelum membagikan CSV. Akses ke URL Streamlit langsung perlu dikelola terpisah dari login portal web. [Lihat hasil pemeriksaan per tanggal](../../docs/PENGUJIAN.md).
+
 ---
 
 ## 🚀 Cara Menjalankan Secara Lokal
@@ -36,7 +38,7 @@ Dari direktori `ds/dashboard/`:
 ```bash
 python -m pip install -r requirements.txt
 # Opsional untuk koneksi Supabase lokal (atau langsung pakai opsi Unggah File CSV):
-copy .streamlit\secrets.toml.example .streamlit\secrets.toml   # Isi URL read-only Supabase
+# cp .streamlit/secrets.toml.example .streamlit/secrets.toml   # Isi hanya jika memakai Supabase
 python -m streamlit run app.py
 ```
 

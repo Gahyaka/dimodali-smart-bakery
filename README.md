@@ -27,7 +27,7 @@ Toko Roti DimoDali melayani penjualan roti harian (roti manis, bolen pisang, piz
 
 **Solusi & Batasan Cakupan:**
 - **Zero-Friction Order-to-WhatsApp:** Pelanggan menelusuri menu, menyimulasikan paket *snack box*, berkonsultasi dengan asisten AI, lalu mengirim rincian pesanan rapi ke WhatsApp admin tanpa wajib membuat akun.
-- **Pencatatan Terstruktur Zero PII:** Transaksi checkout dicatat ke PostgreSQL Supabase tanpa nama, nomor HP, atau alamat pelanggan untuk mendukung dasbor analitik pemilik.
+- **Pencatatan checkout.** Tabel pesanan tidak memerlukan kolom nama, nomor HP atau alamat pembeli. Gunakan data simulasi saat menguji. Hindari identitas pribadi pada kolom catatan, percakapan dan ulasan.
 - **Yang Tidak Dikerjakan:** Sistem sengaja tidak menggantikan kasir fisik Goe POS maupun konfirmasi pembayaran akhir via WhatsApp (tanpa *payment gateway*, pelacakan kurir otomatis, integrasi stok bahan baku *real-time*, maupun WhatsApp Cloud API berbayar).
 
 ### Anggota Tim Capstone (`A26-CS039`)
@@ -54,7 +54,7 @@ flowchart TB
     subgraph WebLayer["Full-Stack Web (frontend/ & backend/)"]
         FE["Frontend React 19 + Vite 8\n+ Tailwind CSS v4 (Vercel)"]
         BE["Backend Express 5 + Zod 4\n+ Prisma ORM 6 (Railway)"]
-        DB[("PostgreSQL Supabase\norders, order_items,\nchat_logs, store_reviews\n(Zero PII)")]
+        DB[("PostgreSQL Supabase\norders, order_items,\nchat_logs, store_reviews")]
         FE -- "Axios REST (/api/v1)" --> BE
         BE <--> DB
     end
@@ -146,12 +146,15 @@ dimodali-smart-bakery/
 
 | Aspek | Snack Box (Ukuran Kecil) | Roti Besar / Box Hantaran |
 | :--- | :--- | :--- |
-| **Isi & Kemasan** | Aneka snack ukuran kecil + Dus Kemasan (`Rp1.000/box`) | Roti/kue besar atau box roti manis (**maks. 10 pcs/box**, tanpa biaya dus) |
+| **Isi & Kemasan** | Custom memakai harga isian ditambah dus Rp1.000 per box. Paket standar sudah termasuk kemasan. | Box Hantaran berisi maksimal 10 roti manis per box tanpa biaya dus tambahan. |
 | **Minimal Order** | **20 box** | **Tanpa minimal order** (mulai 1 item/box) |
 | **Batas Waktu PO** | Minimal **H-3** sebelum pengambilan | Minimal **H-1** sebelum pengambilan |
 | **Skema Harga & DP** | Paket Standar `Rp10.000/box` (A, B, C) atau Custom sesuai budget; **DP 50%** jika total `>= Rp1.000.000` | Mengikuti harga katalog produk; **DP 50%** jika total `>= Rp1.000.000` |
 
-#### Skema Database (`backend/prisma/schema.prisma` — Zero PII)
+#### Skema basis data (`backend/prisma/schema.prisma`)
+
+Dua CSV transaksi hanya memuat data simulasi. Di aplikasi, `notes`, `user_message`, `customer_name` dan `review_text` dapat memuat identitas yang diketik pengguna. Periksa isi sebelum membagikan tangkapan layar atau ekspor. Login portal web tidak mengatur akses ke URL Streamlit yang dibuka langsung.
+
 1. **`orders`:** Header transaksi checkout (`order_code`, `order_type` [`SINGLE` \| `SNACKBOX` \| `MIXED`], `total_amount`, `dp_amount`, `pickup_date`, `notes`, `created_at`).
 2. **`order_items`:** Detail item pesanan (`order_id`, `item_group_id` seperti `SB-1` / `HB-1`, `product_id`, `product_name`, `category`, `is_snackbox_item`, `box_count`, `quantity`, `unit_price`, `subtotal`, termasuk item kemasan `DUS-BOX` Rp1.000/box).
 3. **`chat_logs`:** Riwayat percakapan chatbot (`session_id`, `user_message`, `bot_reply`, `detected_intent`, `confidence`, `is_fallback`, `created_at`).
@@ -185,7 +188,7 @@ Dokumentasi teknis lengkap tersedia pada [`ai/README.md`](ai/README.md). Microse
 | `/api/v1/chat` | `POST` | `X-Internal-API-Key` | Alur penuh pre-filter, intent routing, RAG ChromaDB + Gemini, FAQ statis, dan `wa_redirect`. |
 | `/api/v1/sentiment/classify` | `POST` | `X-Internal-API-Key` | Prediksi sentimen ulasan (`positif` / `negatif`); fallback aman `HTTP 503` jika artefak `.pkl` tidak tersedia. |
 
-> **Catatan Keamanan API Key:** Nilai contoh `dmd_secret_ai_key_2026_xyz123` pada berkas `.env.example` hanya merupakan **token *dummy* untuk pengembangan lokal**, bukan kredensial produksi. Lingkungan produksi Render dan Railway memakai *secret environment variable* terpisah yang dikelola secara privat.
+> Untuk pengembangan lokal, samakan `INTERNAL_API_KEY` di AI dan `AI_SERVICE_API_KEY` di backend. Simpan nilai lokal di `.env` masing-masing layanan. Jangan menyalin kunci produksi ke contoh konfigurasi, log atau dokumentasi.
 
 ---
 
@@ -200,11 +203,11 @@ Dokumentasi teknis lengkap tersedia pada [`ai/README.md`](ai/README.md). Microse
   3. **AOV & Kewajiban DP 50%:** Pesanan `online` memiliki AOV lebih tinggi (`Rp330.461`) dibanding `offline` (`Rp36.912`) karena dominasi pesanan *Snack Box*, dengan `23` transaksi bernilai `>= Rp1.000.000`.
   4. **Acuan Kombinasi Paket:** Tiga paket standar Rp10.000 (A, B, C) dan sistem *Custom Snack Box* menjadi acuan panduan paket pada dasbor Streamlit.
 - **Model Forecasting Pesanan Harian (`forecasting_dimodali.ipynb`):**
-  - Menggunakan *temporal split* `80:20` tanpa kebocoran data pada seri kontinyu `362` hari (`284` hari latih `2025-12-08`–`2026-09-17`, `71` hari uji `2026-09-18`–`2026-11-27` setelah 7 hari awal `lag_7`).
-  - Membandingkan `Naive Lag-7` dan 3 model regresi sebelum vs sesudah *Feature Engineering* (`day_of_week`, `is_weekend`, `sin/cos_dow`, `is_payday`, `lag_1`, `lag_7`, `rolling_mean_7`, `rolling_std_7`), dengan penurunan RMSE test **Ridge `-21,0%`**, **Random Forest `-28,6%`**, dan **Gradient Boosting `-34,8%`**. Model terpilih **Ridge Regression** mencatat `MAE = 1,2729`, `RMSE = 1,4396`, `MAPE = 12,83%`, `R² = 0,3762` pada CSV uji (`MAE = 1,29`, `RMSE = 1,45`, `R² = 0,375` pada data Supabase).
+  - Dua CSV mencakup 362 hari. Setelah tujuh hari awal untuk menghitung fitur historis, 284 hari digunakan untuk melatih model (8 Desember 2025–17 September 2026) dan 71 hari untuk mengevaluasi model (18 September–27 November 2026).
+  - **Ridge Regression** menghasilkan MAE `1.2729`, RMSE `1.4396`, MAPE `12.8306%` dan R² `0.3762` pada CSV. RMSE pembanding Naive Lag-7 adalah `1.7361`. Tim memilih dan melaporkan model pada 71 hari yang sama. Hasil ini bersifat eksploratif untuk prediksi satu hari dengan riwayat aktual. Akurasi proyeksi 3, 7 dan 14 hari perlu diuji terpisah.
 - **Dasbor Analitik Pemilik (`ds/dashboard/` — Streamlit):**
   - Menyajikan **6 tab analitik** (termasuk tab **`🔮 Prediksi Pesanan (ML)`** untuk horison `3 / 7 / 14 hari`) lengkap dengan 4 kartu KPI, filter rentang tanggal, kategori, dan jenis keranjang (`order_type`), label transparan *"Mode: Data Demo & Uji Coba"*, ekspor CSV, serta pilihan dua sumber data (**Database Live Supabase** melalui akun *read-only* `ds_reader` dan **Unggah File CSV**).
-  - Verifikasi langsung pada 14–15 Desember menunjukkan KPI dasbor cocok **100%** dengan query SQL Supabase (`3.716` pesanan, nilai checkout `Rp290.229.500`; filter `SNACKBOX`: `339` pesanan, `Rp153.150.000`).
+  - Pada 14 Desember 2026, tim mencocokkan jumlah pesanan dan nilai checkout di dasbor dengan SQL Supabase. Hasilnya 3.716 pesanan senilai Rp290.229.500, termasuk 339 pesanan `SNACKBOX` senilai Rp153.150.000. [Catatan per tanggal](docs/PENGUJIAN.md) membedakan data demo ini dari 3.703 transaksi CSV. Pembayaran dikonfirmasi terpisah melalui WhatsApp.
 
 ---
 
@@ -222,11 +225,11 @@ Dokumentasi teknis lengkap tersedia pada [`ai/README.md`](ai/README.md). Microse
 
 ## 6. Evaluasi Model, Pengujian Sistem & Keterbatasan
 
-Bagian ini merangkum kinerja **dua model klasifikasi teks** (`ai/scripts/`) serta hasil pengujian fungsional lintas komponen. Seluruh skor metrik model dilaporkan secara seragam dalam **format desimal 4 angka**.
+Dua notebook di [`ai/scripts/`](ai/scripts/) memuat eksperimen klasifikasi. [Catatan pengujian](docs/PENGUJIAN.md) memisahkan hasil komponen, laporan tim dan pemeriksaan pada situs demo.
 
 ### 6.1 Model 1 — Klasifikasi 5 Intent (`Calibrated LinearSVC + FeatureUnion`)
 
-Dibandingkan 6 konfigurasi (`MNB`, `LogReg`, `SVC` masing-masing baseline dan *tuned* `FeatureUnion` TF-IDF Word + Char; tabel lengkap 6 model di [`ai/README.md`](ai/README.md)). Model terpilih **`SVC + FeatureUnion (Tuned)`** mencapai **5-Fold CV F1 `0.8475`**, **Test Accuracy `0.9200`**, **Test Macro-F1 `0.9192`** (`n=25`), **10/10** benar pada uji chat pendek/slang WA, dan pada **10 pertanyaan Out-of-Scope (OOD)** mencatat **`7` langsung `out_of_scope` (`>= 0.60`) + `3` tertahan `fallback` (`< 0.60`) = `0/10` salah lolos**.
+Dibandingkan 6 konfigurasi (`MNB`, `LogReg`, `SVC` masing-masing baseline dan *tuned* `FeatureUnion` TF-IDF Word + Char; tabel lengkap 6 model di [`ai/README.md`](ai/README.md)). Model terpilih **`SVC + FeatureUnion (Tuned)`** mencapai **5-Fold CV F1 `0.8475`**, **Validation Macro-F1 `0.8792`** (`n=25`), **Test Accuracy `0.9200`**, **Test Macro-F1 `0.9192`** (`n=25`), **10/10** benar pada uji chat pendek/slang WA, dan pada **10 pertanyaan Out-of-Scope (OOD)** mencatat **`7` langsung `out_of_scope` (`>= 0.60`) + `3` tertahan `fallback` (`< 0.60`) = `0/10` salah lolos**.
 
 | Confusion Matrix Data Uji Intent (`n=25`) | `aturan_pemesanan` | `keluhan` | `out_of_scope` | `rekomendasi_paket` | `tanya_produk` |
 | :--- | :---: | :---: | :---: | :---: | :---: |
@@ -253,15 +256,15 @@ Dievaluasi pada 700 ulasan seimbang (`560` dev / `140` hold-out test):
 | **Asli `negatif` (`70`)** | **62** | 8 | `0.8857` |
 | **Asli `positif` (`70`)** | 17 | **53** | `0.7571` |
 
-- **Validasi Silang Penuh (`5-Fold CV` 700 data):** Rata-rata Macro-F1 **`0.8756`** (`+0.0839` naik dibanding baseline pada `X_dev`). Pola kesalahan menunjukkan model lebih konservatif pada pujian implisit tanpa kata sifat eksplisit (`17` positif terprediksi negatif vs `8` negatif terprediksi positif).
-- **Alasan Pemilihan vs `IndoBERT-Lite`:** Meskipun *fine-tuning* `IndoBERT-Lite` mencapai Macro-F1 `0.9285` (Acc `0.9286`), ukuran artefak (`~45.25 MB`) dan kebutuhan RAM proses (`~1.8 GB`) melampaui batas **Render Free Tier (`512 MB` RAM)**. Produksi memakai `LogisticRegression + FeatureUnion` yang ringan dan stabil, sementara `IndoBERT-Lite` (termasuk opsi **kuantisasi/kompresi model**) dicatat sebagai arah pengembangan lanjutan.
+- **Validasi silang.** Pada 560 ulasan pengembangan, macro-F1 naik dari `0.7909` menjadi `0.8748` (selisih `0.0839`). Validasi silang terpisah pada 700 ulasan menghasilkan `0.8756`. Pada 140 ulasan uji, model salah mengelompokkan 17 ulasan positif dan 8 ulasan negatif. Tim memakai kembali set uji saat bereksperimen, lalu melatih artefak akhir pada 700 ulasan.
+- **Pilihan model.** Tim memakai Logistic Regression karena kebutuhan RAM eksperimen IndoBERT-Lite sekitar 1,8 GB, melebihi alokasi layanan 512 MB. Artefak IndoBERT-Lite berukuran sekitar 45,25 MB. Skor eksperimen (macro-F1 `0.9285`, akurasi `0.9286`) perlu dibandingkan ulang pada pembagian data dan prosedur yang sama.
 
 ### 6.3 Ringkasan Pengujian Fungsional & Keterbatasan Sistem
 
-- **Hasil Pengujian Terverifikasi ([`docs/PENGUJIAN.md`](docs/PENGUJIAN.md)):** `49/50` skenario komponen FastAPI lulus (termasuk `18/18` validasi input HTTP 422/401/200), `4/4` skenario Simulator 3 Mode Snack Box & validasi PO/budget lulus, `2/2` skenario Checkout Order-to-WhatsApp (`MIXED` DP 50% & `SINGLE` H+1) lulus, *graceful degradation* saat layanan AI mati lulus di `/chat-ai` & `/#testimoni`, responsivitas `390×844` & `1280×800` pada 5 halaman lulus (`0` overflow), login-logout portal pemilik `/dashboardanalitik` lulus, dan KPI dasbor Streamlit cocok **100%** dengan query SQL Supabase (`3.716` pesanan).
+- **Cakupan bukti.** Uji lokal FastAPI pada 10 Desember meluluskan 49 dari 50 skenario. Tim web mencatat empat uji simulator, dua checkout, penanganan gangguan AI, tampilan layar kecil dan besar, serta login dan logout pemilik. [Log pengujian](docs/PENGUJIAN.md) mencantumkan sumber, tanggal dan langkah yang masih perlu diulang pada satu versi gabungan.
 - **Keterbatasan Sistem:**
   1. Pelatihan model AI dan analitik dasbor didominasi data sintetis/simulasi sehingga penghematan waktu layanan dan dampak bisnis nyata baru dapat diukur setelah sesi demonstrasi serta pemakaian bersama Ibu Prasti.
-  2. Filter `doc_type == "product"` sudah diterapkan pada `ai/app/services/rag_service.py` sehingga dokumen `INFO-STORE` dan `RULE-*` tidak lagi memancarkan kartu sumber `Rp0` dari microservice AI (efek pada layanan produksi berlaku penuh setelah redeploy Render dan sinkronisasi fungsi `enrichSources()` di backend web).
+  2. [Layanan AI](ai/app/services/rag_service.py) menyaring dokumen produk. Fungsi `enrichSources()` di [backend](backend/src/routes/chat.js) memeriksa produk dan harga positif. Tim melaporkan kartu aturan Rp0 tidak muncul pada uji API. Gunakan simulator web untuk menghitung harga paket. Akurasi seluruh jawaban RAG belum diukur.
   3. Instance *free tier* Render mengalami *cold start* setelah 15 menit tidak aktif (dimitigasi *timeout* Axios 30 detik, *keep-alive ping* `/api/v1/health`, dan *graceful degradation* ke tombol WhatsApp).
 
 ---
@@ -269,27 +272,43 @@ Dievaluasi pada 700 ulasan seimbang (`560` dev / `140` hold-out test):
 ## 7. Panduan Instalasi & Menjalankan Lokal
 
 ### Prasyarat
-- **Node.js v18+ / LTS** dan `npm` (untuk `frontend/` & `backend/`)
+- **Node.js 22 mulai versi 22.12.0** dan `npm` untuk frontend dan backend.
 - **Python 3.11** (untuk `ai/` & `ds/`)
-- Akun **Supabase PostgreSQL** dan **Google Gemini API Key**
+- PostgreSQL untuk pengujian backend dan kunci Gemini untuk fitur generatif serta indeks katalog. Dasbor dapat dibuka dengan CSV tanpa koneksi Supabase.
+
+Buka terminal terpisah dari akar repositori untuk setiap bagian A–D. Perintah di bawah memakai Bash. Di PowerShell, gunakan `Copy-Item .env.example .env` dan `.\.venv\Scripts\Activate.ps1`. Salin templat hanya jika `.env` belum ada. Isi konfigurasi lokal sebelum melanjutkan.
+
+### Artefak model AI
+
+[Unduh ZIP empat artefak model melalui Google Drive](https://drive.google.com/file/d/1LzUSRybHt4GpS8TKX7jsjrlbwOgMfsR5/view?usp=drivesdk) dengan akun asesor yang diberi akses. Berkas yang sama sudah tersedia di [`ai/app/models/`](ai/app/models/). Jika perlu memulihkannya, periksa SHA-256 ZIP dan ekstrak dari akar repositori agar jalurnya tetap sama. Gunakan hanya artefak tepercaya.
+
+```text
+af438c1040ec87a9125edde97a8c00f4f7bae49eb4c618dddd4a3f2066193d73
+```
+
+Untuk nama berkas, notebook pelatihan dan pengecekan kesiapan model, lihat [README AI](ai/README.md#artefak-dan-pelatihan).
 
 ### A. Microservice AI (`ai/`) — Port `8000`
 ```bash
 cd ai
 python -m venv .venv
-# Windows PowerShell: .\.venv\Scripts\Activate.ps1  |  macOS/Linux: source .venv/bin/activate
+source .venv/bin/activate
 python -m pip install -r requirements.txt
-copy .env.example .env    # Isi GEMINI_API_KEY dan sinkronkan INTERNAL_API_KEY
-python -m uvicorn app.main:app --host 0.0.0.0 --port 8000 --reload
-# Swagger UI: http://localhost:8000/docs
+cp .env.example .env    # Isi GEMINI_API_KEY dan INTERNAL_API_KEY lokal
+python -m uvicorn app.main:app --host 127.0.0.1 --port 8000 --reload
+# http://localhost:8000/docs dan http://localhost:8000/api/v1/health
 ```
 
 ### B. Backend Express (`backend/`) — Port `5000`
+
+Gunakan basis data uji kosong. Pastikan `DATABASE_URL` dan `DIRECT_URL` mengarah ke basis data tersebut sebelum menjalankan `prisma db push`. `npm ci` menjalankan `prisma generate` melalui `postinstall`.
+
 ```bash
 cd backend
+cp .env.example .env
+# Isi DATABASE_URL, DIRECT_URL, AI_SERVICE_API_KEY, AUTH_SECRET dan OWNER_*
+# Gunakan AI_SERVICE_BASE_URL=http://localhost:8000/api/v1
 npm ci
-copy .env.example .env    # Isi DATABASE_URL (?pgbouncer=true), DIRECT_URL, AI_SERVICE_BASE_URL, AI_SERVICE_API_KEY, AUTH_SECRET, OWNER_*
-npx prisma generate
 npx prisma db push
 npm run dev
 # Health Check: http://localhost:5000/api/v1/health
@@ -299,7 +318,7 @@ npm run dev
 ```bash
 cd frontend
 npm ci
-copy .env.example .env    # Isi VITE_API_BASE_URL, VITE_UMKM_WA_NUMBER, VITE_STREAMLIT_URL
+cp .env.example .env    # Isi VITE_API_BASE_URL=http://localhost:5000/api/v1, VITE_UMKM_WA_NUMBER dan VITE_STREAMLIT_URL
 npm run dev
 # Build & lint: npm run lint && npm run build
 ```
@@ -308,18 +327,20 @@ npm run dev
 ```bash
 # Menjalankan ulang ringkasan EDA & evaluasi model forecasting lokal
 cd ds/data
+python -m venv .venv
+source .venv/bin/activate
 python -m pip install -r requirements.txt
 python eda_dimodali.py
 python forecasting_dimodali.py
 
-# Menjalankan dasbor analitik Streamlit (pilih Unggah File CSV atau salin secrets.toml.example)
+# Dasbor dapat dijalankan dengan unggahan CSV dalam terminal yang sama
 cd ../dashboard
 python -m pip install -r requirements.txt
-# Untuk mode Database Live Supabase (read-only), siapkan .streamlit/secrets.toml:
-#   [connections.supabase]
-#   url = "postgresql://..."
-# atau set environment variable SUPABASE_DB_URL sebelum menjalankan Streamlit.
-# (Mode "Unggah File CSV" tetap dapat dijalankan secara lokal tanpa kredensial Supabase.)
+# Untuk mode baca Supabase, isi .streamlit/secrets.toml dari templat lokal.
+# Gunakan akun baca khusus pengujian.
+# Alternatif konfigurasi melalui variabel lingkungan SUPABASE_DB_URL.
+# Lewati konfigurasi Supabase jika memakai CSV.
+# Pilih Unggah File CSV dan gunakan berkas dummy_transactions dari ds/data.
 python -m streamlit run app.py
 ```
 
