@@ -13,6 +13,18 @@
 | Web pelanggan dan portal | Buka enam rute pada lebar 390 piksel. | Tidak teramati luapan horizontal. Portal menampilkan formulir login. Tidak ada login, pesanan, ulasan atau pesan WhatsApp baru pada pemeriksaan ini. |
 | [Kesehatan backend](https://dimodali-production.up.railway.app/api/v1/health) dan [Swagger AI](https://dimodali-ai-services.onrender.com/docs) | Periksa respons halaman. | Keduanya merespons HTTP 200. Status dokumentasi tidak membuktikan kemampuan inferensi. |
 
+## Pengujian otomatis katalog
+
+Jalankan `npm --prefix backend test` dari akar monorepo. Pada 17 Desember 2026, kelima [uji katalog](../backend/test/catalog.test.js) lulus secara lokal dengan Node.js 20.17.0. Skrip ini hanya menggunakan modul bawaan Node.js. Untuk menjalankan keseluruhan web, ikuti versi Node.js dalam [panduan instalasi](../README.md).
+
+1. Periksa jumlah ID unik dan harga satuan untuk 43 produk.
+2. Cocokkan katalog dan aturan pemesanan di backend, AI dan DS.
+3. Periksa harga Rp10.000, minimal 20 kotak dan waktu persiapan tiga hari untuk paket A, B dan C.
+4. Cocokkan batas jumlah, biaya dus dan waktu persiapan rekomendasi dengan aturan snack box.
+5. Cocokkan ID isian setiap rekomendasi, lalu hitung ulang total dan pastikan biaya dus ditambahkan sekali jika disertakan.
+
+Pengujian ini tidak mengirim permintaan ke API, database, WhatsApp atau layanan AI.
+
 ## Pengujian yang dilaporkan tim
 
 Rujukan untuk asesor tersedia di Bagian 5 Project Brief, termasuk Dokumen Testing FS dan bukti dasbor. Tanggal berikut menunjukkan kapan data diperiksa atau dilaporkan.
@@ -38,7 +50,7 @@ Hasil ini tetap mengacu pada versi dan tanggal masing-masing pengujian.
 
 ## Verifikasi yang perlu diulang pada satu versi gabungan
 
-Catat commit tiap layanan, tanggal, data uji, hasil aktual dan tautan bukti pada setiap baris. Gunakan akun dan nomor uji. Hindari menyertakan identitas pribadi dalam bukti. Perintah `npm test` di backend masih berupa skrip bawaan sehingga belum menjalankan skenario di bawah.
+Catat commit tiap layanan, tanggal, data uji, hasil aktual dan tautan bukti pada setiap baris. Gunakan akun dan nomor uji. Hindari menyertakan identitas pribadi dalam bukti.
 
 | Pemilik | Tindakan | Hasil yang diharapkan | Hasil dan bukti |
 | --- | --- | --- | --- |

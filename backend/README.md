@@ -155,6 +155,10 @@ Database PostgreSQL (Supabase) memiliki 4 tabel utama:
 - **Node.js 22 mulai versi 22.12.0** dan `npm` untuk menjalankan backend dan frontend bersama
 - PostgreSQL lokal atau proyek Supabase khusus pengujian. Mulai setiap bagian dari akar monorepo di terminal terpisah. Salin templat hanya jika `.env` belum ada.
 
+### Uji katalog lokal
+
+Dari akar monorepo, jalankan `npm --prefix backend test`. [Lima pengujian](test/catalog.test.js) memakai modul bawaan Node.js dan membaca katalog di backend, AI serta DS. Gunakan salinan monorepo lengkap. Pengujian ini dapat berjalan sebelum instalasi dependensi, tanpa `.env`, panggilan jaringan atau akses database. Cakupannya terbatas pada katalog, aturan paket dan rekomendasi. Lihat [pengujian alur aplikasi](../docs/PENGUJIAN.md) untuk pemeriksaan checkout dan antarmuka.
+
 ### A. Setup Backend (`backend/`)
 ```powershell
 cd backend
