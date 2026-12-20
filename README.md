@@ -272,11 +272,11 @@ Dievaluasi pada 700 ulasan seimbang (`560` dev / `140` hold-out test):
 ## 7. Panduan Instalasi & Menjalankan Lokal
 
 ### Prasyarat
-- **Node.js 22 mulai versi 22.12.0** dan `npm` untuk frontend dan backend.
-- **Python 3.11** (untuk `ai/` & `ds/`)
+- **Node.js `>= 20.19.0` atau `>= 22.12.0`** (disarankan **Node.js 22 LTS**; ESLint membutuhkan `>= 20.19.0` atau `>= 22.13.0` agar bebas peringatan *engine*) dan `npm` untuk frontend serta backend. Uji katalog backend (`backend/test/catalog.test.js`) dapat berjalan pada Node.js `>= 20.17.0`.
+- **Python 3.11** (khususnya `3.11.8` sesuai `ai/.python-version`) untuk `ai/` dan `ds/`.
 - PostgreSQL untuk pengujian backend dan kunci Gemini untuk fitur generatif serta indeks katalog. Dasbor dapat dibuka dengan CSV tanpa koneksi Supabase.
 
-Buka terminal terpisah dari akar repositori untuk setiap bagian A–D. Perintah di bawah memakai Bash. Di PowerShell, gunakan `Copy-Item .env.example .env` dan `.\.venv\Scripts\Activate.ps1`. Salin templat hanya jika `.env` belum ada. Isi konfigurasi lokal sebelum melanjutkan.
+Buka terminal terpisah dari akar repositori untuk setiap bagian A–D. Perintah di bawah memakai Bash. Di PowerShell, gunakan `Copy-Item .env.example .env`, aktifkan lingkungan virtual dengan `.\.venv\Scripts\Activate.ps1`, dan set variabel lingkungan dengan `$env:NAMA_VAR="nilai"`. Salin templat hanya jika `.env` belum ada, lalu isi konfigurasi lokal sebelum melanjutkan.
 
 ### Artefak model AI
 
@@ -336,13 +336,20 @@ python forecasting_dimodali.py
 # Dasbor dapat dijalankan dengan unggahan CSV dalam terminal yang sama
 cd ../dashboard
 python -m pip install -r requirements.txt
-# Untuk mode baca Supabase, isi .streamlit/secrets.toml dari templat lokal.
-# Gunakan akun baca khusus pengujian.
-# Alternatif konfigurasi melalui variabel lingkungan SUPABASE_DB_URL.
+# Untuk mode baca Supabase, salin .streamlit/secrets.toml.example menjadi .streamlit/secrets.toml
+# (Bash: cp .streamlit/secrets.toml.example .streamlit/secrets.toml | PowerShell: Copy-Item .streamlit\secrets.toml.example .streamlit\secrets.toml)
+# Gunakan akun baca khusus pengujian, atau set variabel lingkungan SUPABASE_DB_URL
+# (Bash: export SUPABASE_DB_URL="..." | PowerShell: $env:SUPABASE_DB_URL="...")
 # Lewati konfigurasi Supabase jika memakai CSV.
 # Pilih Unggah File CSV dan gunakan berkas dummy_transactions dari ds/data.
 python -m streamlit run app.py
 ```
+
+### Troubleshooting Lokal Singkat
+- **Error `ExecutionPolicy` saat aktivasi `.venv` di PowerShell:** jalankan `Set-ExecutionPolicy -Scope Process -ExecutionPolicy Bypass` pada sesi terminal aktif sebelum `.\.venv\Scripts\Activate.ps1`.
+- **Error `ValueError: numpy.dtype size changed` di `ds/data/`:** terjadi saat skrip dijalankan memakai Python global yang memiliki versi `numpy`/`pandas` berbeda. Jalankan di dalam `.venv` Python `3.11` yang baru dipasang dari `requirements.txt`.
+- **Peringatan `EBADENGINE` atau *missing native binding* (`@rolldown/binding-*`) saat `npm ci` / `vite build` di `frontend/`:** `vite` (`^8.3.6`) mensyaratkan Node.js `>= 20.19.0` atau `>= 22.12.0`; mutakhirkan Node.js terlebih dahulu sebelum `npm ci` agar dependensi opsional *native binding* terpasang otomatis.
+- **Layanan AI lambat pada permintaan pertama:** instance *free tier* Render tidur setelah 15 menit tidak aktif (`cold start` 30–50 detik); cek `/api/v1/health` terlebih dahulu atau gunakan tombol fallback WhatsApp.
 
 ---
 
@@ -352,9 +359,9 @@ Repositori ini menghimpun seluruh komponen proyek Tim `A26-CS039` dalam satu mon
 
 | Komponen | Folder Monorepo | Repositori Sumber | Status Integrasi |
 | :--- | :--- | :--- | :---: |
-| **Next-Gen AI Microservice** | [`ai/`](ai/README.md) | [Gahyaka/dimodali-ai-services](https://github.com/Gahyaka/dimodali-ai-services/tree/ba5feb9) | **Terintegrasi** (`ba5feb9`) |
-| **Full-Stack Web (Frontend & Backend)** | [`frontend/`](frontend/INTEGRASI.md), [`backend/`](backend/INTEGRASI.md) | [Gahyaka/dimodali-web (`b0bdb6c`)](https://github.com/Gahyaka/dimodali-web/tree/b0bdb6c) | **Terintegrasi** ([PR #1](https://github.com/Gahyaka/dimodali-smart-bakery/pull/1); sumber `b0bdb6c`) |
-| **Data Science & EDA** | [`ds/data/`](ds/data/INTEGRASI.md) | [Gahyaka/dimodali-data-analytics](https://github.com/Gahyaka/dimodali-data-analytics/tree/bebf26e) | **Terintegrasi** (`bebf26e`) |
-| **Dasbor Analitik Streamlit** | [`ds/dashboard/`](ds/dashboard/INTEGRASI.md) | [elvinaa12/dimodali-sales-dashboard](https://github.com/elvinaa12/dimodali-sales-dashboard/tree/e7184df) | **Terintegrasi** (`e7184df`) |
+| **Next-Gen AI Microservice** | [`ai/`](ai/README.md) | [Gahyaka/dimodali-ai-services](https://github.com/Gahyaka/dimodali-ai-services/tree/5539f43) | **Terintegrasi** (`5539f43`) |
+| **Full-Stack Web (Frontend & Backend)** | [`frontend/`](frontend/INTEGRASI.md), [`backend/`](backend/INTEGRASI.md) | [Gahyaka/dimodali-web](https://github.com/Gahyaka/dimodali-web/tree/56f0003) | **Terintegrasi** ([PR #1](https://github.com/Gahyaka/dimodali-smart-bakery/pull/1) *Merged*; sumber `56f0003`) |
+| **Data Science & EDA** | [`ds/data/`](ds/data/INTEGRASI.md) | [Gahyaka/dimodali-data-analytics](https://github.com/Gahyaka/dimodali-data-analytics/tree/bebf26e) | **Terintegrasi** ([PR #3](https://github.com/Gahyaka/dimodali-smart-bakery/pull/3) *Merged*; sumber `bebf26e`) |
+| **Dasbor Analitik Streamlit** | [`ds/dashboard/`](ds/dashboard/INTEGRASI.md) | [elvinaa12/dimodali-sales-dashboard](https://github.com/elvinaa12/dimodali-sales-dashboard/tree/2ba1bd1) | **Terintegrasi** ([PR #2](https://github.com/Gahyaka/dimodali-smart-bakery/pull/2), [PR #4](https://github.com/Gahyaka/dimodali-smart-bakery/pull/4), & `fix/ds-minor-review` `d4ffa81`; sumber `2ba1bd1`) |
 
 Panduan langkah penyalinan berkas dan pemeriksaan PR untuk masing-masing folder tersedia pada berkas `INTEGRASI.md` di tiap subfolder.

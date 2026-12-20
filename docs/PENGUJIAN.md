@@ -1,6 +1,6 @@
 # Pengujian DimoDali Smart Bakery
 
-**Ruang lingkup per 17 Desember 2026.** Pemeriksaan berkas mengacu pada [kode gabungan a4002c7](https://github.com/Gahyaka/dimodali-smart-bakery/tree/a4002c7). Versi layanan daring belum dipetakan ke satu commit yang sama. Uji komponen, laporan tim dan pemeriksaan situs dicatat terpisah.
+**Ruang lingkup per 20 Desember 2026.** Pemeriksaan berkas mengacu pada [kode gabungan 46cb42c](https://github.com/Gahyaka/dimodali-smart-bakery/tree/46cb42c) (pasca-merge `fix/ds-minor-review` `d4ffa81` yang menyamakan `ds/dashboard/app.py` dengan `elvinaa12/dimodali-sales-dashboard@2ba1bd1`). Hasil verifikasi gabungan pada commit final masih menunggu laporan uji lintas layanan (M4) dan akan dimutakhirkan pada bagian akhir dokumen ini. Uji komponen, laporan tim dan pemeriksaan situs sebelumnya dicatat terpisah beserta tanggalnya.
 
 ## Pemeriksaan ulang 17 Desember
 
@@ -46,7 +46,7 @@ Hasil ini tetap mengacu pada versi dan tanggal masing-masing pengujian.
 | [Custom Snack Box](https://dimodali.vercel.app/snack-box), 13 Desember 2026 | Pada layar 390 × 844, pilih 20 box dengan anggaran Rp12.000 per box. Sesuaikan isian awal hingga tiap box berisi satu lemper ayam, satu pastel, dan satu kue soes. | Rp8.000 untuk isi dan Rp1.000 untuk dus. Total Rp180.000 tampil hingga jendela konfirmasi. Dialog dibatalkan sebelum pesanan tercatat. |
 | [Dasbor mandiri](https://dimodali-sales-dashboard.streamlit.app/), 13 Desember 2026 | Gunakan Supabase periode 1 Desember 2025 sampai 11 Desember 2026. Pilih tampilan ringkasan pesanan, lalu filter SNACKBOX. | Dasbor menyebut 3.714 pesanan saat terhubung. Setelah filter, indikator menampilkan 339 pesanan. Tombol unduh berubah mengikuti tampilan tabel. Berkas hasil unduhan dan sesi login pemilik belum diuji. |
 
-**Catatan untuk FS dan DS.** Pada [kode backend](https://github.com/Gahyaka/dimodali-web/blob/b0bdb6c/backend/src/routes/orders.js#L258-L264), produk berkategori Paket Snack Box ikut menentukan tipe keranjang. Karena itu, 339 pesanan dengan tipe `SNACKBOX` dapat mencakup paket standar. Untuk menghitung paket custom saja, periksa rincian produk dan kelompok isian pada sumber data.
+**Catatan untuk FS dan DS.** Pada [kode backend](../backend/src/routes/orders.js#L260-L264) (sumber `dimodali-web@56f0003`), produk berkategori Paket Snack Box ikut menentukan tipe keranjang. Karena itu, 339 pesanan dengan tipe `SNACKBOX` dapat mencakup paket standar. Untuk menghitung paket custom saja, periksa rincian produk dan kelompok isian pada sumber data.
 
 ## Verifikasi yang perlu diulang pada satu versi gabungan
 

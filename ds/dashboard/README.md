@@ -4,7 +4,7 @@ Dasbor interaktif berbasis **Streamlit** untuk pemilik **Toko Roti DimoDali** (T
 
 - **Dasbor Live (Production Demo):** https://dimodali-sales-dashboard.streamlit.app/
 - **Embed Portal Pemilik Web:** https://dimodali.vercel.app/dashboardanalitik
-- **Repositori Sumber Deployment:** [elvinaa12/dimodali-sales-dashboard](https://github.com/elvinaa12/dimodali-sales-dashboard/tree/d02de68)
+- **Repositori Sumber Deployment:** [elvinaa12/dimodali-sales-dashboard](https://github.com/elvinaa12/dimodali-sales-dashboard/tree/2ba1bd1)
 
 ---
 
@@ -38,12 +38,13 @@ Dari direktori `ds/dashboard/`:
 ```bash
 python -m pip install -r requirements.txt
 # Opsional untuk koneksi Supabase lokal (atau langsung pakai opsi Unggah File CSV):
-# cp .streamlit/secrets.toml.example .streamlit/secrets.toml   # Isi hanya jika memakai Supabase
+# cp .streamlit/secrets.toml.example .streamlit/secrets.toml
 python -m streamlit run app.py
 ```
 
-Alternatif lewat environment variable:
+Di Windows PowerShell, gunakan `Copy-Item .streamlit\secrets.toml.example .streamlit\secrets.toml` atau jalankan lewat environment variable:
 ```powershell
 $env:SUPABASE_DB_URL="postgresql+psycopg://USER:PASSWORD@HOST:PORT/postgres?sslmode=require"
 python -m streamlit run app.py
 ```
+(Di Bash, gunakan `export SUPABASE_DB_URL="postgresql+psycopg://USER:PASSWORD@HOST:PORT/postgres?sslmode=require"`.)

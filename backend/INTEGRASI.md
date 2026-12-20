@@ -1,6 +1,6 @@
 # FS — API pemesanan dan layanan web
 
-Salin isi [backend](https://github.com/Gahyaka/dimodali-web/tree/b0bdb6c/backend) ke sini, termasuk kode Express, schema dan konfigurasi Prisma, berkas paket, lockfile, konfigurasi Railway serta contoh environment yang sudah disanitasi. Sertakan juga `README.md` lengkap dari root `dimodali-web` sebagai `backend/README.md`, lalu tinjau ringkasan bagian **Full-Stack Web & REST API** di `README.md` utama bila ada pembaruan.
+Salin isi [backend](https://github.com/Gahyaka/dimodali-web/tree/56f0003/backend) ke sini, termasuk kode Express, schema dan konfigurasi Prisma, berkas paket, lockfile, konfigurasi Railway serta contoh environment yang sudah disanitasi. Sertakan juga `README.md` lengkap dari root `dimodali-web` sebagai `backend/README.md`, lalu tinjau ringkasan bagian **Full-Stack Web & REST API** di `README.md` utama bila ada pembaruan.
 
 ## Menjalankan setelah kode masuk
 

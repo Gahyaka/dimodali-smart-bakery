@@ -15,7 +15,7 @@ Dokumentasi arsitektur, alur bisnis, integrasi lintas tim, dan panduan lengkap m
 
 ## Menjalankan Secara Lokal
 
-Gunakan Node.js 22 mulai versi 22.12.0 dan `npm`. Jalankan dari akar monorepo di PowerShell. Jika `.env` sudah ada, pertahankan isinya. Di Bash, gunakan `cp .env.example .env`.
+Gunakan **Node.js `>= 20.19.0` atau `>= 22.12.0`** (disarankan Node.js 22 LTS) dan `npm`. Jalankan dari akar monorepo di PowerShell. Jika `.env` sudah ada, pertahankan isinya. Di Bash, gunakan `cp .env.example .env`.
 
 ```powershell
 cd frontend

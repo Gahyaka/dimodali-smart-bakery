@@ -1,10 +1,10 @@
 # FS — antarmuka pelanggan dan pemilik
 
-Salin isi [frontend](https://github.com/Gahyaka/dimodali-web/tree/b0bdb6c/frontend) ke sini. Sertakan `src/`, aset publik, konfigurasi Vite dan Vercel, `package.json`, `package-lock.json`, `frontend/README.md`, dan `.env.example` dengan nilai contoh, lalu tinjau ringkasan bagian **Full-Stack Web & REST API** di `README.md` utama saat membuka PR.
+Salin isi [frontend](https://github.com/Gahyaka/dimodali-web/tree/56f0003/frontend) ke sini. Sertakan `src/`, aset publik, konfigurasi Vite dan Vercel, `package.json`, `package-lock.json`, `frontend/README.md`, dan `.env.example` dengan nilai contoh, lalu tinjau ringkasan bagian **Full-Stack Web & REST API** di `README.md` utama saat membuka PR.
 
 ## Menjalankan dan Verifikasi Lokal
 
-Gunakan **Node.js (v20.19+ atau v22+)** yang kompatibel dengan `vite` (`^8.3.6`) pada `package-lock.json`. Salin `.env.example` menjadi `.env` (`cp .env.example .env` di Linux/macOS atau `copy .env.example .env` di Windows), lalu sesuaikan nilainya:
+Gunakan **Node.js (`>= 20.19.0` atau `>= 22.12.0`)** yang kompatibel dengan `vite` (`^8.3.6`) pada `package-lock.json`. Salin `.env.example` menjadi `.env` (`cp .env.example .env` di Linux/macOS/Bash atau `Copy-Item .env.example .env` di Windows PowerShell), lalu sesuaikan nilainya:
 
 - `VITE_API_BASE_URL` — arahkan ke URL REST API backend Express (lokal: `http://localhost:5000/api/v1`, produksi: URL Railway `/api/v1`).
 - `VITE_UMKM_WA_NUMBER` — nomor WhatsApp tujuan pengujian/toko format `628...` (samakan dengan `ADMIN_WHATSAPP_NUMBER` di backend).

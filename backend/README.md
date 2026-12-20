@@ -152,7 +152,7 @@ Database PostgreSQL (Supabase) memiliki 4 tabel utama:
 ## 8. Menjalankan Proyek Secara Lokal
 
 ### Prasyarat
-- **Node.js 22 mulai versi 22.12.0** dan `npm` untuk menjalankan backend dan frontend bersama
+- **Node.js `>= 20.19.0` atau `>= 22.12.0`** (disarankan Node.js 22 LTS) dan `npm` untuk menjalankan backend dan frontend bersama (`backend/test/catalog.test.js` juga berjalan pada Node.js `>= 20.17.0`)
 - PostgreSQL lokal atau proyek Supabase khusus pengujian. Mulai setiap bagian dari akar monorepo di terminal terpisah. Salin templat hanya jika `.env` belum ada.
 
 ### Uji katalog lokal

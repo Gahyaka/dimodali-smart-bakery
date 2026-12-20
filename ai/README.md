@@ -153,16 +153,16 @@ Untuk menjalankan API, gunakan artefak yang tersedia. Untuk mengulang pelatihan,
 1. **Masuk ke direktori AI dari akar monorepo dan buat lingkungan virtual.**
 ```bash
 cd ai
-python -m venv venv
+python -m venv .venv
 ```
 2. **Aktifkan virtual environment:**
 * **Windows (PowerShell):**
 ```powershell
-.\venv\Scripts\Activate.ps1
+.\.venv\Scripts\Activate.ps1
 ```
 * **macOS / Linux:**
 ```bash
-source venv/bin/activate
+source .venv/bin/activate
 ```
 3. **Install dependensi yang diperlukan:**
 ```bash
